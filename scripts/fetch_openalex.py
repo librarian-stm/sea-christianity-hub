@@ -1,5 +1,6 @@
 import json
 import re
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -86,12 +87,26 @@ def parse_work(work: dict, region_rules: dict) -> dict | None:
     }
 
 
-def fetch_works(params: dict, mailto: str) -> list[dict]:
+def fetch_works(params: dict, mailto: str, max_retries: int = 3) -> list[dict]:
     headers = {"User-Agent": f"SEAChristianityHub/1.0 (mailto:{mailto})"}
     params["mailto"] = mailto
-    resp = requests.get(OPENALEX_API, params=params, headers=headers, timeout=30)
-    resp.raise_for_status()
-    return resp.json().get("results", [])
+
+    for attempt in range(max_retries):
+        try:
+            resp = requests.get(OPENALEX_API, params=params, headers=headers, timeout=30)
+            if resp.status_code == 429:
+                wait = 5 * (attempt + 1)
+                print(f"Rate limited (429). Waiting {wait}s before retry...")
+                time.sleep(wait)
+                continue
+            resp.raise_for_status()
+            return resp.json().get("results", [])
+        except requests.RequestException as e:
+            print(f"Request error on attempt {attempt + 1}: {e}")
+            time.sleep(5)
+
+    print("Skipped this query after max retries.")
+    return []
 
 
 def main():
@@ -127,6 +142,7 @@ def main():
                 mailto,
             )
         )
+        time.sleep(2)
 
     for q in cfg.get("keyword_queries", []):
         print(f"Fetching keyword query: {q[:50]}...")
@@ -140,6 +156,7 @@ def main():
                 mailto,
             )
         )
+        time.sleep(2)
 
     new_count = 0
     for w in raw_works:
