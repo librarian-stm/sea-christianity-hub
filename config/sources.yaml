@@ -9,35 +9,35 @@ settings:
     - "gemini-2.5-flash-lite"
     - "gemini-2.0-flash"
 
-# OpenAlex 查询组（强化马新、婆罗洲与中南半岛覆盖）
+# OpenAlex 查询组（强化马新、婆罗洲、中南半岛、博硕士论文与中文覆盖）
 queries:
   - name: "Malaysia & Singapore Christianity"
     search: "Christianity OR church OR theology OR mission Malaysia Singapore Malaya"
-    types: "article|book|book-chapter"
+    types: "article|book|book-chapter|dissertation"
     per_page: 120
   - name: "Borneo, Sarawak & Sabah Christianity"
     search: "Christianity OR church OR mission OR indigenous Sarawak Sabah Borneo"
-    types: "article|book|book-chapter"
+    types: "article|book|book-chapter|dissertation"
     per_page: 100
   - name: "Indonesia Christianity"
     search: "Christianity OR church OR theology Indonesia Java Sumatra Papua"
-    types: "article|book|book-chapter"
+    types: "article|book|book-chapter|dissertation"
     per_page: 100
   - name: "Philippines Christianity"
     search: "Christianity OR Catholic OR church OR theology Philippines"
-    types: "article|book|book-chapter"
+    types: "article|book|book-chapter|dissertation"
     per_page: 100
   - name: "Thailand & Myanmar Christianity"
     search: "Christianity OR church OR mission OR Baptist OR Karen Thailand Myanmar Burma"
-    types: "article|book|book-chapter"
+    types: "article|book|book-chapter|dissertation"
     per_page: 120
   - name: "Vietnam, Cambodia & Laos Christianity"
     search: "Christianity OR Catholic OR church OR mission Vietnam Cambodia Laos Indochina"
-    types: "article|book|book-chapter"
+    types: "article|book|book-chapter|dissertation"
     per_page: 120
   - name: "Southeast Asia Theology & Missions"
     search: "Southeast Asia Christianity theology mission Pentecostal ecumenical"
-    types: "article|book|book-chapter"
+    types: "article|book|book-chapter|dissertation"
     per_page: 100
   - name: "Southeast Asia Christian Monographs & Chapters"
     search: "Christianity church theology mission Southeast Asia Malaysia Singapore Indonesia Philippines"
@@ -56,7 +56,7 @@ queries:
     types: "article|book|book-chapter|dissertation"
     per_page: 100
 
-# 双重本地过滤规则（补充马新与中南半岛细部地名）
+# 双重本地过滤规则
 relevance:
   christianity_keywords:
     - "christian"
@@ -110,7 +110,6 @@ relevance:
     - "灵恩"
     - "神學院"
     - "神学院"
-    
   sea_keywords:
     - "southeast asia"
     - "south-east asia"
@@ -178,28 +177,6 @@ relevance:
     - "vientiane"
     - "indochina"
     - "brunei"
-    - "基督"
-    - "教會"
-    - "教会"
-    - "神學"
-    - "神学"
-    - "宣教"
-    - "福音"
-    - "聖經"
-    - "圣经"
-    - "牧養"
-    - "牧养"
-    - "天主教"
-    - "長老會"
-    - "长老会"
-    - "衛理公會"
-    - "卫理公会"
-    - "浸信會"
-    - "浸信会"
-    - "靈恩"
-    - "灵恩"
-    - "神學院"
-    - "神学院"
     - "東南亞"
     - "东南亚"
     - "南洋"
@@ -234,8 +211,7 @@ relevance:
     - "老挝"
     - "汶萊"
     - "文莱"
-
-# 文獻類型定義
+    # 文獻類型定義
 work_types:
   article:
     en: "Journal Article"
@@ -249,7 +225,7 @@ work_types:
     en: "Book Chapter"
     zh-hant: "專書章節"
     zh-hans: "专书章节"
- dissertation:
+  dissertation:
     en: "Thesis / Dissertation"
     zh-hant: "碩博士論文"
     zh-hans: "硕博士论文"
@@ -260,27 +236,27 @@ regions:
     en: "Malaysia & Singapore"
     zh-hant: "馬來西亞與新加坡"
     zh-hans: "马来西亚与新加坡"
-    keywords: ["malaysia", "malaya", "malaysian", "sarawak", "sabah", "penang", "singapore", "straits settlements", "brunei"]
+    keywords: ["malaysia", "malaya", "malaysian", "sarawak", "sabah", "borneo", "penang", "melaka", "malacca", "singapore", "straits settlements", "brunei", "馬來西亞", "马来西亚", "馬來亞", "马来亚", "星馬", "星马", "新加坡", "砂拉越", "沙巴", "婆羅洲", "婆罗洲", "檳城", "槟城", "馬六甲", "马六甲"]
   id:
     en: "Indonesia"
     zh-hant: "印尼"
     zh-hans: "印尼"
-    keywords: ["indonesia", "indonesian", "java", "javanese", "sumatra", "batak", "papua", "sulawesi", "ambon", "kalimantan", "flores", "minahasa", "toraja", "timor"]
+    keywords: ["indonesia", "indonesian", "java", "javanese", "sumatra", "batak", "papua", "sulawesi", "ambon", "kalimantan", "flores", "minahasa", "toraja", "timor", "印尼", "爪哇", "蘇門答臘", "苏门答腊"]
   ph:
     en: "Philippines"
     zh-hant: "菲律賓"
     zh-hans: "菲律宾"
-    keywords: ["philippines", "philippine", "filipino", "manila", "mindanao", "luzon", "visayas"]
+    keywords: ["philippines", "philippine", "filipino", "manila", "mindanao", "luzon", "visayas", "菲律賓", "菲律宾", "馬尼拉", "马尼拉"]
   mainland:
     en: "Mainland SEA"
     zh-hant: "中南半島"
     zh-hans: "中南半岛"
-    keywords: ["thailand", "siam", "thai", "myanmar", "burma", "burmese", "karen", "kachin", "vietnam", "vietnamese", "cambodia", "khmer", "laos", "lao"]
+    keywords: ["thailand", "siam", "thai", "myanmar", "burma", "burmese", "karen", "kachin", "vietnam", "vietnamese", "cambodia", "khmer", "laos", "lao", "泰國", "泰国", "緬甸", "缅甸", "越南", "柬埔寨", "寮國", "老挝", "中南半島", "中南半岛"]
   regional:
     en: "Regional SEA"
     zh-hant: "東南亞整體"
     zh-hans: "东南亚整体"
-    keywords: ["southeast asia", "south-east asia", "asean"]
+    keywords: ["southeast asia", "south-east asia", "asean", "東南亞", "东南亚", "南洋"]
 
 # 專題分類自動標記規則
 topics:
@@ -288,34 +264,33 @@ topics:
     en: "Church & Mission History"
     zh-hant: "教會與宣教史"
     zh-hans: "教会与宣教史"
-    keywords: ["history", "historical", "colonial", "missionary", "missionaries", "19th century", "18th century", "17th century", "16th century", "archive", "heritage", "presbyterian", "methodist", "jesuit", "london missionary"]
+    keywords: ["history", "historical", "colonial", "missionary", "missionaries", "19th century", "18th century", "17th century", "16th century", "archive", "heritage", "presbyterian", "methodist", "jesuit", "london missionary", "教會史", "教会史", "宣教史", "差會", "差会", "歷史", "历史"]
   contextual_theology:
     en: "Contextual & Public Theology"
     zh-hant: "本色與公共神學"
     zh-hans: "本色与公共神学"
-    keywords: ["contextual", "indigenous", "inculturation", "public theology", "liberation", "postcolonial", "asian theology", "ecotheology", "feminist", "hermeneutic", "theological education", "seminary"]
+    keywords: ["contextual", "indigenous", "inculturation", "public theology", "liberation", "postcolonial", "asian theology", "ecotheology", "feminist", "hermeneutic", "theological education", "seminary", "處境神學", "处境神学", "本色化", "公共神學", "公共神学", "神學教育", "神学教育"]
   pentecostal_charismatic:
     en: "Pentecostal & Charismatic"
     zh-hant: "五旬節與靈恩運動"
     zh-hans: "五旬节与灵恩运动"
-    keywords: ["pentecostal", "charismatic", "megachurch", "megachurches", "prosperity", "revival", "healing", "evangelical", "assemblies of god"]
+    keywords: ["pentecostal", "charismatic", "megachurch", "megachurches", "prosperity", "revival", "healing", "evangelical", "assemblies of god", "五旬節", "五旬节", "靈恩", "灵恩", "福音派", "神召會", "神召会"]
   interfaith_society:
     en: "Interfaith & State Relations"
     zh-hant: "宗教對話與政教關係"
     zh-hans: "宗教对话与政教关系"
-    keywords: ["islam", "muslim", "buddhis", "hindu", "interfaith", "interreligious", "dialogue", "pluralism", "state", "politics", "political", "minority", "minorities", "freedom", "law", "allah", "pancasila", "identity"]
+    keywords: ["islam", "muslim", "buddhis", "hindu", "interfaith", "interreligious", "dialogue", "pluralism", "state", "politics", "political", "minority", "minorities", "freedom", "law", "allah", "pancasila", "identity", "伊斯蘭", "伊斯兰", "穆斯林", "佛教", "宗教對話", "宗教对话", "政教", "政治"]
   chinese_diaspora:
     en: "Chinese & Diaspora Churches"
     zh-hant: "華人與離散教會"
     zh-hans: "华人与离散教会"
-    keywords: ["chinese", "overseas chinese", "diaspora", "migra", "migrant", "transnational", "hokkien", "cantonese", "hakka", "teochew", "peranakan", "nanyang"]
+    keywords: ["chinese", "overseas chinese", "diaspora", "migra", "migrant", "transnational", "hokkien", "cantonese", "hakka", "teochew", "peranakan", "nanyang", "華人", "华人", "華僑", "华侨", "離散", "离散", "南洋", "福建", "廣東", "广东", "客家", "潮州"]
   catholic_studies:
     en: "Catholic Studies"
     zh-hant: "天主教研究"
     zh-hans: "天主教研究"
-    keywords: ["catholic", "catholicism", "vatican", "pope", "jesuit", "dominican", "franciscan", "diocese", "parish", "mariology", "santo nino", "devotion"]
-
-# 分頁 3：學術動態與徵稿（Conferences & CFPs）
+    keywords: ["catholic", "catholicism", "vatican", "pope", "jesuit", "dominican", "franciscan", "diocese", "parish", "mariology", "santo nino", "devotion", "天主教", "耶穌會", "耶稣会", "教區", "教区"]
+    # 分頁 3：學術動態與徵稿（Conferences & CFPs）
 conferences:
   - status: "cfp_open"
     date_display: "2027-07"
@@ -610,7 +585,7 @@ primary_sources:
       zh-hant: "典藏豐富菲律賓、印尼與中南半島宣教期刊、年鑑與檔案目錄指南。"
       zh-hans: "典藏丰富菲律宾、印尼与中南半岛宣教期刊、年鉴与档案目录指南。"
 
-    - type_tag: "Chinese Theses Portal"
+  - type_tag: "Chinese Theses Portal"
     url: "https://ndltd.ncl.edu.tw/"
     title:
       en: "National Digital Library of Theses and Dissertations in Taiwan (NDLTD)"
