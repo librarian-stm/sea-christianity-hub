@@ -29,12 +29,15 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/fetch_openalex.py
 
-      - name: Commit updated papers.json
+      - name: Validate and auto-repair links
+        run: python scripts/fix_links.py
+
+      - name: Commit updated data and sources
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add data/papers.json
-          git diff --staged --quiet || (git commit -m "chore: update papers.json" && git push)
+          git add data/papers.json config/sources.yaml
+          git diff --staged --quiet || (git commit -m "chore: update papers.json and repair links" && git push)
 
       - name: Build static site (en, zh-hant & zh-hans)
         run: python scripts/build_site.py
