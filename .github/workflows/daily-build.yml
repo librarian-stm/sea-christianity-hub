@@ -39,8 +39,12 @@ jobs:
       - name: Build static site (en, zh-hant & zh-hans)
         run: python scripts/build_site.py
 
+      - name: Check dist output
+        run: ls -lhR dist
+
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          wranglerVersion: '4'
           command: deploy
