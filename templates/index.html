@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ site_title }}</title>
+  <style>
+    :root {
+      --bg: #f8f9fa; --card: #ffffff; --text: #1f2937;
+      --muted: #6b7280; --accent: #1e3a5f; --border: #e5e7eb; --oa: #047857;
+    }
+    body { font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif; background: var(--bg); color: var(--text); margin: 0; padding-bottom: 80px; line-height: 1.6; }
+    header { background: var(--accent); color: #fff; padding: 1.5rem 1rem; }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 1rem; }
+    .header-top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; }
+    .lang-switch a { color: #dbeafe; text-decoration: none; margin-left: 0.75rem; font-size: 0.9rem; }
+    .lang-switch a.active { color: #fff; font-weight: bold; text-decoration: underline; }
+    .meta-bar { font-size: 0.85rem; color: #cbd5e1; margin-top: 0.4rem; }
+    .controls { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; margin: 1.25rem 0; }
+    .search-row { display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: center; }
+    input[type="search"] { flex: 1; min-width: 220px; padding: 0.55rem 0.75rem; border: 1px solid var(--border); border-radius: 6px; font-size: 0.95rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
+    .tag-btn { background: #f3f4f6; border: 1px solid var(--border); border-radius: 999px; padding: 0.25rem 0.75rem; font-size: 0.85rem; cursor: pointer; }
+    .tag-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .paper-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.1rem 1.25rem; margin-bottom: 0.9rem; }
+    .paper-head { display: flex; gap: 0.75rem; align-items: flex-start; }
+    .paper-title { font-size: 1.08rem; font-weight: 600; margin: 0; }
+    .paper-title a { color: var(--accent); text-decoration: none; }
+    .paper-title a:hover { text-decoration: underline; }
+    .paper-meta { font-size: 0.88rem; color: var(--muted); margin: 0.35rem 0; }
+    .badge { display: inline-block; font-size: 0.75rem; padding: 0.1rem 0.5rem; border-radius: 4px; background: #eef2ff; color: #3730a3; margin-right: 0.35rem; }
+    .badge.oa { background: #d1fae5; color: var(--oa); font-weight: 600; }
+    .abstract { font-size: 0.9rem; color: #374151; margin-top: 0.5rem; }
+    .card-actions { margin-top: 0.6rem; display: flex; gap: 0.6rem; font-size: 0.85rem; }
+    .btn-sm { background: #fff; border: 1px solid var(--border); border-radius: 5px; padding: 0.25rem 0.6rem; cursor: pointer; font-size: 0.82rem; }
+    .btn-sm:hover { background: #f3f4f6; }
+    .basket-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #111827; color: #fff; padding: 0.75rem 1rem; display: none; justify-content: center; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
+    .basket-inner { max-width: 960px; width: 100%; display: flex; justify-content: space-between; align-items: center; }
+    .btn-primary { background: #2563eb; color: #fff; border: none; border-radius: 6px; padding: 0.45rem 0.9rem; cursor: pointer; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <h1 style="margin:0; font-size:1.4rem;">{{ site_title }}</h1>
+        <nav class="lang-switch">
+          <a href="../en/" class="{{ 'active' if lang == 'en' else '' }}">English</a>
+          <a href="../zh-hant/" class="{{ 'active' if lang == 'zh-Hant' else '' }}">繁體中文</a>
+          <a href="../zh-hans/" class="{{ 'active' if lang == 'zh-Hans' else '' }}">简体中文</a>
+        </nav>
+      </div>
+      <div class="meta-bar">
+        {{ site_subtitle }} | {{ ui.updated }} {{ updated_at }} | {{ ui.total_prefix }} <span id="visibleCount">{{ papers|length }}</span> {{ ui.total_suffix }}
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="{{ ui.search_placeholder }}">
+        <label style="font-size:0.9rem; cursor:pointer;">
+          <input type="checkbox" id="oaOnly"> {{ ui.oa_only }}
+        </label>
+      </div>
+      <div class="tags" id="regionFilters">
+        <button class="tag-btn active" data-region="ALL">{{ ui.all_regions }}</button>
+        {% for r in regions %}
+        <button class="tag-btn" data-region="{{ r }}">{{ region_labels.get(r, r) }}</button>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section id="paperList">
+      {% for p in papers %}
+      <article class="paper-card"
+               data-id="{{ p.id }}"
+               data-oa="{{ '1' if p.is_oa else '0' }}"
+               data-regions="{{ p.regions | join('|') }}"
+               data-search="{{ (p.title ~ ' ' ~ (p.authors|join(' ')) ~ ' ' ~ p.journal ~ ' ' ~ p.abstract) | lower }}">
+        <div class="paper-head">
+          <input type="checkbox" class="cite-check" value="{{ p.id }}" style="margin-top:0.35rem;">
+          <div style="flex:1;">
+            <h2 class="paper-title">
+              <a href="{{ p.oa_url or p.doi_url or '#' }}" target="_blank" rel="noopener">{{ p.title }}</a>
+            </h2>
+            <div class="paper-meta">
+              {{ p.authors | join(', ') if p.authors else ui.unknown_author }} · <em>{{ p.journal }}</em> · {{ p.publication_date }}
+            </div>
+            <div>
+              {% if p.is_oa %}<span class="badge oa">Open Access</span>{% endif %}
+              {% for r in p.regions %}<span class="badge">{{ region_labels.get(r, r) }}</span>{% endfor %}
+            </div>
+            {% if p.summary_zh and lang != 'en' %}
+            <p class="abstract"><strong>{{ ui.summary_label }}</strong>{{ p.summary_zh }}</p>
+            {% elif p.abstract %}
+            <details class="abstract">
+              <summary style="cursor:pointer; color:var(--muted);">{{ ui.show_abstract }}</summary>
+              <p>{{ p.abstract }}</p>
+            </details>
+            {% endif %}
+            <div class="card-actions">
+              <button class="btn-sm" onclick="copySingleBib('{{ p.id }}')">{{ ui.copy_bib }}</button>
+              {% if p.doi_url %}
+              <a class="btn-sm" href="{{ p.doi_url }}" target="_blank" rel="noopener" style="text-decoration:none; color:inherit;">DOI</a>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+  </main>
+
+  <div class="basket-bar" id="basketBar">
+    <div class="basket-inner">
+      <span>{{ ui.basket_prefix }} <strong id="basketCount">0</strong> {{ ui.basket_suffix }}</span>
+      <div style="display:flex; gap:0.5rem;">
+        <button class="btn-primary" onclick="downloadBib()">{{ ui.download_bib }}</button>
+        <button class="btn-sm" onclick="clearBasket()" style="background:#374151; color:#fff; border:none;">{{ ui.clear }}</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PAPERS = {{ papers | tojson }};
+    const PAPER_MAP = Object.fromEntries(PAPERS.map(p => [p.id, p]));
+    const COPIED_MSG = {{ ui.copied_msg | tojson }};
+    let activeRegion = "ALL";
+
+    function toBibTeX(p) {
+      const authors = (p.authors && p.authors.length) ? p.authors.join(" and ") : "Anonymous";
+      const lines = [
+        `@article{${p.bibtex_key},`,
+        `  title = {${p.title}},`,
+        `  author = {${authors}},`,
+        `  journal = {${p.journal}},`,
+        `  year = {${p.year}},`
+      ];
+      if (p.doi) lines.push(`  doi = {${p.doi}},`);
+      if (p.oa_url) lines.push(`  url = {${p.oa_url}},`);
+      lines.push(`}`);
+      return lines.join("\n");
+    }
+
+    function copySingleBib(id) {
+      const bib = toBibTeX(PAPER_MAP[id]);
+      navigator.clipboard.writeText(bib).then(() => alert(COPIED_MSG));
+    }
+
+    function applyFilters() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const oaOnly = document.getElementById("oaOnly").checked;
+      let count = 0;
+      document.querySelectorAll(".paper-card").forEach(card => {
+        const matchQ = !q || card.dataset.search.includes(q);
+        const matchOA = !oaOnly || card.dataset.oa === "1";
+        const matchReg = activeRegion === "ALL" || card.dataset.regions.split("|").includes(activeRegion);
+        const show = matchQ && matchOA && matchReg;
+        card.style.display = show ? "" : "none";
+        if (show) count++;
+      });
+      document.getElementById("visibleCount").textContent = count;
+    }
+
+    document.getElementById("searchInput").addEventListener("input", applyFilters);
+    document.getElementById("oaOnly").addEventListener("change", applyFilters);
+    document.querySelectorAll(".tag-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tag-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeRegion = btn.dataset.region;
+        applyFilters();
+      });
+    });
+
+    function updateBasket() {
+      const checked = document.querySelectorAll(".cite-check:checked");
+      document.getElementById("basketCount").textContent = checked.length;
+      document.getElementById("basketBar").style.display = checked.length > 0 ? "flex" : "none";
+    }
+    document.querySelectorAll(".cite-check").forEach(cb => cb.addEventListener("change", updateBasket));
+
+    function clearBasket() {
+      document.querySelectorAll(".cite-check:checked").forEach(cb => cb.checked = false);
+      updateBasket();
+    }
+
+    function downloadBib() {
+      const ids = Array.from(document.querySelectorAll(".cite-check:checked")).map(cb => cb.value);
+      const content = ids.map(id => toBibTeX(PAPER_MAP[id])).join("\n\n");
+      const blob = new Blob([content], { type: "application/x-bibtex;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "sea-christianity-references.bib";
+      a.click();
+    }
+  </script>
+</body>
+</html>
