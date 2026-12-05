@@ -17,11 +17,11 @@ UI_TEXT = {
     "en": {
         "html_lang": "en",
         "site_title": "Southeast Asian Christianity & Theology Portal",
-        "site_subtitle": "Automated bibliographic index, monographs, academic announcements, and archival directory for Southeast Asian Christianity.",
+        "site_subtitle": "Automated bibliographic index, monographs, theses, academic announcements, and archival directory for Southeast Asian Christianity.",
         "updated_label": "Last updated",
         "total_works": "indexed works",
         "tab_articles": "Journal Articles",
-        "tab_books": "Books & Monographs",
+        "tab_books": "Books & Theses",
         "tab_conferences": "Conferences & CFPs",
         "tab_grants": "Grants & Admissions",
         "tab_directory": "Journals & Institutions",
@@ -43,7 +43,7 @@ UI_TEXT = {
         "add_basket": "+ Cite Basket",
         "in_basket": "✓ In Basket",
         "basket_title": "Bibliography Basket",
-        "basket_empty": "Your basket is empty. Click '+ Cite Basket' on any article or book to collect BibTeX entries.",
+        "basket_empty": "Your basket is empty. Click '+ Cite Basket' on any article, book, or thesis to collect BibTeX entries.",
         "copy_bibtex": "Copy BibTeX",
         "download_bibtex": "Download .bib",
         "clear_basket": "Clear",
@@ -70,11 +70,11 @@ UI_TEXT = {
     "zh-hant": {
         "html_lang": "zh-Hant",
         "site_title": "東南亞基督教與神學研究資訊網",
-        "site_subtitle": "整合東南亞基督教最新論文、專書出版、會議徵稿、神學招生、核心期刊與一手教會史料之學術入口。",
+        "site_subtitle": "整合東南亞基督教最新論文、專書與博碩士論文、會議徵稿、神學招生、核心期刊與一手教會史料之學術入口。",
         "updated_label": "最後更新",
         "total_works": "筆收錄文獻",
         "tab_articles": "最新論文",
-        "tab_books": "新書與專著",
+        "tab_books": "專著與學位論文",
         "tab_conferences": "學術動態與徵稿",
         "tab_grants": "獎助與神學招生",
         "tab_directory": "期刊與機構名錄",
@@ -96,7 +96,7 @@ UI_TEXT = {
         "add_basket": "＋ 加入書目籃",
         "in_basket": "✓ 已在書目籃",
         "basket_title": "書目籃與 BibTeX 匯出",
-        "basket_empty": "書目籃目前為空。點選任意論文或專書的「＋ 加入書目籃」即可批量匯出 BibTeX。",
+        "basket_empty": "書目籃目前為空。點選任意論文、專書或學位論文的「＋ 加入書目籃」即可批量匯出 BibTeX。",
         "copy_bibtex": "複製 BibTeX",
         "download_bibtex": "下載 .bib 檔",
         "clear_basket": "清空",
@@ -123,11 +123,11 @@ UI_TEXT = {
     "zh-hans": {
         "html_lang": "zh-Hans",
         "site_title": "东南亚基督教与神学研究资讯网",
-        "site_subtitle": "整合东南亚基督教最新论文、专书出版、会议征稿、神学招生、核心期刊与一手教会史料之学术入口。",
+        "site_subtitle": "整合东南亚基督教最新论文、专书与博硕士论文、会议征稿、神学招生、核心期刊与一手教会史料之学术入口。",
         "updated_label": "最后更新",
         "total_works": "条收录文献",
         "tab_articles": "最新论文",
-        "tab_books": "新书与专著",
+        "tab_books": "专著与学位论文",
         "tab_conferences": "学术动态与征稿",
         "tab_grants": "奖助与神学招生",
         "tab_directory": "期刊与机构名录",
@@ -149,7 +149,7 @@ UI_TEXT = {
         "add_basket": "＋ 加入书目篮",
         "in_basket": "✓ 已在书目篮",
         "basket_title": "书目篮与 BibTeX 导出",
-        "basket_empty": "书目篮目前为空。点击任意论文或专书的“＋ 加入书目篮”即可批量导出 BibTeX。",
+        "basket_empty": "书目篮目前为空。点击任意论文、专书或学位论文的“＋ 加入书目篮”即可批量导出 BibTeX。",
         "copy_bibtex": "复制 BibTeX",
         "download_bibtex": "下载 .bib 文件",
         "clear_basket": "清空",
@@ -178,7 +178,11 @@ UI_TEXT = {
 
 def make_bibtex(paper: dict) -> str:
     work_type = paper.get("work_type", "article")
-    entry_type = {"book": "book", "book-chapter": "incollection"}.get(work_type, "article")
+    entry_type = {
+        "book": "book",
+        "book-chapter": "incollection",
+        "dissertation": "phdthesis",
+    }.get(work_type, "article")
 
     authors = paper.get("authors") or ["Unknown"]
     first_surname = re.sub(r"[^a-zA-Z0-9]", "", authors[0].split()[-1]).lower() or "anon"
@@ -200,6 +204,8 @@ def make_bibtex(paper: dict) -> str:
             fields.append(f"  journal = {{{venue}}}")
         elif entry_type == "incollection":
             fields.append(f"  booktitle = {{{venue}}}")
+        elif entry_type == "phdthesis":
+            fields.append(f"  school = {{{venue}}}")
         else:
             fields.append(f"  publisher = {{{venue}}}")
     if paper.get("doi"):
@@ -228,8 +234,6 @@ def build_root_redirect() -> str:
 </body>
 </html>
 """
-
-
 def build_facet_counts(items: list[dict], regions_cfg: dict, topics_cfg: dict) -> tuple[dict, dict]:
     r_counts = {k: 0 for k in regions_cfg}
     t_counts = {k: 0 for k in topics_cfg}
@@ -315,13 +319,14 @@ def main() -> None:
     topics_cfg = config.get("topics", {})
 
     raw_articles = [p for p in papers if p.get("work_type", "article") == "article"]
-    raw_books = [p for p in papers if p.get("work_type") in ("book", "book-chapter")]
+    raw_books = [p for p in papers if p.get("work_type") in ("book", "book-chapter", "dissertation")]
 
     art_r_counts, art_t_counts = build_facet_counts(raw_articles, regions_cfg, topics_cfg)
     book_r_counts, book_t_counts = build_facet_counts(raw_books, regions_cfg, topics_cfg)
     book_subtype_counts = {
         "book": sum(1 for p in raw_books if p.get("work_type") == "book"),
         "book-chapter": sum(1 for p in raw_books if p.get("work_type") == "book-chapter"),
+        "dissertation": sum(1 for p in raw_books if p.get("work_type") == "dissertation"),
     }
 
     bibtex_map: dict[str, dict] = {}
@@ -362,7 +367,7 @@ def main() -> None:
 
         book_subtype_filters = [
             {"key": k, "label": (work_types_cfg.get(k) or {}).get(lang, k), "count": book_subtype_counts[k]}
-            for k in ("book", "book-chapter")
+            for k in ("book", "book-chapter", "dissertation")
         ]
         book_region_filters = [{"key": k, "label": cfg[lang], "count": book_r_counts[k]} for k, cfg in regions_cfg.items()]
         book_topic_filters = [{"key": k, "label": cfg[lang], "count": book_t_counts[k]} for k, cfg in topics_cfg.items()]
@@ -458,8 +463,9 @@ def main() -> None:
         (out_dir / "index.html").write_text(html, encoding="utf-8")
 
     (DIST_DIR / "index.html").write_text(build_root_redirect(), encoding="utf-8")
-    print(f"[DONE] Built 6-tab academic portal in {DIST_DIR} ({len(articles_prepared)} articles, {len(books_prepared)} books/chapters)")
+    print(f"[DONE] Built 6-tab academic portal in {DIST_DIR} ({len(articles_prepared)} articles, {len(books_prepared)} books/theses)")
 
 
 if __name__ == "__main__":
     main()
+    
