@@ -690,7 +690,6 @@
         </div>
       </div>
     </section>
-
     <!-- ==================== TAB 3: CONFERENCES & CFPS ==================== -->
     <section class="tab-panel" id="panel-conferences">
       <div class="section-header">
@@ -799,4 +798,261 @@
     <section class="tab-panel" id="panel-archives">
       <div class="section-header">
         <div>
-          <h2>{{ ui.
+          <h2>{{ ui.archives_heading }}</h2>
+          <p>{{ ui.archives_sub }}</p>
+        </div>
+        <input type="search" class="section-search" data-filter-cards="archivesGrid" placeholder="{{ ui.section_search_placeholder }}">
+      </div>
+      <div class="dir-grid" id="archivesGrid">
+        {% for ps in primary_sources %}
+        <article class="dir-card gold-top" data-search="{{ ps.search_blob }}">
+          <div>
+            <div class="dir-kicker">
+              <span class="pill-status pill-gold">{{ ps.type_tag }}</span>
+            </div>
+            <h3><a href="{{ ps.url }}" target="_blank" rel="noopener">{{ ps.title }}</a></h3>
+            <div class="dir-sub">{{ ps.curator }}</div>
+            <p class="dir-desc">{{ ps.description }}</p>
+          </div>
+          <div><a class="btn-link" href="{{ ps.url }}" target="_blank" rel="noopener">{{ ui.visit_link }}</a></div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    <footer>{{ ui.footer_note }}</footer>
+  </main>
+
+  <button type="button" class="basket-fab" id="basketFab">{{ ui.basket_title }} (<span id="basketCount">0</span>)</button>
+
+  <div class="modal-backdrop" id="basketModal">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3>{{ ui.basket_title }}</h3>
+        <button type="button" class="modal-close" id="closeModalBtn">&times;</button>
+      </div>
+      <textarea class="bibtex-box" id="bibtexOutput" readonly placeholder="{{ ui.basket_empty }}"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn-primary" id="copyBibBtn">{{ ui.copy_bibtex }}</button>
+        <button type="button" class="btn-secondary" id="downloadBibBtn">{{ ui.download_bibtex }}</button>
+        <button type="button" class="btn-secondary" id="clearBasketBtn">{{ ui.clear_basket }}</button>
+        <span class="copy-feedback" id="copyFeedback"></span>
+      </div>
+    </div>
+  </div>
+
+  <script id="bibtex-data" type="application/json">{{ bibtex_json | safe }}</script>
+  <script>
+    (function () {
+      const STORAGE_KEY = "sea_christianity_basket_v3";
+      const bibtexMap = JSON.parse(document.getElementById("bibtex-data").textContent || "{}");
+
+      const LABELS = {
+        showingPrefix: {{ ui.showing_prefix | tojson }},
+        showingSuffix: {{ ui.showing_suffix | tojson }},
+        addBasket: {{ ui.add_basket | tojson }},
+        inBasket: {{ ui.in_basket | tojson }},
+        copiedMsg: {{ ui.copied_msg | tojson }}
+      };
+
+      // 1. Six-Tab Navigation with URL Hash Sync
+      const tabBtns = Array.from(document.querySelectorAll(".tab-btn"));
+      const tabPanels = Array.from(document.querySelectorAll(".tab-panel"));
+
+      function activateTab(tabName, updateHash) {
+        const targetPanel = document.getElementById("panel-" + tabName);
+        if (!targetPanel) return;
+        tabBtns.forEach(b => b.classList.toggle("active", b.dataset.tab === tabName));
+        tabPanels.forEach(p => p.classList.toggle("active", p.id === "panel-" + tabName));
+        if (updateHash) {
+          history.replaceState(null, "", "#" + tabName);
+        }
+      }
+
+      tabBtns.forEach(btn => {
+        btn.addEventListener("click", () => activateTab(btn.dataset.tab, true));
+      });
+
+      const initialHash = window.location.hash.replace("#", "").trim();
+      if (initialHash) activateTab(initialHash, false);
+
+      // 2. Faceted Filter Controller for Literature Tabs (Articles & Books)
+      function createLiteratureController(cfg) {
+        const state = { subtype: "all", region: "all", topic: "all", query: "" };
+        const cards = Array.from(document.querySelectorAll(`#${cfg.listId} .work-card`));
+
+        function render() {
+          let visible = 0;
+          const q = state.query.trim().toLowerCase();
+          cards.forEach(card => {
+            const matchSubtype = state.subtype === "all" || card.dataset.subtype === state.subtype;
+            const regions = card.dataset.regions ? card.dataset.regions.split(",") : [];
+            const topics = card.dataset.topics ? card.dataset.topics.split(",") : [];
+            const matchRegion = state.region === "all" || regions.includes(state.region);
+            const matchTopic = state.topic === "all" || topics.includes(state.topic);
+            const matchQuery = !q || (card.dataset.search || "").includes(q);
+            const ok = matchSubtype && matchRegion && matchTopic && matchQuery;
+            card.style.display = ok ? "" : "none";
+            if (ok) visible++;
+          });
+          document.getElementById(cfg.counterId).textContent =
+            `${LABELS.showingPrefix} ${visible} ${LABELS.showingSuffix}`;
+          document.getElementById(cfg.emptyId).style.display = visible === 0 ? "block" : "none";
+        }
+
+        function bindFacets(containerId, key) {
+          if (!containerId) return;
+          const box = document.getElementById(containerId);
+          if (!box) return;
+          box.addEventListener("click", e => {
+            const btn = e.target.closest(".facet-btn");
+            if (!btn) return;
+            box.querySelectorAll(".facet-btn").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            state[key] = btn.dataset.value;
+            render();
+          });
+        }
+
+        bindFacets(cfg.subtypeId, "subtype");
+        bindFacets(cfg.regionId, "region");
+        bindFacets(cfg.topicId, "topic");
+
+        document.getElementById(cfg.searchId).addEventListener("input", e => {
+          state.query = e.target.value;
+          render();
+        });
+
+        document.getElementById(cfg.resetId).addEventListener("click", () => {
+          state.subtype = "all";
+          state.region = "all";
+          state.topic = "all";
+          state.query = "";
+          document.getElementById(cfg.searchId).value = "";
+          [cfg.subtypeId, cfg.regionId, cfg.topicId].forEach(id => {
+            if (!id) return;
+            const btns = document.querySelectorAll(`#${id} .facet-btn`);
+            btns.forEach((b, idx) => b.classList.toggle("active", idx === 0));
+          });
+          render();
+        });
+
+        return {
+          selectTopic(topicKey) {
+            state.topic = topicKey;
+            if (cfg.topicId) {
+              document.querySelectorAll(`#${cfg.topicId} .facet-btn`).forEach(b => {
+                b.classList.toggle("active", b.dataset.value === topicKey);
+              });
+            }
+            render();
+          }
+        };
+      }
+
+      const controllers = {
+        articles: createLiteratureController({
+          listId: "artList",
+          counterId: "artCounter",
+          emptyId: "artEmpty",
+          searchId: "artSearch",
+          resetId: "artReset",
+          subtypeId: null,
+          regionId: "artRegionFacets",
+          topicId: "artTopicFacets"
+        }),
+        books: createLiteratureController({
+          listId: "bookList",
+          counterId: "bookCounter",
+          emptyId: "bookEmpty",
+          searchId: "bookSearch",
+          resetId: "bookReset",
+          subtypeId: "bookSubtypeFacets",
+          regionId: "bookRegionFacets",
+          topicId: "bookTopicFacets"
+        })
+      };
+
+      // Clicking a topic pill on any card filters that tab
+      document.addEventListener("click", e => {
+        const topicEl = e.target.closest("[data-topic-jump]");
+        if (!topicEl) return;
+        const tab = topicEl.dataset.topicJump;
+        const key = topicEl.dataset.topicKey;
+        if (controllers[tab]) {
+          controllers[tab].selectTopic(key);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      });
+
+      // 3. Quick Search inside Directory / Conferences / Grants / Archives Tabs
+      document.querySelectorAll("[data-filter-cards]").forEach(input => {
+        const targetId = input.dataset.filterCards;
+        input.addEventListener("input", () => {
+          const q = input.value.trim().toLowerCase();
+          document.querySelectorAll(`#${targetId} .dir-card`).forEach(card => {
+            const ok = !q || (card.dataset.search || "").includes(q);
+            card.style.display = ok ? "" : "none";
+          });
+        });
+      });
+
+      // 4. Shared Bibliography Basket
+      let basket = [];
+      try {
+        basket = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]").filter(id => bibtexMap[id]);
+      } catch (_) { basket = []; }
+
+      function syncBasket() {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(basket));
+        document.getElementById("basketCount").textContent = basket.length;
+        document.querySelectorAll(".cite-btn").forEach(btn => {
+          const saved = basket.includes(btn.dataset.citeId);
+          btn.classList.toggle("saved", saved);
+          btn.textContent = saved ? LABELS.inBasket : LABELS.addBasket;
+        });
+        document.getElementById("bibtexOutput").value = basket.map(id => bibtexMap[id].bibtex).join("\n\n");
+      }
+
+      document.addEventListener("click", e => {
+        const btn = e.target.closest(".cite-btn");
+        if (!btn) return;
+        const id = btn.dataset.citeId;
+        basket = basket.includes(id) ? basket.filter(x => x !== id) : [...basket, id];
+        syncBasket();
+      });
+
+      const modal = document.getElementById("basketModal");
+      document.getElementById("basketFab").addEventListener("click", () => {
+        document.getElementById("copyFeedback").textContent = "";
+        modal.classList.add("open");
+      });
+      document.getElementById("closeModalBtn").addEventListener("click", () => modal.classList.remove("open"));
+      modal.addEventListener("click", e => { if (e.target === modal) modal.classList.remove("open"); });
+
+      document.getElementById("copyBibBtn").addEventListener("click", async () => {
+        const text = document.getElementById("bibtexOutput").value;
+        if (!text) return;
+        await navigator.clipboard.writeText(text);
+        document.getElementById("copyFeedback").textContent = LABELS.copiedMsg;
+      });
+
+      document.getElementById("downloadBibBtn").addEventListener("click", () => {
+        const text = document.getElementById("bibtexOutput").value;
+        if (!text) return;
+        const blob = new Blob([text], { type: "application/x-bibtex;charset=utf-8" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "sea-christianity-references.bib";
+        a.click();
+      });
+
+      document.getElementById("clearBasketBtn").addEventListener("click", () => {
+        basket = [];
+        syncBasket();
+      });
+
+      syncBasket();
+    })();
+  </script>
+</body>
+</html>
