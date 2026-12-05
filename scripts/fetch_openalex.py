@@ -1,4 +1,5 @@
 import json
+import os
 import re
 import time
 from datetime import datetime, timedelta, timezone
@@ -11,6 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config" / "sources.yaml"
 DATA_PATH = ROOT / "data" / "papers.json"
 OPENALEX_API = "https://api.openalex.org/works"
+GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
 
 
 def reconstruct_abstract(inverted_index: dict | None) -> str:
@@ -80,6 +82,7 @@ def parse_work(work: dict, region_rules: dict) -> dict | None:
         "journal": journal,
         "abstract": abstract,
         "summary_zh": "",
+        "is_relevant": True,
         "is_oa": is_oa,
         "oa_url": oa_url,
         "regions": regions,
@@ -109,6 +112,37 @@ def fetch_works(params: dict, mailto: str, max_retries: int = 3) -> list[dict]:
     return []
 
 
+def ai_review_and_summarize(paper: dict, api_key: str) -> tuple[bool, str]:
+    prompt = (
+        "You are an academic librarian specializing in Christianity and Theology in Southeast Asia.\n"
+        "Evaluate the following paper:\n"
+        f"Title: {paper['title']}\n"
+        f"Journal: {paper['journal']}\n"
+        f"Abstract: {paper['abstract'][:1500]}\n\n"
+        "Tasks:\n"
+        "1. Determine if this paper is genuinely about Christianity, Christian theology, church history, biblical studies, or Christian mission (return false if it is about corporate mission, Islamic theology, unrelated medicine/engineering, or just an author named Christian).\n"
+        "2. If relevant, write a concise 1-2 sentence academic summary in Traditional Chinese (繁體中文).\n"
+        'Return ONLY valid JSON: {"relevant": true/false, "summary_zh": "..."}'
+    )
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
+    }
+    try:
+        resp = requests.post(
+            f"{GEMINI_API_URL}?key={api_key}",
+            json=payload,
+            timeout=30,
+        )
+        resp.raise_for_status()
+        text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
+        result = json.loads(text)
+        return bool(result.get("relevant", True)), str(result.get("summary_zh", "")).strip()
+    except Exception as e:
+        print(f"AI summarize skipped for {paper['id']}: {e}")
+        return True, ""
+
+
 def main():
     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
@@ -116,6 +150,7 @@ def main():
     mailto = cfg["site"]["openalex_mailto"]
     lookback_days = cfg["fetch"]["lookback_days"]
     per_page = cfg["fetch"]["per_page"]
+    ai_max = cfg["fetch"].get("ai_max_per_run", 20)
     region_rules = cfg["region_rules"]
 
     from_date = (datetime.now(timezone.utc) - timedelta(days=lookback_days)).strftime("%Y-%m-%d")
@@ -129,13 +164,15 @@ def main():
 
     raw_works = []
 
-    issns = "|".join(j["issn"] for j in cfg.get("journals", []) if j.get("issn"))
-    if issns:
-        print(f"Fetching journals ({issns}) since {from_date}...")
+    # 分批抓取期刊 ISSN，避免單次 URL 過長
+    all_issns = [j["issn"] for j in cfg.get("journals", []) if j.get("issn")]
+    for i in range(0, len(all_issns), 8):
+        chunk = "|".join(all_issns[i : i + 8])
+        print(f"Fetching journals ({chunk}) since {from_date}...")
         raw_works.extend(
             fetch_works(
                 {
-                    "filter": f"primary_location.source.issn:{issns},from_publication_date:{from_date}",
+                    "filter": f"primary_location.source.issn:{chunk},from_publication_date:{from_date}",
                     "sort": "publication_date:desc",
                     "per-page": per_page,
                 },
@@ -168,10 +205,27 @@ def main():
             new_count += 1
         else:
             parsed["summary_zh"] = existing[parsed["id"]].get("summary_zh", "")
+            parsed["is_relevant"] = existing[parsed["id"]].get("is_relevant", True)
             existing[parsed["id"]] = parsed
 
+    # 若有設定 GEMINI_API_KEY，針對尚未生成摘要的論文進行 AI 審核與繁中摘要
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if gemini_key:
+        ai_done = 0
+        for p in sorted(existing.values(), key=lambda x: x.get("publication_date", ""), reverse=True):
+            if ai_done >= ai_max:
+                break
+            if p.get("summary_zh") or p.get("is_relevant") is False:
+                continue
+            relevant, summary = ai_review_and_summarize(p, gemini_key)
+            p["is_relevant"] = relevant
+            p["summary_zh"] = summary
+            ai_done += 1
+            time.sleep(1.5)
+        print(f"AI reviewed & summarized {ai_done} papers.")
+
     all_papers = sorted(
-        existing.values(),
+        [p for p in existing.values() if p.get("is_relevant", True)],
         key=lambda x: x.get("publication_date", ""),
         reverse=True,
     )
@@ -179,7 +233,7 @@ def main():
     with open(DATA_PATH, "w", encoding="utf-8") as f:
         json.dump(all_papers, f, ensure_ascii=False, indent=2)
 
-    print(f"Done! Added {new_count} new papers. Total papers: {len(all_papers)}")
+    print(f"Done! Added {new_count} new papers. Total relevant papers: {len(all_papers)}")
 
 
 if __name__ == "__main__":
