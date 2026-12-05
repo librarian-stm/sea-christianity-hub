@@ -1,7 +1,7 @@
 settings:
   mailto: "librarian-stm@users.noreply.github.com"
-  from_publication_date: "2020-01-01"
-  max_papers_store: 300
+  from_publication_date: "2015-01-01"
+  max_papers_store: 600
   max_ai_summaries_per_run: 15
   ai_sleep_seconds: 4.5
   gemini_models:
@@ -9,34 +9,42 @@ settings:
     - "gemini-2.5-flash-lite"
     - "gemini-2.0-flash"
 
-# OpenAlex 查詢組（自動匯入「最新論文」與「新書與專著」兩大分頁）
+# OpenAlex 查询组（强化马新、婆罗洲与中南半岛覆盖）
 queries:
   - name: "Malaysia & Singapore Christianity"
-    search: "Christianity OR church OR theology Malaysia Singapore"
+    search: "Christianity OR church OR theology OR mission Malaysia Singapore Malaya"
     types: "article|book|book-chapter"
-    per_page: 45
+    per_page: 120
+  - name: "Borneo, Sarawak & Sabah Christianity"
+    search: "Christianity OR church OR mission OR indigenous Sarawak Sabah Borneo"
+    types: "article|book|book-chapter"
+    per_page: 100
   - name: "Indonesia Christianity"
-    search: "Christianity OR church OR theology Indonesia"
+    search: "Christianity OR church OR theology Indonesia Java Sumatra Papua"
     types: "article|book|book-chapter"
-    per_page: 45
+    per_page: 100
   - name: "Philippines Christianity"
     search: "Christianity OR Catholic OR church OR theology Philippines"
     types: "article|book|book-chapter"
-    per_page: 45
-  - name: "Mainland SEA Christianity"
-    search: "Christianity OR church OR mission Thailand Myanmar Vietnam Cambodia Laos"
+    per_page: 100
+  - name: "Thailand & Myanmar Christianity"
+    search: "Christianity OR church OR mission OR Baptist OR Karen Thailand Myanmar Burma"
     types: "article|book|book-chapter"
-    per_page: 40
+    per_page: 120
+  - name: "Vietnam, Cambodia & Laos Christianity"
+    search: "Christianity OR Catholic OR church OR mission Vietnam Cambodia Laos Indochina"
+    types: "article|book|book-chapter"
+    per_page: 120
   - name: "Southeast Asia Theology & Missions"
-    search: "Southeast Asia Christianity theology mission Pentecostal"
+    search: "Southeast Asia Christianity theology mission Pentecostal ecumenical"
     types: "article|book|book-chapter"
-    per_page: 45
+    per_page: 100
   - name: "Southeast Asia Christian Monographs & Chapters"
-    search: "Christianity church theology Southeast Asia Malaysia Singapore Indonesia Philippines"
+    search: "Christianity church theology mission Southeast Asia Malaysia Singapore Indonesia Philippines"
     types: "book|book-chapter"
-    per_page: 45
+    per_page: 100
 
-# 雙重本地過濾規則
+# 双重本地过滤规则（补充马新与中南半岛细部地名）
 relevance:
   christianity_keywords:
     - "christian"
@@ -63,6 +71,11 @@ relevance:
     - "gospel"
     - "christology"
     - "pastoral"
+    - "ecumenical"
+    - "inculturation"
+    - "world christianity"
+    - "asian christianity"
+    - "catechist"
   sea_keywords:
     - "southeast asia"
     - "south-east asia"
@@ -72,7 +85,18 @@ relevance:
     - "malaysian"
     - "sarawak"
     - "sabah"
+    - "borneo"
     - "penang"
+    - "melaka"
+    - "malacca"
+    - "ipoh"
+    - "kuching"
+    - "sibu"
+    - "kota kinabalu"
+    - "johor"
+    - "perak"
+    - "selangor"
+    - "negeri sembilan"
     - "singapore"
     - "straits settlements"
     - "indonesia"
@@ -94,13 +118,30 @@ relevance:
     - "mindanao"
     - "thailand"
     - "siam"
+    - "thai"
+    - "bangkok"
+    - "chiang mai"
     - "myanmar"
     - "burma"
+    - "burmese"
+    - "yangon"
+    - "rangoon"
     - "karen"
     - "kachin"
+    - "shan"
+    - "chin"
     - "vietnam"
+    - "vietnamese"
+    - "hanoi"
+    - "saigon"
+    - "ho chi minh"
     - "cambodia"
+    - "khmer"
+    - "phnom penh"
     - "laos"
+    - "lao"
+    - "vientiane"
+    - "indochina"
     - "brunei"
 
 # 文獻類型定義
