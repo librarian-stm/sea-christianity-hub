@@ -179,11 +179,9 @@ topics:
     zh-hans: "天主教研究"
     keywords: ["catholic", "catholicism", "vatican", "pope", "jesuit", "dominican", "franciscan", "diocese", "parish", "mariology", "santo nino", "devotion"]
 
-# =====================================================================
 # 分頁 3：學術動態與徵稿（Conferences & CFPs）
-# =====================================================================
 conferences:
-  - status: "cfp_open" # 可填 cfp_open（徵稿中）或 upcoming（即將舉行）
+  - status: "cfp_open"
     date_display: "2027-07"
     deadline_display: "2027-02-28"
     url: "https://www.missionstudies.org/"
@@ -225,11 +223,9 @@ conferences:
       zh-hant: "面向東南亞神學教育者與博碩士研究者的年度論壇，聚焦建構性亞洲神學與神學教育更新。"
       zh-hans: "面向东南亚神学教育者与博硕士研究者的年度论坛，聚焦建构性亚洲神学与神学教育更新。"
 
-# =====================================================================
 # 分頁 4：獎助與神學招生（Grants & Admissions）
-# =====================================================================
 grants_admissions:
-  - kind: "admission" # 可填 grant（研究獎助）或 admission（神學招生）
+  - kind: "admission"
     deadline_display: "Rolling / Semester Intake"
     url: "https://www.stm2.edu.my/"
     title:
@@ -277,9 +273,7 @@ grants_admissions:
       zh-hant: "提供中英文雙語研究生課程，支持亞洲教會史、系統神學與聖經研究之高階學術訓練。"
       zh-hans: "提供中英文双语研究生课程，支持亚洲教会史、系统神学与圣经研究之高阶学术训练。"
 
-# =====================================================================
-# 分頁 5：期刊與機構名錄（Journals & Institutions）
-# =====================================================================
+# 分頁 5（上半）：核心學術期刊（Journals）
 journals:
   - code: "AJT"
     url: "https://www.atesea.net/asia-journal-of-theology/"
@@ -326,13 +320,156 @@ journals:
       zh-hant: "東南亞區域研究核心期刊，常刊登東南亞基督教史、殖民宣教與宗教社會學重要論文。"
       zh-hans: "东南亚区域研究核心期刊，常刊登东南亚基督教史、殖民宣教与宗教社会学重要论文。"
 
+# 分頁 5（下半）：神學院與研究機構（Institutions）
 institutions:
   - region_tag: "Malaysia"
-    url: "https://www.stm2.edu.my/"
+    url: "https://www.libopac.stm.edu.my/"
     title:
-      en: "Seminari Theoloji Malaysia (STM)"
-      zh-hant: "馬來西亞神學院（STM）"
-      zh-hans: "马来西亚神学院（STM）"
+      en: "Seminari Theoloji Malaysia (STM) — Library OPAC"
+      zh-hant: "馬來西亞神學院（STM）圖書館館藏目錄"
+      zh-hans: "马来西亚神学院（STM）图书馆馆藏目录"
     location:
       en: "Seremban, Negeri Sembilan, Malaysia"
-      zh-hant: "
+      zh-hant: "馬來西亞森美蘭州芙蓉"
+      zh-hans: "马来西亚森美兰州芙蓉"
+    description:
+      en: "Online public access catalog of Seminari Theoloji Malaysia, indexing multilingual theological books, theses, and Malaysian church history collections."
+      zh-hant: "馬來西亞神學院線上館藏查詢系統，收錄中、英、馬來文神學專書、學位論文與馬來西亞教會史文獻。"
+      zh-hans: "马来西亚神学院线上馆藏查询系统，收录中、英、马来文神学专书、学位论文与马来西亚教会史文献。"
+
+  - region_tag: "Singapore"
+    url: "https://www.ttc.edu.sg/"
+    title:
+      en: "Trinity Theological College (TTC)"
+      zh-hant: "新加坡三一神學院（TTC）"
+      zh-hans: "新加坡三一神学院（TTC）"
+    location:
+      en: "Singapore"
+      zh-hant: "新加坡"
+      zh-hans: "新加坡"
+    description:
+      en: "Union theological college founded in 1948, supporting the Centre for the Study of Christianity in Asia (CSCA)."
+      zh-hant: "創校於 1948 年之聯合神學院，設有「亞洲基督教研究中心（CSCA）」，出版多部東南亞教會史專著。"
+      zh-hans: "创校于 1948 年之联合神学院，设有“亚洲基督教研究中心（CSCA）”，出版多部东南亚教会史专著。"
+
+  - region_tag: "Indonesia"
+    url: "https://www.ukdw.ac.id/"
+    title:
+      en: "Universitas Kristen Duta Wacana (UKDW) — Faculty of Theology"
+      zh-hant: "印尼杜塔瓦卡納基督教大學神學院（UKDW）"
+      zh-hans: "印尼杜塔瓦卡纳基督教大学神学院（UKDW）"
+    location:
+      en: "Yogyakarta, Indonesia"
+      zh-hant: "印尼日惹"
+      zh-hans: "印尼日惹"
+    description:
+      en: "Major center for Indonesian Protestant theology, interreligious studies, and Javanese church history."
+      zh-hant: "印尼基督教神學、跨宗教研究與爪哇教會史的重要學術重鎮。"
+      zh-hans: "印尼基督教神学、跨宗教研究与爪哇教会史的重要学术重镇。"
+
+# 分頁 6：一手史料與數位典藏（Primary Sources & Archives）
+primary_sources:
+  - type_tag: "Institutional Repository"
+    url: "https://www.repository.stm.edu.my/"
+    title:
+      en: "Seminari Theoloji Malaysia (STM) — Institutional Repository"
+      zh-hant: "馬來西亞神學院（STM）學術機構典藏庫"
+      zh-hans: "马来西亚神学院（STM）学术机构典藏库"
+    curator:
+      en: "STM Library, Seremban"
+      zh-hant: "馬來西亞神學院圖書館"
+      zh-hans: "马来西亚神学院图书馆"
+    description:
+      en: "Digital repository hosting STM faculty publications, theological journals, dissertations, and Malaysian contextual theology papers."
+      zh-hant: "典藏馬來西亞神學院師生學術論文、神學期刊、博碩士論文與本地處境神學研究成果。"
+      zh-hans: "典藏马来西亚神学院师生学术论文、神学期刊、博硕士论文与本地处境神学研究成果。"
+
+  - type_tag: "Church Archives"
+    url: "https://www.archives.stm.edu.my/"
+    title:
+      en: "Seminari Theoloji Malaysia (STM) — Church History Archives"
+      zh-hant: "馬來西亞神學院（STM）教會歷史檔案館"
+      zh-hans: "马来西亚神学院（STM）教会历史档案馆"
+    curator:
+      en: "STM Archives, Seremban"
+      zh-hant: "馬來西亞神學院檔案館"
+      zh-hans: "马来西亚神学院档案馆"
+    description:
+      en: "Archival portal preserving primary historical records, church minutes, periodicals, and heritage documents of Malaysian Christianity."
+      zh-hant: "保存馬來西亞基督教一手歷史文獻、堂會與宗派會議紀錄、早期教會刊物及珍貴史料。"
+      zh-hans: "保存马来西亚基督教一手历史文献、堂会与宗派会议纪录、早期教会刊物及珍贵史料。"
+
+  - type_tag: "Curated Portal"
+    url: "https://roxborogh.com/"
+    title:
+      en: "John Roxborogh — Malaysian & Southeast Asian Church History Hub"
+      zh-hant: "John Roxborogh 個人學術站（馬來西亞與東南亞教會史總覽）"
+      zh-hans: "John Roxborogh 个人学术站（马来西亚与东南亚教会史总览）"
+    curator:
+      en: "Dr. John Roxborogh (Former STM Lecturer)"
+      zh-hant: "John Roxborogh 博士（前馬來西亞神學院教授）"
+      zh-hans: "John Roxborogh 博士（前马来西亚神学院教授）"
+    description:
+      en: "Comprehensive personal academic archive covering Malaysian and Singaporean church history, Presbyterian mission history, and historiographical guides."
+      zh-hant: "收錄馬來西亞與新加坡教會史專文、長老會宣教史研究與教會史治學指南，是研究馬新教會史的必備入口。"
+      zh-hans: "收录马来西亚与新加坡教会史专文、长老会宣教史研究与教会史治学指南，是研究马新教会史的必备入口。"
+
+  - type_tag: "Sub-Collection"
+    url: "https://roxborogh.com/malaysia.htm"
+    title:
+      en: "Roxborogh Archive: Malaysian Church History & Bibliography"
+      zh-hant: "Roxborogh 專題子頁：馬來西亞教會史文獻與書目"
+      zh-hans: "Roxborogh 专题子页：马来西亚教会史文献与书目"
+    curator:
+      en: "John Roxborogh Archive"
+      zh-hant: "John Roxborogh 數位典藏"
+      zh-hans: "John Roxborogh 数字典藏"
+    description:
+      en: "Dedicated bibliography, timeline notes, and historical essays on Christianity in Peninsular Malaysia, Sabah, and Sarawak."
+      zh-hant: "集中整理西馬、沙巴與砂拉越基督教發展史的專題論文、大事年表與核心參考書目。"
+      zh-hans: "集中整理西马、沙巴与砂拉越基督教发展史的专题论文、大事年表与核心参考书目。"
+
+  - type_tag: "Sub-Collection"
+    url: "https://roxborogh.com/presbyterian.htm"
+    title:
+      en: "Roxborogh Archive: Presbyterianism in Malaysia & Singapore"
+      zh-hant: "Roxborogh 專題子頁：馬來西亞與新加坡長老會史料"
+      zh-hans: "Roxborogh 专题子页：马来西亚与新加坡长老会史料"
+    curator:
+      en: "John Roxborogh Archive"
+      zh-hant: "John Roxborogh 數位典藏"
+      zh-hans: "John Roxborogh 数字典藏"
+    description:
+      en: "Primary source notes and historical surveys of English Presbyterian Mission, Straits Settlements congregations, and Chinese Presbyterian churches."
+      zh-hant: "收錄英國長老會差會、海峽殖民地堂會及華人長老會發展之一手史料索引與研究論文。"
+      zh-hans: "收录英国长老会差会、海峡殖民地堂会及华人长老会发展之一手史料索引与研究论文。"
+
+  - type_tag: "Digital Archive"
+    url: "https://digital.soas.ac.uk/"
+    title:
+      en: "SOAS Digital Collections — Missionary Archives (Southeast Asia)"
+      zh-hant: "倫敦大學亞非學院（SOAS）數位典藏：東南亞差會檔案"
+      zh-hans: "伦敦大学亚非学院（SOAS）数字典藏：东南亚差会档案"
+    curator:
+      en: "SOAS University of London"
+      zh-hant: "倫敦大學亞非學院圖書館"
+      zh-hans: "伦敦大学亚非学院图书馆"
+    description:
+      en: "Digitized correspondence, reports, and photographs from the London Missionary Society (LMS) and English Presbyterian Mission in Malaya and Singapore."
+      zh-hant: "包含倫敦會（LMS）與英國長老會差會早年在馬六甲、檳城與新加坡的書信、報告與歷史影像數位檔。"
+      zh-hans: "包含伦敦会（LMS）与英国长老会差会早年在马六甲、槟城与新加坡的书信、报告与历史影像数字档。"
+
+  - type_tag: "Digital Archive"
+    url: "https://divinity.library.yale.edu/daymissions/"
+    title:
+      en: "Yale Divinity Library — Day Missions Collection"
+      zh-hant: "耶魯大學神學院圖書館：戴氏宣教史特藏（Day Missions）"
+      zh-hans: "耶鲁大学神学院图书馆：戴氏宣教史特藏（Day Missions）"
+    curator:
+      en: "Yale University Divinity School"
+      zh-hant: "耶魯大學神學院圖書館"
+      zh-hans: "耶鲁大学神学院图书馆"
+    description:
+      en: "Extensive archival guides and digitized missionary periodicals documenting Protestant and Catholic missions across the Philippines, Indonesia, and Mainland SEA."
+      zh-hant: "典藏豐富菲律賓、印尼與中南半島宣教期刊、年鑑與檔案目錄指南。"
+      zh-hans: "典藏丰富菲律宾、印尼与中南半岛宣教期刊、年鉴与档案目录指南。"
