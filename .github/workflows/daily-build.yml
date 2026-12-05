@@ -44,3 +44,7 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: deploy --assets=dist --name=sea-christianity-hub --compatibility-date=2026-12-05
+      - name: Fetch latest papers from OpenAlex
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/fetch_openalex.py
