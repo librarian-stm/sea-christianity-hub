@@ -16,99 +16,162 @@ DIST_DIR = ROOT / "dist"
 UI_TEXT = {
     "en": {
         "html_lang": "en",
-        "site_title": "Southeast Asian Christianity & Theology Hub",
-        "site_subtitle": "Automated bibliographic index of recent scholarship, monographs, and primary archives on Christianity in Southeast Asia.",
+        "site_title": "Southeast Asian Christianity & Theology Portal",
+        "site_subtitle": "Automated bibliographic index, monographs, academic announcements, and archival directory for Southeast Asian Christianity.",
         "updated_label": "Last updated",
         "total_works": "indexed works",
+        "tab_articles": "Journal Articles",
+        "tab_books": "Books & Monographs",
+        "tab_conferences": "Conferences & CFPs",
+        "tab_grants": "Grants & Admissions",
+        "tab_directory": "Journals & Institutions",
+        "tab_archives": "Primary Sources & Archives",
         "search_placeholder": "Search title, author, journal, or abstract...",
-        "filter_type": "Document Type",
+        "section_search_placeholder": "Filter items in this section...",
+        "filter_book_subtype": "Publication Form",
         "filter_region": "Subregion",
         "filter_topic": "Research Topic",
         "all_label": "All",
-        "reset_filters": "Reset filters",
+        "reset_filters": "Reset All",
+        "quick_portals": "Featured Portals",
         "showing_prefix": "Showing",
-        "showing_suffix": "works",
-        "no_results": "No works match the current filters. Try clearing one of the selections.",
+        "showing_suffix": "items",
+        "no_results": "No records match the current filters. Try clearing one of the selections.",
         "open_access": "Open Access",
         "view_source": "View Record",
         "read_oa": "Open PDF / Full Text",
         "add_basket": "+ Cite Basket",
         "in_basket": "✓ In Basket",
         "basket_title": "Bibliography Basket",
-        "basket_empty": "Your basket is empty. Click '+ Cite Basket' on any work to collect BibTeX entries.",
+        "basket_empty": "Your basket is empty. Click '+ Cite Basket' on any article or book to collect BibTeX entries.",
         "copy_bibtex": "Copy BibTeX",
         "download_bibtex": "Download .bib",
         "clear_basket": "Clear",
         "copied_msg": "Copied to clipboard!",
-        "resources_heading": "Primary Sources, Archives & Institutions",
-        "resources_sub": "Selected digital archives and research portals for Southeast Asian church history and theology.",
-        "visit_resource": "Visit Resource →",
         "summary_pending": "AI summary pending next scheduled update.",
-        "footer_note": "Data sourced from OpenAlex & curated archives. Maintained automatically for open scholarly discovery.",
+        "conf_heading": "Academic Conferences & Calls for Papers",
+        "conf_sub": "Upcoming symposia, consultations, and CFP deadlines relevant to Southeast Asian Christianity.",
+        "status_cfp_open": "CFP Open",
+        "status_upcoming": "Upcoming",
+        "deadline_label": "Deadline",
+        "date_label": "Date",
+        "location_label": "Location",
+        "grants_heading": "Research Fellowships & Seminary Admissions",
+        "grants_sub": "Visiting scholar grants, theological degree programs, and postgraduate study opportunities.",
+        "kind_grant": "Research Grant",
+        "kind_admission": "Seminary Admission",
+        "journals_heading": "Core Academic Journals",
+        "institutions_heading": "Seminaries & Research Centers",
+        "archives_heading": "Primary Sources, Digital Archives & Bibliographies",
+        "archives_sub": "Curated historical collections, John Roxborogh's Malaysian & SEA church history guides, and missionary archives.",
+        "visit_link": "Visit Official Page →",
+        "footer_note": "Bibliographic metadata automatically indexed via OpenAlex & curated scholarly portals. Built for open academic research.",
     },
     "zh-hant": {
         "html_lang": "zh-Hant",
-        "site_title": "東南亞基督教與神學研究索引",
-        "site_subtitle": "自動追蹤東南亞基督教研究、教會史與處境神學最新期刊論文、專書與一手史料。",
+        "site_title": "東南亞基督教與神學研究資訊網",
+        "site_subtitle": "整合東南亞基督教最新論文、專書出版、會議徵稿、神學招生、核心期刊與一手教會史料之學術入口。",
         "updated_label": "最後更新",
         "total_works": "筆收錄文獻",
+        "tab_articles": "最新論文",
+        "tab_books": "新書與專著",
+        "tab_conferences": "學術動態與徵稿",
+        "tab_grants": "獎助與神學招生",
+        "tab_directory": "期刊與機構名錄",
+        "tab_archives": "一手史料與典藏",
         "search_placeholder": "搜尋中英文標題、作者、期刊或摘要關鍵字...",
-        "filter_type": "文獻類型",
+        "section_search_placeholder": "篩選本欄目條目關鍵字...",
+        "filter_book_subtype": "出版形式",
         "filter_region": "次區域",
         "filter_topic": "專題分類",
         "all_label": "全部",
         "reset_filters": "重設篩選",
+        "quick_portals": "常用學術入口",
         "showing_prefix": "顯示",
-        "showing_suffix": "筆文獻",
-        "no_results": "目前篩選條件下尚無符合文獻，請嘗試放寬條件或重設篩選。",
+        "showing_suffix": "筆結果",
+        "no_results": "目前篩選條件下尚無符合資料，請嘗試放寬條件或重設篩選。",
         "open_access": "開放取用 OA",
         "view_source": "查看來源",
         "read_oa": "閱讀全文",
         "add_basket": "＋ 加入書目籃",
         "in_basket": "✓ 已在書目籃",
         "basket_title": "書目籃與 BibTeX 匯出",
-        "basket_empty": "書目籃目前為空。點選任意文獻的「＋ 加入書目籃」即可批量匯出 BibTeX。",
+        "basket_empty": "書目籃目前為空。點選任意論文或專書的「＋ 加入書目籃」即可批量匯出 BibTeX。",
         "copy_bibtex": "複製 BibTeX",
         "download_bibtex": "下載 .bib 檔",
         "clear_basket": "清空",
         "copied_msg": "已複製到剪貼簿！",
-        "resources_heading": "一手史料、數位典藏與研究機構",
-        "resources_sub": "精選東南亞教會史與神學研究之重要文獻庫與機構入口。",
-        "visit_resource": "前往資源 →",
         "summary_pending": "中文 AI 摘要將於下次自動排程補齊。",
-        "footer_note": "書目資料自動採集自 OpenAlex 與精選史料庫，供華語及國際東南亞神學研究社群免費使用。",
+        "conf_heading": "學術動態與會議徵稿（CFP）",
+        "conf_sub": "東南亞基督教研究、宣教學與亞洲神學相關之研討會與論文徵稿訊息。",
+        "status_cfp_open": "徵稿中",
+        "status_upcoming": "即將舉行",
+        "deadline_label": "截稿／報名期限",
+        "date_label": "舉辦時間",
+        "location_label": "地點",
+        "grants_heading": "訪問學人獎助與神學院招生",
+        "grants_sub": "東南亞及國際神學研究基金、訪問學人計畫與碩博士學程招生資訊。",
+        "kind_grant": "研究獎助",
+        "kind_admission": "神學招生",
+        "journals_heading": "核心學術期刊名錄",
+        "institutions_heading": "神學院與研究機構名錄",
+        "archives_heading": "一手史料、數位典藏與專題書目",
+        "archives_sub": "精選東南亞教會史文獻庫，涵蓋 John Roxborogh 馬新教會史專題站與海外差會檔案典藏。",
+        "visit_link": "前往官方頁面 →",
+        "footer_note": "書目資料自動採集自 OpenAlex 並結合人工策展名錄，供華語及國際東南亞神學研究社群免費使用。",
     },
     "zh-hans": {
         "html_lang": "zh-Hans",
-        "site_title": "东南亚基督教与神学研究索引",
-        "site_subtitle": "自动追踪东南亚基督教研究、教会史与处境神学最新期刊论文、专书与一手史料。",
+        "site_title": "东南亚基督教与神学研究资讯网",
+        "site_subtitle": "整合东南亚基督教最新论文、专书出版、会议征稿、神学招生、核心期刊与一手教会史料之学术入口。",
         "updated_label": "最后更新",
         "total_works": "条收录文献",
+        "tab_articles": "最新论文",
+        "tab_books": "新书与专著",
+        "tab_conferences": "学术动态与征稿",
+        "tab_grants": "奖助与神学招生",
+        "tab_directory": "期刊与机构名录",
+        "tab_archives": "一手史料与典藏",
         "search_placeholder": "搜索中英文标题、作者、期刊或摘要关键词...",
-        "filter_type": "文献类型",
+        "section_search_placeholder": "筛选本栏目条目关键词...",
+        "filter_book_subtype": "出版形式",
         "filter_region": "次区域",
         "filter_topic": "专题分类",
         "all_label": "全部",
         "reset_filters": "重置筛选",
+        "quick_portals": "常用学术入口",
         "showing_prefix": "显示",
-        "showing_suffix": "条文献",
-        "no_results": "当前筛选条件下暂无符合文献，请尝试放宽条件或重置筛选。",
+        "showing_suffix": "条结果",
+        "no_results": "当前筛选条件下暂无符合资料，请尝试放宽条件或重置筛选。",
         "open_access": "开放获取 OA",
         "view_source": "查看来源",
         "read_oa": "阅读全文",
         "add_basket": "＋ 加入书目篮",
         "in_basket": "✓ 已在书目篮",
         "basket_title": "书目篮与 BibTeX 导出",
-        "basket_empty": "书目篮目前为空。点击任意文献的“＋ 加入书目篮”即可批量导出 BibTeX。",
+        "basket_empty": "书目篮目前为空。点击任意论文或专书的“＋ 加入书目篮”即可批量导出 BibTeX。",
         "copy_bibtex": "复制 BibTeX",
         "download_bibtex": "下载 .bib 文件",
         "clear_basket": "清空",
         "copied_msg": "已复制到剪贴板！",
-        "resources_heading": "一手史料、数字典藏与研究机构",
-        "resources_sub": "精选东南亚教会史与神学研究之重要文献库与机构入口。",
-        "visit_resource": "前往资源 →",
         "summary_pending": "中文 AI 摘要将于下次自动排程补齐。",
-        "footer_note": "书目数据自动采集自 OpenAlex 与精选史料库，供华语及国际东南亚神学研究社群免费使用。",
+        "conf_heading": "学术动态与会议征稿（CFP）",
+        "conf_sub": "东南亚基督教研究、宣教学与亚洲神学相关之研讨会与论文征稿讯息。",
+        "status_cfp_open": "征稿中",
+        "status_upcoming": "即将举行",
+        "deadline_label": "截稿／报名期限",
+        "date_label": "举办时间",
+        "location_label": "地点",
+        "grants_heading": "访问学者奖助与神学院招生",
+        "grants_sub": "东南亚及国际神学研究基金、访问学者计划与硕博士学程招生资讯。",
+        "kind_grant": "研究奖助",
+        "kind_admission": "神学招生",
+        "journals_heading": "核心学术期刊名录",
+        "institutions_heading": "神学院与研究机构名录",
+        "archives_heading": "一手史料、数字典藏与专题书目",
+        "archives_sub": "精选东南亚教会史文献库，涵盖 John Roxborogh 马新教会史专题站与海外差会档案典藏。",
+        "visit_link": "前往官方页面 →",
+        "footer_note": "书目数据自动采集自 OpenAlex 并结合人工策展名录，供华语及国际东南亚神学研究社群免费使用。",
     },
 }
 
@@ -140,7 +203,7 @@ def make_bibtex(paper: dict) -> str:
         else:
             fields.append(f"  publisher = {{{venue}}}")
     if paper.get("doi"):
-        doi_clean = paper["doi"].replace("[https://doi.org/](https://doi.org/)", "").replace("[http://doi.org/](http://doi.org/)", "")
+        doi_clean = paper["doi"].replace("https://doi.org/", "").replace("http://doi.org/", "")
         fields.append(f"  doi = {{{clean(doi_clean)}}}")
     if paper.get("url"):
         fields.append(f"  url = {{{clean(paper['url'])}}}")
@@ -154,7 +217,7 @@ def build_root_redirect() -> str:
 <head>
   <meta charset="utf-8">
   <meta http-equiv="refresh" content="0; url=/en/">
-  <title>Southeast Asian Christianity &amp; Theology Hub</title>
+  <title>Southeast Asian Christianity &amp; Theology Portal</title>
 </head>
 <body>
   <p>Redirecting... Choose language:
@@ -165,6 +228,75 @@ def build_root_redirect() -> str:
 </body>
 </html>
 """
+
+
+def build_facet_counts(items: list[dict], regions_cfg: dict, topics_cfg: dict) -> tuple[dict, dict]:
+    r_counts = {k: 0 for k in regions_cfg}
+    t_counts = {k: 0 for k in topics_cfg}
+    for p in items:
+        for r in p.get("regions") or []:
+            if r in r_counts:
+                r_counts[r] += 1
+        for t in p.get("topics") or []:
+            if t in t_counts:
+                t_counts[t] += 1
+    return r_counts, t_counts
+
+
+def prepare_work_item(p: dict, lang: str, ui: dict, work_types_cfg: dict, regions_cfg: dict, topics_cfg: dict) -> dict:
+    if lang == "zh-hant":
+        disp_title = p.get("title_zh_hant") or p.get("title", "")
+        disp_summary = p.get("summary_zh_hant") or p.get("summary_en") or p.get("abstract") or ui["summary_pending"]
+    elif lang == "zh-hans":
+        disp_title = p.get("title_zh_hans") or p.get("title_zh_hant") or p.get("title", "")
+        disp_summary = p.get("summary_zh_hans") or p.get("summary_zh_hant") or p.get("summary_en") or p.get("abstract") or ui["summary_pending"]
+    else:
+        disp_title = p.get("title", "")
+        disp_summary = p.get("summary_en") or p.get("abstract") or ui["summary_pending"]
+
+    search_blob = " ".join([
+        p.get("title", ""),
+        p.get("title_zh_hant", ""),
+        p.get("title_zh_hans", ""),
+        " ".join(p.get("authors") or []),
+        p.get("venue", ""),
+        disp_summary,
+    ]).lower()
+
+    wt = p.get("work_type", "article")
+    wt_label = (work_types_cfg.get(wt) or {}).get(lang, wt)
+
+    region_items = [
+        {"key": r, "label": regions_cfg[r][lang]}
+        for r in (p.get("regions") or [])
+        if r in regions_cfg
+    ]
+    topic_items = [
+        {"key": t, "label": topics_cfg[t][lang]}
+        for t in (p.get("topics") or [])
+        if t in topics_cfg
+    ]
+
+    return {
+        "id": p["id"],
+        "display_title": disp_title,
+        "original_title": p.get("title", ""),
+        "show_original_title": disp_title.strip().lower() != p.get("title", "").strip().lower(),
+        "summary": disp_summary,
+        "authors_str": ", ".join(p.get("authors") or []) or "Unknown",
+        "year": p.get("year") or "",
+        "venue": p.get("venue") or "",
+        "url": p.get("url") or "",
+        "oa_url": p.get("oa_url") or "",
+        "is_oa": bool(p.get("is_oa")),
+        "work_type": wt,
+        "work_type_label": wt_label,
+        "regions": region_items,
+        "topics": topic_items,
+        "regions_attr": ",".join(r["key"] for r in region_items),
+        "topics_attr": ",".join(t["key"] for t in topic_items),
+        "search_blob": search_blob,
+    }
 
 
 def main() -> None:
@@ -181,25 +313,19 @@ def main() -> None:
     work_types_cfg = config.get("work_types", {})
     regions_cfg = config.get("regions", {})
     topics_cfg = config.get("topics", {})
-    resources_cfg = config.get("curated_resources", [])
 
-    # 計算各維度筆數
-    type_counts = {k: 0 for k in work_types_cfg}
-    region_counts = {k: 0 for k in regions_cfg}
-    topic_counts = {k: 0 for k in topics_cfg}
+    raw_articles = [p for p in papers if p.get("work_type", "article") == "article"]
+    raw_books = [p for p in papers if p.get("work_type") in ("book", "book-chapter")]
+
+    art_r_counts, art_t_counts = build_facet_counts(raw_articles, regions_cfg, topics_cfg)
+    book_r_counts, book_t_counts = build_facet_counts(raw_books, regions_cfg, topics_cfg)
+    book_subtype_counts = {
+        "book": sum(1 for p in raw_books if p.get("work_type") == "book"),
+        "book-chapter": sum(1 for p in raw_books if p.get("work_type") == "book-chapter"),
+    }
 
     bibtex_map: dict[str, dict] = {}
     for p in papers:
-        wt = p.get("work_type", "article")
-        if wt in type_counts:
-            type_counts[wt] += 1
-        for r in p.get("regions", []):
-            if r in region_counts:
-                region_counts[r] += 1
-        for t in p.get("topics", []):
-            if t in topic_counts:
-                topic_counts[t] += 1
-
         bibtex_map[p["id"]] = {
             "title": p.get("title", ""),
             "year": p.get("year", ""),
@@ -221,94 +347,109 @@ def main() -> None:
 
     for lang in ("en", "zh-hant", "zh-hans"):
         ui = UI_TEXT[lang]
-        prepared_papers = []
-        for p in papers:
-            if lang == "zh-hant":
-                disp_title = p.get("title_zh_hant") or p.get("title", "")
-                disp_summary = p.get("summary_zh_hant") or p.get("summary_en") or p.get("abstract") or ui["summary_pending"]
-            elif lang == "zh-hans":
-                disp_title = p.get("title_zh_hans") or p.get("title_zh_hant") or p.get("title", "")
-                disp_summary = p.get("summary_zh_hans") or p.get("summary_zh_hant") or p.get("summary_en") or p.get("abstract") or ui["summary_pending"]
-            else:
-                disp_title = p.get("title", "")
-                disp_summary = p.get("summary_en") or p.get("abstract") or ui["summary_pending"]
 
-            search_blob = " ".join([
-                p.get("title", ""),
-                p.get("title_zh_hant", ""),
-                p.get("title_zh_hans", ""),
-                " ".join(p.get("authors") or []),
-                p.get("venue", ""),
-                disp_summary,
-            ]).lower()
+        articles_prepared = [
+            prepare_work_item(p, lang, ui, work_types_cfg, regions_cfg, topics_cfg)
+            for p in raw_articles
+        ]
+        books_prepared = [
+            prepare_work_item(p, lang, ui, work_types_cfg, regions_cfg, topics_cfg)
+            for p in raw_books
+        ]
 
-            wt = p.get("work_type", "article")
-            wt_label = (work_types_cfg.get(wt) or {}).get(lang, wt)
+        art_region_filters = [{"key": k, "label": cfg[lang], "count": art_r_counts[k]} for k, cfg in regions_cfg.items()]
+        art_topic_filters = [{"key": k, "label": cfg[lang], "count": art_t_counts[k]} for k, cfg in topics_cfg.items()]
 
-            region_items = [
-                {"key": r, "label": regions_cfg[r][lang]}
-                for r in (p.get("regions") or [])
-                if r in regions_cfg
-            ]
-            topic_items = [
-                {"key": t, "label": topics_cfg[t][lang]}
-                for t in (p.get("topics") or [])
-                if t in topics_cfg
-            ]
+        book_subtype_filters = [
+            {"key": k, "label": (work_types_cfg.get(k) or {}).get(lang, k), "count": book_subtype_counts[k]}
+            for k in ("book", "book-chapter")
+        ]
+        book_region_filters = [{"key": k, "label": cfg[lang], "count": book_r_counts[k]} for k, cfg in regions_cfg.items()]
+        book_topic_filters = [{"key": k, "label": cfg[lang], "count": book_t_counts[k]} for k, cfg in topics_cfg.items()]
 
-            prepared_papers.append({
-                "id": p["id"],
-                "display_title": disp_title,
-                "original_title": p.get("title", ""),
-                "show_original_title": disp_title.strip().lower() != p.get("title", "").strip().lower(),
-                "summary": disp_summary,
-                "authors_str": ", ".join(p.get("authors") or []) or "Unknown",
-                "year": p.get("year") or "",
-                "venue": p.get("venue") or "",
-                "url": p.get("url") or "",
-                "oa_url": p.get("oa_url") or "",
-                "is_oa": bool(p.get("is_oa")),
-                "work_type": wt,
-                "work_type_label": wt_label,
-                "regions": region_items,
-                "topics": topic_items,
-                "regions_attr": ",".join(r["key"] for r in region_items),
-                "topics_attr": ",".join(t["key"] for t in topic_items),
-                "search_blob": search_blob,
+        conferences = []
+        for c in config.get("conferences", []):
+            st = c.get("status", "upcoming")
+            conferences.append({
+                "status": st,
+                "status_label": ui["status_cfp_open"] if st == "cfp_open" else ui["status_upcoming"],
+                "date_display": c.get("date_display", ""),
+                "deadline_display": c.get("deadline_display", ""),
+                "url": c.get("url", "#"),
+                "title": c["title"][lang],
+                "organizer": c["organizer"][lang],
+                "location": c["location"][lang],
+                "description": c["description"][lang],
+                "search_blob": f"{c['title']['en']} {c['title'][lang]} {c['organizer'][lang]} {c['location'][lang]} {c['description'][lang]}".lower(),
             })
 
-        type_filters = [
-            {"key": k, "label": cfg[lang], "count": type_counts[k]}
-            for k, cfg in work_types_cfg.items()
-        ]
-        region_filters = [
-            {"key": k, "label": cfg[lang], "count": region_counts[k]}
-            for k, cfg in regions_cfg.items()
-        ]
-        topic_filters = [
-            {"key": k, "label": cfg[lang], "count": topic_counts[k]}
-            for k, cfg in topics_cfg.items()
-        ]
-        resources = [
+        grants = []
+        for g in config.get("grants_admissions", []):
+            kd = g.get("kind", "grant")
+            grants.append({
+                "kind": kd,
+                "kind_label": ui["kind_grant"] if kd == "grant" else ui["kind_admission"],
+                "deadline_display": g.get("deadline_display", ""),
+                "url": g.get("url", "#"),
+                "title": g["title"][lang],
+                "institution": g["institution"][lang],
+                "description": g["description"][lang],
+                "search_blob": f"{g['title']['en']} {g['title'][lang]} {g['institution'][lang]} {g['description'][lang]}".lower(),
+            })
+
+        journals = [
             {
-                "url": r["url"],
-                "category": r["category"][lang],
-                "title": r["title"][lang],
-                "description": r["description"][lang],
+                "code": j.get("code", ""),
+                "url": j.get("url", "#"),
+                "title": j["title"][lang],
+                "publisher": j["publisher"][lang],
+                "description": j["description"][lang],
+                "search_blob": f"{j.get('code', '')} {j['title']['en']} {j['title'][lang]} {j['publisher'][lang]} {j['description'][lang]}".lower(),
             }
-            for r in resources_cfg
+            for j in config.get("journals", [])
+        ]
+
+        institutions = [
+            {
+                "region_tag": inst.get("region_tag", ""),
+                "url": inst.get("url", "#"),
+                "title": inst["title"][lang],
+                "location": inst["location"][lang],
+                "description": inst["description"][lang],
+                "search_blob": f"{inst.get('region_tag', '')} {inst['title']['en']} {inst['title'][lang]} {inst['location'][lang]} {inst['description'][lang]}".lower(),
+            }
+            for inst in config.get("institutions", [])
+        ]
+
+        primary_sources = [
+            {
+                "type_tag": ps.get("type_tag", ""),
+                "url": ps.get("url", "#"),
+                "title": ps["title"][lang],
+                "curator": ps["curator"][lang],
+                "description": ps["description"][lang],
+                "search_blob": f"{ps.get('type_tag', '')} {ps['title']['en']} {ps['title'][lang]} {ps['curator'][lang]} {ps['description'][lang]}".lower(),
+            }
+            for ps in config.get("primary_sources", [])
         ]
 
         html = template.render(
             lang=lang,
             ui=ui,
             updated_at=myt_now,
-            total_count=len(prepared_papers),
-            papers=prepared_papers,
-            type_filters=type_filters,
-            region_filters=region_filters,
-            topic_filters=topic_filters,
-            resources=resources,
+            total_count=len(papers),
+            articles=articles_prepared,
+            books=books_prepared,
+            art_region_filters=art_region_filters,
+            art_topic_filters=art_topic_filters,
+            book_subtype_filters=book_subtype_filters,
+            book_region_filters=book_region_filters,
+            book_topic_filters=book_topic_filters,
+            conferences=conferences,
+            grants=grants,
+            journals=journals,
+            institutions=institutions,
+            primary_sources=primary_sources,
             bibtex_json=bibtex_json,
         )
 
@@ -317,7 +458,7 @@ def main() -> None:
         (out_dir / "index.html").write_text(html, encoding="utf-8")
 
     (DIST_DIR / "index.html").write_text(build_root_redirect(), encoding="utf-8")
-    print(f"[DONE] Built static site in {DIST_DIR} ({len(papers)} works × 3 languages)")
+    print(f"[DONE] Built 6-tab academic portal in {DIST_DIR} ({len(articles_prepared)} articles, {len(books_prepared)} books/chapters)")
 
 
 if __name__ == "__main__":
