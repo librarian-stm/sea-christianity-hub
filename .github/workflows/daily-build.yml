@@ -44,5 +44,14 @@ jobs:
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }} # 若原 workflow 未配置此 Secret，删除此行即可
-          command: deploy --assets=./dist --name=sea-christianity-hub --compatibility-date=2026-01-01
+          command: |
+            cat <<'EOF' > wrangler.jsonc
+            {
+              "name": "sea-christianity-hub",
+              "compatibility_date": "2026-12-05",
+              "assets": {
+                "directory": "./dist"
+              }
+            }
+            EOF
+            npx wrangler deploy
