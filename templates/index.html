@@ -1,251 +1,566 @@
 <!DOCTYPE html>
-<html lang="{{ lang }}">
+<html lang="{{ ui.html_lang }}">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ site_title }}</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ ui.site_title }}</title>
   <style>
     :root {
-      --bg: #f8f9fa; --card: #ffffff; --text: #1f2937;
-      --muted: #6b7280; --accent: #1e3a5f; --border: #e5e7eb; --oa: #047857;
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --ink: #1f2428;
+      --muted: #5a636c;
+      --border: #e4e1da;
+      --accent: #1d4e56;
+      --accent-soft: #e6f0f1;
+      --book-bg: #fdf1e6;
+      --book-ink: #9a4412;
+      --chapter-bg: #eef0fb;
+      --chapter-ink: #374299;
+      --article-bg: #e7f4ef;
+      --article-ink: #165e45;
+      --radius: 10px;
     }
-    body { font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif; background: var(--bg); color: var(--text); margin: 0; padding-bottom: 80px; line-height: 1.6; }
-    header { background: var(--accent); color: #fff; padding: 1.5rem 1rem 0; }
-    .container { max-width: 960px; margin: 0 auto; padding: 0 1rem; }
-    .header-top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; }
-    .lang-switch a { color: #dbeafe; text-decoration: none; margin-left: 0.75rem; font-size: 0.9rem; }
-    .lang-switch a.active { color: #fff; font-weight: bold; text-decoration: underline; }
-    .meta-bar { font-size: 0.85rem; color: #cbd5e1; margin-top: 0.4rem; }
-    .nav-tabs { display: flex; gap: 1.25rem; margin-top: 1.1rem; }
-    .nav-tab { background: none; border: none; color: #cbd5e1; font-size: 0.95rem; padding: 0.6rem 0.2rem; cursor: pointer; border-bottom: 3px solid transparent; font-weight: 500; }
-    .nav-tab.active { color: #fff; border-bottom-color: #60a5fa; font-weight: 700; }
-    .controls { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; margin: 1.25rem 0; }
-    .search-row { display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: center; }
-    input[type="search"] { flex: 1; min-width: 220px; padding: 0.55rem 0.75rem; border: 1px solid var(--border); border-radius: 6px; font-size: 0.95rem; }
-    .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
-    .tag-btn { background: #f3f4f6; border: 1px solid var(--border); border-radius: 999px; padding: 0.25rem 0.75rem; font-size: 0.85rem; cursor: pointer; }
-    .tag-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .paper-card, .res-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.1rem 1.25rem; margin-bottom: 0.9rem; }
-    .paper-head { display: flex; gap: 0.75rem; align-items: flex-start; }
-    .paper-title { font-size: 1.08rem; font-weight: 600; margin: 0; }
-    .paper-title a { color: var(--accent); text-decoration: none; }
-    .paper-title a:hover { text-decoration: underline; }
-    .paper-meta { font-size: 0.88rem; color: var(--muted); margin: 0.35rem 0; }
-    .badge { display: inline-block; font-size: 0.75rem; padding: 0.1rem 0.5rem; border-radius: 4px; background: #eef2ff; color: #3730a3; margin-right: 0.35rem; }
-    .badge.oa { background: #d1fae5; color: var(--oa); font-weight: 600; }
-    .abstract { font-size: 0.9rem; color: #374151; margin-top: 0.5rem; }
-    .card-actions { margin-top: 0.6rem; display: flex; gap: 0.6rem; font-size: 0.85rem; flex-wrap: wrap; }
-    .btn-sm { background: #fff; border: 1px solid var(--border); border-radius: 5px; padding: 0.25rem 0.6rem; cursor: pointer; font-size: 0.82rem; text-decoration: none; color: inherit; }
-    .btn-sm:hover { background: #f3f4f6; }
-    .section-title { font-size: 1.15rem; color: var(--accent); margin: 1.5rem 0 0.8rem; border-left: 4px solid var(--accent); padding-left: 0.6rem; }
-    .basket-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #111827; color: #fff; padding: 0.75rem 1rem; display: none; justify-content: center; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
-    .basket-inner { max-width: 960px; width: 100%; display: flex; justify-content: space-between; align-items: center; }
-    .btn-primary { background: #2563eb; color: #fff; border: none; border-radius: 6px; padding: 0.45rem 0.9rem; cursor: pointer; font-weight: 600; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Noto Sans SC", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding-bottom: 84px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 28px 0 24px;
+      border-bottom: 4px solid #c59b5f;
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.65rem; letter-spacing: 0.01em; }
+    .subtitle { margin: 0; color: #dbe7e9; font-size: 0.95rem; max-width: 700px; }
+    .lang-nav { display: flex; gap: 6px; flex-shrink: 0; }
+    .lang-nav a {
+      color: #e2eff0;
+      border: 1px solid rgba(255,255,255,0.35);
+      padding: 5px 11px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+    .lang-nav a.active { background: #fff; color: var(--accent); font-weight: 600; text-decoration: none; }
+    .meta-bar {
+      margin-top: 14px;
+      font-size: 0.84rem;
+      color: #cfe0e2;
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .filter-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin: 22px 0 18px;
+    }
+    .search-row { display: flex; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+    .search-row input {
+      flex: 1;
+      min-width: 240px;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    .btn-reset {
+      padding: 9px 14px;
+      border: 1px solid var(--border);
+      background: #faf9f6;
+      color: var(--muted);
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+    .btn-reset:hover { background: #efede8; color: var(--ink); }
+
+    .filter-group { margin-top: 12px; }
+    .filter-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 7px;
+    }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 7px; }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .filter-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .filter-btn .cnt { opacity: 0.72; font-size: 0.78rem; margin-left: 3px; }
+
+    .status-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0 2px 14px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .paper-list { display: grid; gap: 14px; }
+    .paper-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+    .card-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 8px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 5px;
+      font-size: 0.77rem;
+      font-weight: 600;
+    }
+    .badge-article { background: var(--article-bg); color: var(--article-ink); }
+    .badge-book { background: var(--book-bg); color: var(--book-ink); }
+    .badge-book-chapter { background: var(--chapter-bg); color: var(--chapter-ink); }
+    .badge-oa { background: #e8f5e9; color: #256029; border: 1px solid #c8e6c9; }
+    .badge-region { background: #f2f1ec; color: #495057; font-weight: 500; }
+    .badge-topic {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .paper-title { margin: 0 0 4px; font-size: 1.12rem; line-height: 1.4; }
+    .paper-orig-title { margin: 0 0 6px; font-size: 0.9rem; color: var(--muted); }
+    .paper-meta { font-size: 0.86rem; color: var(--muted); margin-bottom: 10px; }
+    .paper-summary { margin: 0 0 12px; font-size: 0.93rem; color: #2c3338; }
+
+    .card-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .action-link, .cite-btn {
+      font-size: 0.84rem;
+      padding: 5px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #faf9f6;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .action-link:hover, .cite-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+    .cite-btn.saved { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    .empty-state {
+      display: none;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .resources-section { margin-top: 40px; }
+    .resources-section h2 { margin: 0 0 4px; font-size: 1.25rem; }
+    .resources-sub { margin: 0 0 16px; color: var(--muted); font-size: 0.9rem; }
+    .resource-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px; }
+    .resource-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid #c59b5f;
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+    .resource-cat { font-size: 0.76rem; font-weight: 700; color: #8c6630; text-transform: uppercase; }
+    .resource-card h3 { margin: 4px 0 6px; font-size: 1.02rem; }
+    .resource-card p { margin: 0 0 10px; font-size: 0.88rem; color: var(--muted); }
+
+    footer {
+      margin-top: 44px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.83rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .basket-fab {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      padding: 12px 18px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+      cursor: pointer;
+      z-index: 50;
+    }
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 24, 28, 0.55);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #fff;
+      border-radius: var(--radius);
+      max-width: 720px;
+      width: 100%;
+      max-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+    }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .modal-header h3 { margin: 0; }
+    .modal-close { border: none; background: none; font-size: 1.4rem; cursor: pointer; color: var(--muted); }
+    .bibtex-box {
+      width: 100%;
+      min-height: 240px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.82rem;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      resize: vertical;
+    }
+    .modal-actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; align-items: center; }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+    .copy-feedback { font-size: 0.84rem; color: var(--article-ink); font-weight: 600; }
   </style>
 </head>
 <body>
   <header>
     <div class="container">
       <div class="header-top">
-        <h1 style="margin:0; font-size:1.4rem;">{{ site_title }}</h1>
-        <nav class="lang-switch">
-          <a href="../en/" class="{{ 'active' if lang == 'en' else '' }}">English</a>
-          <a href="../zh-hant/" class="{{ 'active' if lang == 'zh-Hant' else '' }}">繁體中文</a>
-          <a href="../zh-hans/" class="{{ 'active' if lang == 'zh-Hans' else '' }}">简体中文</a>
+        <div>
+          <h1>{{ ui.site_title }}</h1>
+          <p class="subtitle">{{ ui.site_subtitle }}</p>
+        </div>
+        <nav class="lang-nav" aria-label="Language switcher">
+          <a href="/en/" class="{% if lang == 'en' %}active{% endif %}">EN</a>
+          <a href="/zh-hant/" class="{% if lang == 'zh-hant' %}active{% endif %}">繁體</a>
+          <a href="/zh-hans/" class="{% if lang == 'zh-hans' %}active{% endif %}">简体</a>
         </nav>
       </div>
       <div class="meta-bar">
-        {{ site_subtitle }} | {{ ui.updated }} {{ updated_at }} | {{ ui.total_prefix }} <span id="visibleCount">{{ papers|length }}</span> {{ ui.total_suffix }}
-      </div>
-      <div class="nav-tabs">
-        <button class="nav-tab active" onclick="switchTab('papers', this)">{{ ui.tab_papers }}</button>
-        <button class="nav-tab" onclick="switchTab('resources', this)">{{ ui.tab_resources }}</button>
+        <span>{{ total_count }} {{ ui.total_works }}</span>
+        <span>{{ ui.updated_label }}: {{ updated_at }}</span>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <div id="tab-papers">
-      <section class="controls">
-        <div class="search-row">
-          <input type="search" id="searchInput" placeholder="{{ ui.search_placeholder }}">
-          <label style="font-size:0.9rem; cursor:pointer;">
-            <input type="checkbox" id="oaOnly"> {{ ui.oa_only }}
-          </label>
-        </div>
-        <div class="tags" id="regionFilters">
-          <button class="tag-btn active" data-region="ALL">{{ ui.all_regions }}</button>
-          {% for r in regions %}
-          <button class="tag-btn" data-region="{{ r }}">{{ region_labels.get(r, r) }}</button>
+    <section class="filter-panel">
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="{{ ui.search_placeholder }}">
+        <button type="button" class="btn-reset" id="resetBtn">{{ ui.reset_filters }}</button>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label">{{ ui.filter_type }}</div>
+        <div class="pill-row" id="typeFilters">
+          <button type="button" class="filter-btn active" data-value="all">{{ ui.all_label }}<span class="cnt">({{ total_count }})</span></button>
+          {% for f in type_filters %}
+          <button type="button" class="filter-btn" data-value="{{ f.key }}">{{ f.label }}<span class="cnt">({{ f.count }})</span></button>
           {% endfor %}
         </div>
-      </section>
+      </div>
 
-      <section id="paperList">
-        {% for p in papers %}
-        <article class="paper-card"
-                 data-id="{{ p.id }}"
-                 data-oa="{{ '1' if p.is_oa else '0' }}"
-                 data-regions="{{ p.regions | join('|') }}"
-                 data-search="{{ (p.title ~ ' ' ~ (p.authors|join(' ')) ~ ' ' ~ p.journal ~ ' ' ~ p.abstract ~ ' ' ~ p.summary_zh) | lower }}">
-          <div class="paper-head">
-            <input type="checkbox" class="cite-check" value="{{ p.id }}" style="margin-top:0.35rem;">
-            <div style="flex:1;">
-              <h2 class="paper-title">
-                <a href="{{ p.oa_url or p.doi_url or '#' }}" target="_blank" rel="noopener">{{ p.title }}</a>
-              </h2>
-              <div class="paper-meta">
-                {{ p.authors | join(', ') if p.authors else ui.unknown_author }} · <em>{{ p.journal }}</em> · {{ p.publication_date }}
-              </div>
-              <div>
-                {% if p.is_oa %}<span class="badge oa">Open Access</span>{% endif %}
-                {% for r in p.regions %}<span class="badge">{{ region_labels.get(r, r) }}</span>{% endfor %}
-              </div>
-              {% if p.summary_zh and lang != 'en' %}
-              <p class="abstract"><strong>{{ ui.summary_label }}</strong>{{ p.summary_zh }}</p>
-              {% endif %}
-              {% if p.abstract %}
-              <details class="abstract">
-                <summary style="cursor:pointer; color:var(--muted);">{{ ui.show_abstract }}</summary>
-                <p>{{ p.abstract }}</p>
-              </details>
-              {% endif %}
-              <div class="card-actions">
-                <button class="btn-sm" onclick="copySingleBib('{{ p.id }}')">{{ ui.copy_bib }}</button>
-                {% if p.doi_url %}
-                <a class="btn-sm" href="{{ p.doi_url }}" target="_blank" rel="noopener">DOI</a>
-                {% endif %}
-              </div>
-            </div>
-          </div>
-        </article>
-        {% endfor %}
-      </section>
+      <div class="filter-group">
+        <div class="filter-label">{{ ui.filter_region }}</div>
+        <div class="pill-row" id="regionFilters">
+          <button type="button" class="filter-btn active" data-value="all">{{ ui.all_label }}</button>
+          {% for f in region_filters %}
+          <button type="button" class="filter-btn" data-value="{{ f.key }}">{{ f.label }}<span class="cnt">({{ f.count }})</span></button>
+          {% endfor %}
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="filter-label">{{ ui.filter_topic }}</div>
+        <div class="pill-row" id="topicFilters">
+          <button type="button" class="filter-btn active" data-value="all">{{ ui.all_label }}</button>
+          {% for f in topic_filters %}
+          <button type="button" class="filter-btn" data-value="{{ f.key }}">{{ f.label }}<span class="cnt">({{ f.count }})</span></button>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <div class="status-line">
+      <span id="resultCounter">{{ ui.showing_prefix }} {{ total_count }} {{ ui.showing_suffix }}</span>
     </div>
 
-    <div id="tab-resources" style="display:none;">
-      <h2 class="section-title">{{ ui.sec_seminaries }}</h2>
-      {% for s in resources.seminaries %}
-      <article class="res-card">
-        <h3 class="paper-title">
-          <a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name_en if lang == 'en' else s.name_hant }}</a>
-          <span class="badge" style="margin-left:0.4rem;">{{ s.country_en if lang == 'en' else s.country_hant }}</span>
-        </h3>
-        <p class="abstract" style="margin:0.4rem 0;">{{ s.note_en if lang == 'en' else s.note_hant }}</p>
+    <section class="paper-list" id="paperList">
+      {% for p in papers %}
+      <article class="paper-card"
+        data-id="{{ p.id }}"
+        data-type="{{ p.work_type }}"
+        data-regions="{{ p.regions_attr }}"
+        data-topics="{{ p.topics_attr }}"
+        data-search="{{ p.search_blob }}">
+        <div class="card-badges">
+          <span class="badge badge-{{ p.work_type }}">{{ p.work_type_label }}</span>
+          {% if p.is_oa %}<span class="badge badge-oa">{{ ui.open_access }}</span>{% endif %}
+          {% for r in p.regions %}
+          <span class="badge badge-region">{{ r.label }}</span>
+          {% endfor %}
+          {% for t in p.topics %}
+          <span class="badge badge-topic" data-topic-click="{{ t.key }}"># {{ t.label }}</span>
+          {% endfor %}
+        </div>
+
+        <h2 class="paper-title">
+          <a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.display_title }}</a>
+        </h2>
+        {% if p.show_original_title %}
+        <p class="paper-orig-title">{{ p.original_title }}</p>
+        {% endif %}
+
+        <div class="paper-meta">
+          {{ p.authors_str }}
+          {% if p.year %} · {{ p.year }}{% endif %}
+          {% if p.venue %} · <em>{{ p.venue }}</em>{% endif %}
+        </div>
+
+        <p class="paper-summary">{{ p.summary }}</p>
+
         <div class="card-actions">
-          <a class="btn-sm" href="{{ s.url }}" target="_blank" rel="noopener">{{ ui.visit_site }}</a>
-          {% if s.opac_url %}
-          <a class="btn-sm" href="{{ s.opac_url }}" target="_blank" rel="noopener">{{ ui.visit_opac }}</a>
+          <a class="action-link" href="{{ p.url }}" target="_blank" rel="noopener">{{ ui.view_source }}</a>
+          {% if p.oa_url %}
+          <a class="action-link" href="{{ p.oa_url }}" target="_blank" rel="noopener">{{ ui.read_oa }}</a>
           {% endif %}
+          <button type="button" class="cite-btn" data-cite-id="{{ p.id }}">{{ ui.add_basket }}</button>
         </div>
       </article>
       {% endfor %}
+    </section>
 
-      <h2 class="section-title">{{ ui.sec_archives }}</h2>
-      {% for a in resources.archives %}
-      <article class="res-card">
-        <h3 class="paper-title">
-          <a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.name_en if lang == 'en' else a.name_hant }}</a>
-        </h3>
-        <p class="abstract" style="margin:0.4rem 0;">{{ a.note_en if lang == 'en' else a.note_hant }}</p>
-        <div class="card-actions">
-          <a class="btn-sm" href="{{ a.url }}" target="_blank" rel="noopener">{{ ui.visit_site }}</a>
+    <div class="empty-state" id="emptyState">{{ ui.no_results }}</div>
+
+    <section class="resources-section">
+      <h2>{{ ui.resources_heading }}</h2>
+      <p class="resources-sub">{{ ui.resources_sub }}</p>
+      <div class="resource-grid">
+        {% for r in resources %}
+        <div class="resource-card">
+          <div class="resource-cat">{{ r.category }}</div>
+          <h3><a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.title }}</a></h3>
+          <p>{{ r.description }}</p>
+          <a href="{{ r.url }}" target="_blank" rel="noopener">{{ ui.visit_resource }}</a>
         </div>
-      </article>
-      {% endfor %}
-    </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <footer>{{ ui.footer_note }}</footer>
   </main>
 
-  <div class="basket-bar" id="basketBar">
-    <div class="basket-inner">
-      <span>{{ ui.basket_prefix }} <strong id="basketCount">0</strong> {{ ui.basket_suffix }}</span>
-      <div style="display:flex; gap:0.5rem;">
-        <button class="btn-primary" onclick="downloadBib()">{{ ui.download_bib }}</button>
-        <button class="btn-sm" onclick="clearBasket()" style="background:#374151; color:#fff; border:none;">{{ ui.clear }}</button>
+  <button type="button" class="basket-fab" id="basketFab">{{ ui.basket_title }} (<span id="basketCount">0</span>)</button>
+
+  <div class="modal-backdrop" id="basketModal">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3>{{ ui.basket_title }}</h3>
+        <button type="button" class="modal-close" id="closeModalBtn">&times;</button>
+      </div>
+      <textarea class="bibtex-box" id="bibtexOutput" readonly placeholder="{{ ui.basket_empty }}"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn-primary" id="copyBibBtn">{{ ui.copy_bibtex }}</button>
+        <button type="button" class="btn-reset" id="downloadBibBtn">{{ ui.download_bibtex }}</button>
+        <button type="button" class="btn-reset" id="clearBasketBtn">{{ ui.clear_basket }}</button>
+        <span class="copy-feedback" id="copyFeedback"></span>
       </div>
     </div>
   </div>
 
+  <script id="bibtex-data" type="application/json">{{ bibtex_json | safe }}</script>
   <script>
-    const PAPERS = {{ papers | tojson }};
-    const PAPER_MAP = Object.fromEntries(PAPERS.map(p => [p.id, p]));
-    const COPIED_MSG = {{ ui.copied_msg | tojson }};
-    let activeRegion = "ALL";
+    (function () {
+      const STORAGE_KEY = "sea_christianity_basket_v2";
+      const bibtexMap = JSON.parse(document.getElementById("bibtex-data").textContent || "{}");
+      const cards = Array.from(document.querySelectorAll(".paper-card"));
+      const state = { type: "all", region: "all", topic: "all", query: "" };
 
-    function switchTab(name, btn) {
-      document.getElementById("tab-papers").style.display = name === "papers" ? "" : "none";
-      document.getElementById("tab-resources").style.display = name === "resources" ? "" : "none";
-      document.querySelectorAll(".nav-tab").forEach(t => t.classList.remove("active"));
-      btn.classList.add("active");
-    }
+      const LABELS = {
+        showingPrefix: {{ ui.showing_prefix | tojson }},
+        showingSuffix: {{ ui.showing_suffix | tojson }},
+        addBasket: {{ ui.add_basket | tojson }},
+        inBasket: {{ ui.in_basket | tojson }},
+        copiedMsg: {{ ui.copied_msg | tojson }}
+      };
 
-    function toBibTeX(p) {
-      const authors = (p.authors && p.authors.length) ? p.authors.join(" and ") : "Anonymous";
-      const lines = [
-        `@article{${p.bibtex_key},`,
-        `  title = {${p.title}},`,
-        `  author = {${authors}},`,
-        `  journal = {${p.journal}},`,
-        `  year = {${p.year}},`
-      ];
-      if (p.doi) lines.push(`  doi = {${p.doi}},`);
-      if (p.oa_url) lines.push(`  url = {${p.oa_url}},`);
-      lines.push(`}`);
-      return lines.join("\n");
-    }
+      function applyFilters() {
+        let visible = 0;
+        const q = state.query.trim().toLowerCase();
+        cards.forEach(card => {
+          const matchType = state.type === "all" || card.dataset.type === state.type;
+          const regions = card.dataset.regions ? card.dataset.regions.split(",") : [];
+          const topics = card.dataset.topics ? card.dataset.topics.split(",") : [];
+          const matchRegion = state.region === "all" || regions.includes(state.region);
+          const matchTopic = state.topic === "all" || topics.includes(state.topic);
+          const matchQuery = !q || (card.dataset.search || "").includes(q);
+          const ok = matchType && matchRegion && matchTopic && matchQuery;
+          card.style.display = ok ? "" : "none";
+          if (ok) visible++;
+        });
+        document.getElementById("resultCounter").textContent =
+          `${LABELS.showingPrefix} ${visible} ${LABELS.showingSuffix}`;
+        document.getElementById("emptyState").style.display = visible === 0 ? "block" : "none";
+      }
 
-    function copySingleBib(id) {
-      const bib = toBibTeX(PAPER_MAP[id]);
-      navigator.clipboard.writeText(bib).then(() => alert(COPIED_MSG));
-    }
+      function bindFilterGroup(containerId, key) {
+        const container = document.getElementById(containerId);
+        container.addEventListener("click", e => {
+          const btn = e.target.closest(".filter-btn");
+          if (!btn) return;
+          container.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          state[key] = btn.dataset.value;
+          applyFilters();
+        });
+      }
 
-    function applyFilters() {
-      const q = document.getElementById("searchInput").value.trim().toLowerCase();
-      const oaOnly = document.getElementById("oaOnly").checked;
-      let count = 0;
-      document.querySelectorAll(".paper-card").forEach(card => {
-        const matchQ = !q || card.dataset.search.includes(q);
-        const matchOA = !oaOnly || card.dataset.oa === "1";
-        const matchReg = activeRegion === "ALL" || card.dataset.regions.split("|").includes(activeRegion);
-        const show = matchQ && matchOA && matchReg;
-        card.style.display = show ? "" : "none";
-        if (show) count++;
-      });
-      document.getElementById("visibleCount").textContent = count;
-    }
+      bindFilterGroup("typeFilters", "type");
+      bindFilterGroup("regionFilters", "region");
+      bindFilterGroup("topicFilters", "topic");
 
-    document.getElementById("searchInput").addEventListener("input", applyFilters);
-    document.getElementById("oaOnly").addEventListener("change", applyFilters);
-    document.querySelectorAll(".tag-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".tag-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        activeRegion = btn.dataset.region;
+      document.getElementById("searchInput").addEventListener("input", e => {
+        state.query = e.target.value;
         applyFilters();
       });
-    });
 
-    function updateBasket() {
-      const checked = document.querySelectorAll(".cite-check:checked");
-      document.getElementById("basketCount").textContent = checked.length;
-      document.getElementById("basketBar").style.display = checked.length > 0 ? "flex" : "none";
-    }
-    document.querySelectorAll(".cite-check").forEach(cb => cb.addEventListener("change", updateBasket));
+      document.getElementById("resetBtn").addEventListener("click", () => {
+        state.type = "all"; state.region = "all"; state.topic = "all"; state.query = "";
+        document.getElementById("searchInput").value = "";
+        ["typeFilters", "regionFilters", "topicFilters"].forEach(id => {
+          const btns = document.querySelectorAll(`#${id} .filter-btn`);
+          btns.forEach((b, idx) => b.classList.toggle("active", idx === 0));
+        });
+        applyFilters();
+      });
 
-    function clearBasket() {
-      document.querySelectorAll(".cite-check:checked").forEach(cb => cb.checked = false);
-      updateBasket();
-    }
+      // 點擊卡片上的專題標籤可直接觸發篩選
+      document.getElementById("paperList").addEventListener("click", e => {
+        const topicBadge = e.target.closest("[data-topic-click]");
+        if (topicBadge) {
+          const key = topicBadge.dataset.topicClick;
+          state.topic = key;
+          document.querySelectorAll("#topicFilters .filter-btn").forEach(b => {
+            b.classList.toggle("active", b.dataset.value === key);
+          });
+          applyFilters();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      });
 
-    function downloadBib() {
-      const ids = Array.from(document.querySelectorAll(".cite-check:checked")).map(cb => cb.value);
-      const content = ids.map(id => toBibTeX(PAPER_MAP[id])).join("\n\n");
-      const blob = new Blob([content], { type: "application/x-bibtex;charset=utf-8" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "sea-christianity-references.bib";
-      a.click();
-    }
+      // 書目籃功能
+      let basket = [];
+      try {
+        basket = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]").filter(id => bibtexMap[id]);
+      } catch (_) { basket = []; }
+
+      function saveBasket() {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(basket));
+        document.getElementById("basketCount").textContent = basket.length;
+        document.querySelectorAll(".cite-btn").forEach(btn => {
+          const saved = basket.includes(btn.dataset.citeId);
+          btn.classList.toggle("saved", saved);
+          btn.textContent = saved ? LABELS.inBasket : LABELS.addBasket;
+        });
+        document.getElementById("bibtexOutput").value = basket.map(id => bibtexMap[id].bibtex).join("\n\n");
+      }
+
+      document.getElementById("paperList").addEventListener("click", e => {
+        const btn = e.target.closest(".cite-btn");
+        if (!btn) return;
+        const id = btn.dataset.citeId;
+        if (basket.includes(id)) {
+          basket = basket.filter(x => x !== id);
+        } else {
+          basket.push(id);
+        }
+        saveBasket();
+      });
+
+      const modal = document.getElementById("basketModal");
+      document.getElementById("basketFab").addEventListener("click", () => {
+        document.getElementById("copyFeedback").textContent = "";
+        modal.classList.add("open");
+      });
+      document.getElementById("closeModalBtn").addEventListener("click", () => modal.classList.remove("open"));
+      modal.addEventListener("click", e => { if (e.target === modal) modal.classList.remove("open"); });
+
+      document.getElementById("copyBibBtn").addEventListener("click", async () => {
+        const text = document.getElementById("bibtexOutput").value;
+        if (!text) return;
+        await navigator.clipboard.writeText(text);
+        document.getElementById("copyFeedback").textContent = LABELS.copiedMsg;
+      });
+
+      document.getElementById("downloadBibBtn").addEventListener("click", () => {
+        const text = document.getElementById("bibtexOutput").value;
+        if (!text) return;
+        const blob = new Blob([text], { type: "application/x-bibtex;charset=utf-8" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "sea-christianity-references.bib";
+        a.click();
+      });
+
+      document.getElementById("clearBasketBtn").addEventListener("click", () => {
+        basket = [];
+        saveBasket();
+      });
+
+      saveBasket();
+    })();
   </script>
 </body>
 </html>
