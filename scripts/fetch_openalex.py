@@ -2,7 +2,7 @@ import json
 import os
 import re
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
@@ -11,298 +11,287 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config" / "sources.yaml"
 DATA_PATH = ROOT / "data" / "papers.json"
-OPENALEX_API = "https://api.openalex.org/works"
+OPENALEX_URL = "https://api.openalex.org/works"
 
 
-def get_gemini_candidates(api_key: str) -> list[str]:
+def load_yaml(path: Path) -> dict:
+    with path.open("r", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def load_existing_papers(path: Path) -> dict[str, dict]:
+    if not path.exists():
+        return {}
     try:
-        resp = requests.get(
-            f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}",
-            timeout=15,
-        )
-        resp.raise_for_status()
-        models = resp.json().get("models", [])
-        bad_words = ("image", "audio", "tts", "thinking", "omni", "live", "embedding", "vision")
-        stable = [
-            m["name"]
-            for m in models
-            if "flash" in m.get("name", "").lower()
-            and "generateContent" in m.get("supportedGenerationMethods", [])
-            and not any(w in m.get("name", "").lower() for w in bad_words)
-            and not any(w in m.get("name", "").lower() for w in ("preview", "exp"))
-        ]
-        candidates = sorted(stable, reverse=True)
-        if not candidates:
-            candidates = sorted(
-                [
-                    m["name"]
-                    for m in models
-                    if "flash" in m.get("name", "").lower()
-                    and "generateContent" in m.get("supportedGenerationMethods", [])
-                    and not any(w in m.get("name", "").lower() for w in bad_words)
-                ],
-                reverse=True,
-            )
-        if candidates:
-            return [
-                f"https://generativelanguage.googleapis.com/v1beta/{c}:generateContent"
-                for c in candidates[:5]
-            ]
-    except Exception as e:
-        print(f"Model auto-detect failed: {e}")
-    return ["https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"]
+        with path.open("r", encoding="utf-8") as f:
+            items = json.load(f)
+        if isinstance(items, list):
+            return {item["id"]: item for item in items if isinstance(item, dict) and item.get("id")}
+    except Exception as exc:
+        print(f"[WARN] Failed to load existing papers.json: {exc}")
+    return {}
 
 
-def reconstruct_abstract(inverted_index: dict | None) -> str:
-    if not inverted_index:
+def reconstruct_abstract(inv_idx: dict | None) -> str:
+    if not inv_idx or not isinstance(inv_idx, dict):
         return ""
-    words = []
-    for word, positions in inverted_index.items():
+    pos_map: dict[int, str] = {}
+    for word, positions in inv_idx.items():
+        if not isinstance(positions, list):
+            continue
         for pos in positions:
-            words.append((pos, word))
-    words.sort(key=lambda x: x[0])
-    return " ".join(w for _, w in words)
+            pos_map[pos] = word
+    if not pos_map:
+        return ""
+    return " ".join(pos_map[i] for i in sorted(pos_map))
 
 
-def detect_tags(text: str, rules: dict, fallback: str) -> list[str]:
-    text_lower = text.lower()
-    matched = [
-        label
-        for label, keywords in rules.items()
-        if any(kw.lower() in text_lower for kw in keywords)
-    ]
-    return matched or [fallback]
+def normalize_work_type(raw_type: str | None) -> str:
+    t = (raw_type or "").lower().strip()
+    if t in {"book", "monograph", "edited-book", "reference-book"}:
+        return "book"
+    if t in {"book-chapter", "book-section", "book-part"}:
+        return "book-chapter"
+    return "article"
 
 
-def make_bibtex_key(authors: list[str], year: int | str, openalex_id: str) -> str:
-    first_author = authors[0].split()[-1] if authors else "Anon"
-    clean_author = re.sub(r"[^A-Za-z0-9]", "", first_author) or "Paper"
-    short_id = openalex_id.rstrip("/").split("/")[-1][-4:]
-    return f"{clean_author}{year}_{short_id}"
+def matches_any(text: str, keywords: list[str]) -> bool:
+    for kw in keywords:
+        kw_l = kw.lower().strip()
+        if not kw_l:
+            continue
+        if len(kw_l) <= 4 and kw_l.isalpha():
+            if re.search(rf"\b{re.escape(kw_l)}\b", text):
+                return True
+        elif kw_l in text:
+            return True
+    return False
 
 
-def parse_work(work: dict, region_rules: dict, topic_rules: dict) -> dict | None:
-    title = (work.get("title") or "").strip()
-    if not title:
+def classify_tags(text: str, rule_map: dict[str, dict], fallback: list[str] | None = None) -> list[str]:
+    matched = []
+    for key, cfg in rule_map.items():
+        if matches_any(text, cfg.get("keywords", [])):
+            matched.append(key)
+    if not matched and fallback:
+        return list(fallback)
+    return matched
+
+
+def fetch_works(config: dict) -> list[dict]:
+    settings = config.get("settings", {})
+    mailto = settings.get("mailto", "librarian-stm@users.noreply.github.com")
+    from_date = settings.get("from_publication_date", "2020-01-01")
+    rel_cfg = config.get("relevance", {})
+    chr_kws = rel_cfg.get("christianity_keywords", [])
+    sea_kws = rel_cfg.get("sea_keywords", [])
+    region_rules = config.get("regions", {})
+    topic_rules = config.get("topics", {})
+
+    collected: dict[str, dict] = {}
+    headers = {"User-Agent": f"sea-christianity-hub/2.0 (mailto:{mailto})"}
+
+    for q in config.get("queries", []):
+        types_filter = q.get("types", "article|book|book-chapter")
+        params = {
+            "search": q["search"],
+            "filter": f"from_publication_date:{from_date},type:{types_filter}",
+            "per-page": q.get("per_page", 40),
+            "sort": "publication_date:desc",
+            "mailto": mailto,
+        }
+        print(f"[INFO] Fetching OpenAlex query: {q['name']}")
+        try:
+            resp = requests.get(OPENALEX_URL, params=params, headers=headers, timeout=30)
+            resp.raise_for_status()
+            results = resp.json().get("results", [])
+        except Exception as exc:
+            print(f"[WARN] Query '{q['name']}' failed: {exc}")
+            continue
+
+        kept = 0
+        for w in results:
+            wid = w.get("id")
+            title = (w.get("display_name") or w.get("title") or "").strip()
+            if not wid or not title:
+                continue
+
+            abstract = reconstruct_abstract(w.get("abstract_inverted_index"))
+            primary_loc = w.get("primary_location") or {}
+            source = primary_loc.get("source") or {}
+            venue = (source.get("display_name") or "").strip()
+
+            combined_text = f"{title} {abstract} {venue}".lower()
+            if not (matches_any(combined_text, chr_kws) and matches_any(combined_text, sea_kws)):
+                continue
+
+            authors = []
+            for auth in (w.get("authorships") or [])[:8]:
+                name = ((auth.get("author") or {}).get("display_name") or "").strip()
+                if name:
+                    authors.append(name)
+
+            doi_raw = (w.get("doi") or "").strip()
+            oa_info = w.get("open_access") or {}
+            oa_url = (oa_info.get("oa_url") or "").strip()
+            landing_url = (primary_loc.get("landing_page_url") or doi_raw or wid).strip()
+
+            work_type = normalize_work_type(w.get("type"))
+            regions = classify_tags(combined_text, region_rules, fallback=["regional"])
+            topics = classify_tags(combined_text, topic_rules, fallback=[])
+
+            collected[wid] = {
+                "id": wid,
+                "doi": doi_raw,
+                "url": landing_url,
+                "oa_url": oa_url,
+                "is_oa": bool(oa_info.get("is_oa")),
+                "title": title,
+                "authors": authors,
+                "year": w.get("publication_year") or 0,
+                "publication_date": w.get("publication_date") or f"{w.get('publication_year') or 2000}-01-01",
+                "venue": venue,
+                "work_type": work_type,
+                "regions": regions,
+                "topics": topics,
+                "abstract": abstract[:2200],
+            }
+            kept += 1
+
+        print(f"       -> {len(results)} returned, {kept} matched SEA Christianity filter.")
+        time.sleep(0.5)
+
+    return list(collected.values())
+
+
+def parse_json_response(text: str) -> dict | None:
+    cleaned = text.strip()
+    if cleaned.startswith("```"):
+        cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned)
+        cleaned = re.sub(r"\s*```$", "", cleaned)
+    try:
+        data = json.loads(cleaned)
+        return data if isinstance(data, dict) else None
+    except Exception:
         return None
 
-    oa_id = work.get("id", "")
-    doi_url = work.get("doi") or ""
-    doi = doi_url.replace("https://doi.org/", "") if doi_url else ""
 
-    authors = [
-        a["author"]["display_name"]
-        for a in work.get("authorships", [])
-        if a.get("author") and a["author"].get("display_name")
-    ]
-
-    primary_loc = work.get("primary_location") or {}
-    source = primary_loc.get("source") or {}
-    journal = source.get("display_name") or "Book / Independent Publication"
-
-    oa_info = work.get("open_access") or {}
-    is_oa = bool(oa_info.get("is_oa"))
-    oa_url = oa_info.get("oa_url") or primary_loc.get("landing_page_url") or doi_url
-
-    abstract = reconstruct_abstract(work.get("abstract_inverted_index"))
-    pub_date = work.get("publication_date") or f"{work.get('publication_year', '')}-01-01"
-    year = work.get("publication_year") or ""
-
-    raw_type = work.get("type") or "article"
-    if raw_type in ("book", "edited-book", "monograph"):
-        work_type = "book"
-    elif raw_type == "book-chapter":
-        work_type = "chapter"
-    elif raw_type == "dissertation":
-        work_type = "dissertation"
-    else:
-        work_type = "article"
-
-    combined_text = f"{title} {abstract} {journal}"
-    regions = detect_tags(combined_text, region_rules, "亞洲與離散群體")
-    topics = detect_tags(combined_text, topic_rules, "教會史與宣教史")
-
-    return {
-        "id": oa_id,
-        "doi": doi,
-        "doi_url": doi_url,
-        "title": title,
-        "authors": authors,
-        "year": year,
-        "publication_date": pub_date,
-        "journal": journal,
-        "work_type": work_type,
-        "abstract": abstract,
-        "summary_zh": "",
-        "is_relevant": True,
-        "is_oa": is_oa,
-        "oa_url": oa_url,
-        "regions": regions,
-        "topics": topics,
-        "bibtex_key": make_bibtex_key(authors, year, oa_id),
-    }
-
-
-def fetch_works(params: dict, mailto: str, max_retries: int = 3) -> list[dict]:
-    headers = {"User-Agent": f"AsianChristianityHub/2.0 (mailto:{mailto})"}
-    params["mailto"] = mailto
-
-    for attempt in range(max_retries):
-        try:
-            resp = requests.get(OPENALEX_API, params=params, headers=headers, timeout=30)
-            if resp.status_code == 429:
-                wait = 5 * (attempt + 1)
-                print(f"Rate limited (429). Waiting {wait}s before retry...")
-                time.sleep(wait)
-                continue
-            resp.raise_for_status()
-            return resp.json().get("results", [])
-        except requests.RequestException as e:
-            print(f"Request error on attempt {attempt + 1}: {e}")
-            time.sleep(5)
-
-    print("Skipped this query after max retries.")
-    return []
-
-
-def ai_review_and_summarize(paper: dict, api_key: str, candidate_urls: list[str]) -> tuple[bool, str]:
+def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[dict | None, bool]:
+    """回傳 (結果 dict 或 None, 是否遇到限流而應中止本輪)"""
     prompt = (
-        "You are an academic librarian specializing in Christianity and Theology in Asia.\n"
-        "Evaluate the following work:\n"
+        "You are an academic theological librarian specializing in Southeast Asian Christianity.\n"
+        "Given the metadata below, return a JSON object with EXACTLY these 5 keys:\n"
+        '- "title_zh_hant": Traditional Chinese academic translation of the title\n'
+        '- "title_zh_hans": Simplified Chinese academic translation of the title\n'
+        '- "summary_en": 2 concise scholarly sentences summarizing the work in English\n'
+        '- "summary_zh_hant": 2-3 concise scholarly sentences in Traditional Chinese\n'
+        '- "summary_zh_hans": 2-3 concise scholarly sentences in Simplified Chinese\n'
+        "If the abstract is empty, infer carefully and neutrally from the title, venue, and work type without inventing unsupported details.\n\n"
         f"Title: {paper['title']}\n"
-        f"Source: {paper['journal']}\n"
-        f"Abstract: {paper['abstract'][:1500]}\n\n"
-        "Tasks:\n"
-        "1. Determine if this work is genuinely about Christianity, Christian theology, church history, biblical studies, or Christian mission (return false if it is about corporate mission, unrelated Islam/Buddhism without Christian dialogue, unrelated medicine/engineering, or just an author named Christian).\n"
-        "2. If relevant, write a concise 1-2 sentence academic summary in Traditional Chinese (繁體中文).\n"
-        'Return ONLY valid JSON: {"relevant": true/false, "summary_zh": "..."}'
+        f"Type: {paper['work_type']}\n"
+        f"Venue: {paper.get('venue', '')}\n"
+        f"Year: {paper.get('year', '')}\n"
+        f"Abstract: {paper.get('abstract', '(Not provided)')}\n"
     )
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
+        "generationConfig": {
+            "temperature": 0.2,
+            "responseMimeType": "application/json",
+        },
     }
-    for url in candidate_urls:
+
+    for model in models:
+        url = f"[https://generativelanguage.googleapis.com/v1beta/models/](https://generativelanguage.googleapis.com/v1beta/models/){model}:generateContent?key={api_key}"
         try:
-            resp = requests.post(f"{url}?key={api_key}", json=payload, timeout=30)
-            if resp.status_code in (404, 429):
-                continue
-            resp.raise_for_status()
-            text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
-            result = json.loads(text)
-            return bool(result.get("relevant", True)), str(result.get("summary_zh", "")).strip()
-        except Exception as e:
-            print(f"AI error with {url}: {e}")
-    return True, ""
-
-
-def main():
-    with open(CONFIG_PATH, "r", encoding="utf-8") as f:
-        cfg = yaml.safe_load(f)
-
-    mailto = cfg["site"]["openalex_mailto"]
-    lookback_days = cfg["fetch"]["lookback_days"]
-    per_page = cfg["fetch"]["per_page"]
-    ai_max = cfg["fetch"].get("ai_max_per_run", 20)
-    region_rules = cfg["region_rules"]
-    topic_rules = cfg.get("topic_rules", {})
-
-    from_date = (datetime.now(timezone.utc) - timedelta(days=lookback_days)).strftime("%Y-%m-%d")
-
-    DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
-    if DATA_PATH.exists():
-        with open(DATA_PATH, "r", encoding="utf-8") as f:
-            existing = {p["id"]: p for p in json.load(f)}
-    else:
-        existing = {}
-
-    raw_works = []
-
-    # 1. 分批抓取全亞洲核心期刊
-    all_issns = [j["issn"] for j in cfg.get("journals", []) if j.get("issn")]
-    for i in range(0, len(all_issns), 8):
-        chunk = "|".join(all_issns[i : i + 8])
-        print(f"Fetching journals ({chunk}) since {from_date}...")
-        raw_works.extend(
-            fetch_works(
-                {
-                    "filter": f"primary_location.source.issn:{chunk},from_publication_date:{from_date}",
-                    "sort": "publication_date:desc",
-                    "per-page": per_page,
-                },
-                mailto,
-            )
-        )
-        time.sleep(2)
-
-    # 2. 抓取全亞洲關鍵字論文
-    for q in cfg.get("keyword_queries", []):
-        print(f"Fetching keyword query: {q[:55]}...")
-        raw_works.extend(
-            fetch_works(
-                {
-                    "filter": f"title_and_abstract.search:{q},from_publication_date:{from_date}",
-                    "sort": "publication_date:desc",
-                    "per-page": per_page,
-                },
-                mailto,
-            )
-        )
-        time.sleep(2)
-
-    # 3. 抓取近期出版專書與書章
-    for bq in cfg.get("book_queries", []):
-        print(f"Fetching books query: {bq[:55]}...")
-        raw_works.extend(
-            fetch_works(
-                {
-                    "filter": f"title_and_abstract.search:{bq},type:book|edited-book|book-chapter,from_publication_date:{from_date}",
-                    "sort": "publication_date:desc",
-                    "per-page": 30,
-                },
-                mailto,
-            )
-        )
-        time.sleep(2)
-
-    new_count = 0
-    for w in raw_works:
-        parsed = parse_work(w, region_rules, topic_rules)
-        if not parsed:
+            resp = requests.post(url, json=payload, timeout=45)
+        except Exception as exc:
+            print(f"[WARN] Network error calling {model}: {exc}")
             continue
-        if parsed["id"] not in existing:
-            existing[parsed["id"]] = parsed
-            new_count += 1
-        else:
-            parsed["summary_zh"] = existing[parsed["id"]].get("summary_zh", "")
-            parsed["is_relevant"] = existing[parsed["id"]].get("is_relevant", True)
-            existing[parsed["id"]] = parsed
 
-    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if gemini_key:
-        candidate_urls = get_gemini_candidates(gemini_key)
-        ai_done = 0
-        for p in sorted(existing.values(), key=lambda x: x.get("publication_date", ""), reverse=True):
-            if ai_done >= ai_max:
-                break
-            if p.get("summary_zh") or p.get("is_relevant") is False:
-                continue
-            relevant, summary = ai_review_and_summarize(p, gemini_key, candidate_urls)
-            p["is_relevant"] = relevant
-            p["summary_zh"] = summary
-            ai_done += 1
-            time.sleep(4)
-        print(f"AI reviewed & summarized {ai_done} works.")
+        if resp.status_code == 429:
+            print(f"[WARN] Rate limited (429) on {model}; trying fallback or stopping AI batch.")
+            continue
+        if resp.status_code == 404:
+            print(f"[WARN] Model {model} not found (404); trying next model.")
+            continue
+        if resp.status_code >= 400:
+            print(f"[WARN] Gemini HTTP {resp.status_code} on {model}: {resp.text[:200]}")
+            return None, False
 
-    all_papers = sorted(
-        [p for p in existing.values() if p.get("is_relevant", True)],
-        key=lambda x: x.get("publication_date", ""),
+        try:
+            body = resp.json()
+            text = body["candidates"][0]["content"]["parts"][0]["text"]
+            parsed = parse_json_response(text)
+            if parsed and parsed.get("summary_zh_hant"):
+                return parsed, False
+        except Exception as exc:
+            print(f"[WARN] Failed to parse Gemini response from {model}: {exc}")
+            return None, False
+
+    return None, True
+
+
+def main() -> None:
+    config = load_yaml(CONFIG_PATH)
+    settings = config.get("settings", {})
+    existing = load_existing_papers(DATA_PATH)
+    fetched = fetch_works(config)
+
+    # 合併新舊文獻，保留既有的 AI 中文標題與摘要
+    merged: dict[str, dict] = dict(existing)
+    for item in fetched:
+        wid = item["id"]
+        if wid in merged:
+            old = merged[wid]
+            for keep_key in ("title_zh_hant", "title_zh_hans", "summary_en", "summary_zh_hant", "summary_zh_hans"):
+                if old.get(keep_key):
+                    item[keep_key] = old[keep_key]
+        merged[wid] = item
+
+    papers = sorted(
+        merged.values(),
+        key=lambda p: (p.get("publication_date") or "", p.get("year") or 0),
         reverse=True,
     )
+    max_store = int(settings.get("max_papers_store", 300))
+    papers = papers[:max_store]
 
-    with open(DATA_PATH, "w", encoding="utf-8") as f:
-        json.dump(all_papers, f, ensure_ascii=False, indent=2)
+    # 生成缺失的三語摘要
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    max_ai = int(settings.get("max_ai_summaries_per_run", 15))
+    sleep_sec = float(settings.get("ai_sleep_seconds", 4.5))
+    models = settings.get("gemini_models", ["gemini-2.5-flash", "gemini-2.0-flash"])
 
-    print(f"Done! Added {new_count} new works. Total relevant works: {len(all_papers)}")
+    if not api_key:
+        print("[INFO] GEMINI_API_KEY not set; skipping AI summarization.")
+    else:
+        ai_count = 0
+        for p in papers:
+            if ai_count >= max_ai:
+                break
+            if p.get("summary_zh_hant") and p.get("summary_zh_hans"):
+                continue
+
+            print(f"[AI {ai_count + 1}/{max_ai}] Summarizing: {p['title'][:75]}")
+            result, hit_limit = generate_ai_summary(p, api_key, models)
+            if result:
+                p["title_zh_hant"] = result.get("title_zh_hant", "").strip()
+                p["title_zh_hans"] = result.get("title_zh_hans", "").strip()
+                p["summary_en"] = result.get("summary_en", "").strip()
+                p["summary_zh_hant"] = result.get("summary_zh_hant", "").strip()
+                p["summary_zh_hans"] = result.get("summary_zh_hans", "").strip()
+                ai_count += 1
+                time.sleep(sleep_sec)
+            elif hit_limit:
+                print("[WARN] Stopping AI summarization early to avoid 429; progress preserved.")
+                break
+
+    DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
+    with DATA_PATH.open("w", encoding="utf-8") as f:
+        json.dump(papers, f, ensure_ascii=False, indent=2)
+
+    print(f"[DONE] Saved {len(papers)} Southeast Asia papers at {datetime.now(timezone.utc).isoformat()}")
 
 
 if __name__ == "__main__":
