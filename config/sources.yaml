@@ -8,12 +8,34 @@ site:
 fetch:
   lookback_days: 180
   per_page: 50
+  ai_max_per_run: 20
 
+# 東南亞與亞洲基督教／神學核心期刊白名單
 journals:
   - name: "Asia Journal of Theology"
     issn: "0218-0812"
   - name: "Indonesian Journal of Theology"
     issn: "2339-0751"
+  - name: "Veritas: Jurnal Teologi dan Pelayanan (SAAT)"
+    issn: "1411-7649"
+  - name: "Jurnal Amanat Agung"
+    issn: "1858-0815"
+  - name: "Evangelikal: Jurnal Teologi Injili"
+    issn: "2548-7868"
+  - name: "Jurnal Jaffray"
+    issn: "1829-6203"
+  - name: "Philippiniana Sacra"
+    issn: "0115-9577"
+  - name: "Landas: Journal of Loyola School of Theology"
+    issn: "0116-4856"
+  - name: "Journal of Asian Mission (APTS)"
+    issn: "1655-4337"
+  - name: "Asian Journal of Pentecostal Studies (APTS)"
+    issn: "0118-8534"
+  - name: "Trinity Theological Journal (TTC)"
+    issn: "0219-4139"
+  - name: "Ching Feng"
+    issn: "0009-4668"
   - name: "Studies in World Christianity"
     issn: "1354-9901"
   - name: "International Bulletin of Mission Research"
@@ -24,8 +46,8 @@ journals:
     issn: "0166-2740"
 
 keyword_queries:
-  - '("Southeast Asia" OR Malaysia OR Singapore OR Indonesia OR Philippines OR Thailand OR Myanmar) AND (Christianity OR Theology OR Mission OR Church OR Protestant OR Catholic)'
-  - '(Malaya OR Sarawak OR Sabah OR Nanyang) AND (Christian OR Missionary OR Seminary OR Bible)'
+  - '("Southeast Asia" OR Malaysia OR Singapore OR Indonesia OR Philippines OR Thailand OR Myanmar) AND (Christianity OR "Christian theology" OR "church history" OR missiology OR Protestantism OR Catholicism OR Pentecostalism OR Evangelicalism OR "biblical studies")'
+  - '(Malaya OR Sarawak OR Sabah OR Nanyang) AND (Christianity OR missionary OR seminary OR "Christian church" OR "Bible translation")'
 
 region_rules:
   馬來西亞: ["malaysia", "malaya", "sarawak", "sabah", "penang", "seremban", "馬來西亞", "馬來亞"]
@@ -36,3 +58,79 @@ region_rules:
   緬甸: ["myanmar", "burma", "burmese", "緬甸"]
   中南半島: ["vietnam", "cambodia", "laos", "indochina", "越南", "柬埔寨", "寮國"]
   東南亞與跨區域: ["southeast asia", "nanyang", "asian theology", "東南亞", "南洋"]
+
+# 神學院名錄與一手史料數位典藏
+resources:
+  seminaries:
+    - name_en: "Seminari Theoloji Malaysia (STM)"
+      name_hant: "馬來西亞神學院 (STM)"
+      country_en: "Malaysia"
+      country_hant: "馬來西亞"
+      url: "https://stm.edu.my"
+      opac_url: "https://libopac.stm.edu.my"
+      note_en: "Ecumenical seminary in Seremban; strong holdings in Malaysian church history and contextual theology."
+      note_hant: "位於芙蓉的跨宗派神學院，館藏涵蓋馬來西亞教會史與處境神學文獻。"
+    - name_en: "Malaysia Bible Seminary (MBS)"
+      name_hant: "馬來西亞聖經神學院 (MBS)"
+      country_en: "Malaysia"
+      country_hant: "馬來西亞"
+      url: "https://www.mbs.org.my"
+      note_en: "Evangelical seminary in Kuang, Selangor."
+      note_hant: "位於雪蘭莪轟埠的福音派神學院。"
+    - name_en: "Trinity Theological College (TTC)"
+      name_hant: "新加坡三一神學院 (TTC)"
+      country_en: "Singapore"
+      country_hant: "新加坡"
+      url: "https://www.ttc.edu.sg"
+      note_en: "Major ecumenical seminary in Singapore publishing Trinity Theological Journal."
+      note_hant: "新加坡主要跨宗派神學院，出版《三一神學期刊》。"
+    - name_en: "Singapore Bible College (SBC)"
+      name_hant: "新加坡神學院 (SBC)"
+      country_en: "Singapore"
+      country_hant: "新加坡"
+      url: "https://www.sbc.edu.sg"
+      note_en: "Bilingual evangelical seminary with extensive Chinese theological collections."
+      note_hant: "雙語福音派神學院，擁有豐富的華人神學館藏。"
+    - name_en: "Jakarta Theological Seminary (STFT Jakarta)"
+      name_hant: "雅加達神學院 (STFT Jakarta)"
+      country_en: "Indonesia"
+      country_hant: "印尼"
+      url: "https://www.stftjakarta.ac.id"
+      note_en: "Oldest Protestant theological school in Indonesia."
+      note_hant: "印尼歷史最悠久的新教神學院。"
+    - name_en: "Southeast Asia Bible Seminary (SAAT)"
+      name_hant: "東南亞聖道神學院 (SAAT)"
+      country_en: "Indonesia"
+      country_hant: "印尼"
+      url: "https://www.seabs.ac.id"
+      note_en: "Located in Malang; publishes Veritas: Jurnal Teologi dan Pelayanan."
+      note_hant: "位於印尼瑪琅，出版開放取用期刊《Veritas》。"
+    - name_en: "Asia Pacific Theological Seminary (APTS)"
+      name_hant: "亞太神學院 (APTS)"
+      country_en: "Philippines"
+      country_hant: "菲律賓"
+      url: "https://www.apts.edu"
+      note_en: "Located in Baguio; publishes Asian Journal of Pentecostal Studies & Journal of Asian Mission."
+      note_hant: "位於菲律賓碧瑤，出版多本開放取用宣教與五旬宗研究期刊。"
+
+  archives:
+    - name_en: "ATESEA Digital Repository"
+      name_hant: "東南亞神學教育協會數位典藏 (ATESEA)"
+      url: "https://atesea.net"
+      note_en: "Regional network of theological schools across Southeast Asia, Hong Kong, and Taiwan."
+      note_hant: "涵蓋東南亞與港台神學院的區域神學教育與數位典藏網絡。"
+    - name_en: "Yale Divinity Library — Day Missions Collection"
+      name_hant: "耶魯神學院圖書館 — 宣教史特藏"
+      url: "https://divinity.library.yale.edu"
+      note_en: "Digitized missionary archives, photographs, and periodicals relating to Asia."
+      note_hant: "收錄大量與亞洲及南洋宣教相關的歷史檔案、老照片與期刊。"
+    - name_en: "SOAS Digital Collections (Missionary Archives)"
+      name_hant: "倫敦大學亞非學院 (SOAS) 宣教檔案數位典藏"
+      url: "https://digital.soas.ac.uk"
+      note_en: "London Missionary Society (LMS) and Presbyterian archives covering Malacca, Penang, and Singapore."
+      note_hant: "包含倫敦會 (LMS) 與長老會檔案，涵蓋馬六甲英華書院、檳城與新加坡早期宣教史料。"
+    - name_en: "Ricci Institute / Chinese Christian Texts Database"
+      name_hant: "利氏學社／漢語基督教文獻資料庫"
+      url: "https://ricci.bc.edu"
+      note_en: "Primary sources on Chinese Christianity and cross-regional print networks."
+      note_hant: "研究漢語基督教與跨區域出版網絡的重要一手文獻資源。"
