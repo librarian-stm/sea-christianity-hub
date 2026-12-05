@@ -24,6 +24,12 @@ REGION_EN = {
 }
 
 UI_EN = {
+    "tab_papers": "Research Index",
+    "tab_resources": "Seminaries & Archives",
+    "sec_seminaries": "Theological Seminaries in Southeast Asia",
+    "sec_archives": "Primary Sources & Digital Archives",
+    "visit_site": "Website",
+    "visit_opac": "Library OPAC",
     "updated": "Updated",
     "total_prefix": "Showing",
     "total_suffix": "works",
@@ -31,7 +37,7 @@ UI_EN = {
     "oa_only": "Open Access only",
     "all_regions": "All Regions",
     "unknown_author": "Unknown Author",
-    "summary_label": "Summary:",
+    "summary_label": "Chinese Summary:",
     "show_abstract": "Show abstract",
     "copy_bib": "Copy BibTeX",
     "copied_msg": "BibTeX copied to clipboard!",
@@ -42,6 +48,12 @@ UI_EN = {
 }
 
 UI_HANT = {
+    "tab_papers": "文獻索引",
+    "tab_resources": "神學院名錄與一手史料",
+    "sec_seminaries": "東南亞神學院名錄",
+    "sec_archives": "一手史料與數位典藏",
+    "visit_site": "官方網站",
+    "visit_opac": "圖書館目錄 (OPAC)",
     "updated": "本頁生成於",
     "total_prefix": "共收錄",
     "total_suffix": "篇文獻",
@@ -49,7 +61,7 @@ UI_HANT = {
     "oa_only": "僅顯示開放取用 (OA)",
     "all_regions": "全部地區",
     "unknown_author": "未知作者",
-    "summary_label": "中文概述：",
+    "summary_label": "AI 中文概述：",
     "show_abstract": "展開原文摘要",
     "copy_bib": "複製 BibTeX",
     "copied_msg": "已複製 BibTeX 至剪貼簿！",
@@ -71,6 +83,7 @@ def main():
         papers = []
 
     regions = list(cfg.get("region_rules", {}).keys())
+    resources = cfg.get("resources", {"seminaries": [], "archives": []})
     tz_utc8 = timezone(timedelta(hours=8))
     updated_at = datetime.now(tz_utc8).strftime("%Y-%m-%d %H:%M (UTC+8)")
 
@@ -87,6 +100,7 @@ def main():
         region_labels=REGION_EN,
         papers=papers,
         regions=regions,
+        resources=resources,
         updated_at=updated_at,
     )
     (en_dir / "index.html").write_text(html_en, encoding="utf-8")
@@ -102,6 +116,7 @@ def main():
         region_labels=region_hant,
         papers=papers,
         regions=regions,
+        resources=resources,
         updated_at=updated_at,
     )
     (hant_dir / "index.html").write_text(html_hant, encoding="utf-8")
@@ -117,6 +132,7 @@ def main():
         region_labels=region_hant,
         papers=papers,
         regions=regions,
+        resources=resources,
         updated_at=updated_at,
     )
     html_hans = cc.convert(html_hans_raw).replace(">繁体中文<", ">繁體中文<")
