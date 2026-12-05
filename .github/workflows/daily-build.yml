@@ -2,16 +2,16 @@ name: Daily Fetch & Deploy to Cloudflare
 
 on:
   schedule:
-    - cron: "0 22 * * *"
+    - cron: '0 22 * * *' # 每天马来西亚时间 06:00 (UTC+8) 自动执行
   workflow_dispatch:
 
 permissions:
   contents: write
-  deployments: write
 
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -19,20 +19,22 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: '3.11'
 
       - name: Install dependencies
         run: pip install -r requirements.txt
 
       - name: Fetch latest papers from OpenAlex
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/fetch_openalex.py
 
       - name: Commit updated papers.json
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
           git add data/papers.json
-          git diff --staged --quiet || git commit -m "chore: daily update papers.json"
+          git diff --staged --quiet || git commit -m "chore: update papers.json"
           git push
 
       - name: Build static site (en, zh-hant & zh-hans)
@@ -43,8 +45,3 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: deploy --assets=dist --name=sea-christianity-hub --compatibility-date=2026-12-05
-      - name: Fetch latest papers from OpenAlex
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scripts/fetch_openalex.py
