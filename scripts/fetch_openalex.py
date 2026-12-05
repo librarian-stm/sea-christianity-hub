@@ -31,7 +31,6 @@ def get_gemini_candidates(api_key: str) -> list[str]:
             and not any(w in m.get("name", "").lower() for w in bad_words)
             and not any(w in m.get("name", "").lower() for w in ("preview", "exp"))
         ]
-        # 優先選穩定版，其次才考慮其他 flash 模型
         candidates = sorted(stable, reverse=True)
         if not candidates:
             candidates = sorted(
@@ -44,7 +43,6 @@ def get_gemini_candidates(api_key: str) -> list[str]:
                 ],
                 reverse=True,
             )
-        print(f"Gemini candidate models: {candidates[:5]}")
         if candidates:
             return [
                 f"https://generativelanguage.googleapis.com/v1beta/{c}:generateContent"
@@ -66,13 +64,14 @@ def reconstruct_abstract(inverted_index: dict | None) -> str:
     return " ".join(w for _, w in words)
 
 
-def detect_regions(text: str, region_rules: dict) -> list[str]:
+def detect_tags(text: str, rules: dict, fallback: str) -> list[str]:
     text_lower = text.lower()
-    matched = []
-    for region, keywords in region_rules.items():
-        if any(kw.lower() in text_lower for kw in keywords):
-            matched.append(region)
-    return matched or ["東南亞與跨區域"]
+    matched = [
+        label
+        for label, keywords in rules.items()
+        if any(kw.lower() in text_lower for kw in keywords)
+    ]
+    return matched or [fallback]
 
 
 def make_bibtex_key(authors: list[str], year: int | str, openalex_id: str) -> str:
@@ -82,7 +81,7 @@ def make_bibtex_key(authors: list[str], year: int | str, openalex_id: str) -> st
     return f"{clean_author}{year}_{short_id}"
 
 
-def parse_work(work: dict, region_rules: dict) -> dict | None:
+def parse_work(work: dict, region_rules: dict, topic_rules: dict) -> dict | None:
     title = (work.get("title") or "").strip()
     if not title:
         return None
@@ -99,7 +98,7 @@ def parse_work(work: dict, region_rules: dict) -> dict | None:
 
     primary_loc = work.get("primary_location") or {}
     source = primary_loc.get("source") or {}
-    journal = source.get("display_name") or "Unknown Journal"
+    journal = source.get("display_name") or "Book / Independent Publication"
 
     oa_info = work.get("open_access") or {}
     is_oa = bool(oa_info.get("is_oa"))
@@ -109,7 +108,19 @@ def parse_work(work: dict, region_rules: dict) -> dict | None:
     pub_date = work.get("publication_date") or f"{work.get('publication_year', '')}-01-01"
     year = work.get("publication_year") or ""
 
-    regions = detect_regions(f"{title} {abstract} {journal}", region_rules)
+    raw_type = work.get("type") or "article"
+    if raw_type in ("book", "edited-book", "monograph"):
+        work_type = "book"
+    elif raw_type == "book-chapter":
+        work_type = "chapter"
+    elif raw_type == "dissertation":
+        work_type = "dissertation"
+    else:
+        work_type = "article"
+
+    combined_text = f"{title} {abstract} {journal}"
+    regions = detect_tags(combined_text, region_rules, "亞洲與離散群體")
+    topics = detect_tags(combined_text, topic_rules, "教會史與宣教史")
 
     return {
         "id": oa_id,
@@ -120,18 +131,20 @@ def parse_work(work: dict, region_rules: dict) -> dict | None:
         "year": year,
         "publication_date": pub_date,
         "journal": journal,
+        "work_type": work_type,
         "abstract": abstract,
         "summary_zh": "",
         "is_relevant": True,
         "is_oa": is_oa,
         "oa_url": oa_url,
         "regions": regions,
+        "topics": topics,
         "bibtex_key": make_bibtex_key(authors, year, oa_id),
     }
 
 
 def fetch_works(params: dict, mailto: str, max_retries: int = 3) -> list[dict]:
-    headers = {"User-Agent": f"SEAChristianityHub/1.0 (mailto:{mailto})"}
+    headers = {"User-Agent": f"AsianChristianityHub/2.0 (mailto:{mailto})"}
     params["mailto"] = mailto
 
     for attempt in range(max_retries):
@@ -154,13 +167,13 @@ def fetch_works(params: dict, mailto: str, max_retries: int = 3) -> list[dict]:
 
 def ai_review_and_summarize(paper: dict, api_key: str, candidate_urls: list[str]) -> tuple[bool, str]:
     prompt = (
-        "You are an academic librarian specializing in Christianity and Theology in Southeast Asia.\n"
-        "Evaluate the following paper:\n"
+        "You are an academic librarian specializing in Christianity and Theology in Asia.\n"
+        "Evaluate the following work:\n"
         f"Title: {paper['title']}\n"
-        f"Journal: {paper['journal']}\n"
+        f"Source: {paper['journal']}\n"
         f"Abstract: {paper['abstract'][:1500]}\n\n"
         "Tasks:\n"
-        "1. Determine if this paper is genuinely about Christianity, Christian theology, church history, biblical studies, or Christian mission (return false if it is about corporate mission, Islamic theology, unrelated medicine/engineering, or just an author named Christian).\n"
+        "1. Determine if this work is genuinely about Christianity, Christian theology, church history, biblical studies, or Christian mission (return false if it is about corporate mission, unrelated Islam/Buddhism without Christian dialogue, unrelated medicine/engineering, or just an author named Christian).\n"
         "2. If relevant, write a concise 1-2 sentence academic summary in Traditional Chinese (繁體中文).\n"
         'Return ONLY valid JSON: {"relevant": true/false, "summary_zh": "..."}'
     )
@@ -179,7 +192,6 @@ def ai_review_and_summarize(paper: dict, api_key: str, candidate_urls: list[str]
             return bool(result.get("relevant", True)), str(result.get("summary_zh", "")).strip()
         except Exception as e:
             print(f"AI error with {url}: {e}")
-    print(f"AI summarize skipped for {paper['id']} (all candidate models failed)")
     return True, ""
 
 
@@ -192,6 +204,7 @@ def main():
     per_page = cfg["fetch"]["per_page"]
     ai_max = cfg["fetch"].get("ai_max_per_run", 20)
     region_rules = cfg["region_rules"]
+    topic_rules = cfg.get("topic_rules", {})
 
     from_date = (datetime.now(timezone.utc) - timedelta(days=lookback_days)).strftime("%Y-%m-%d")
 
@@ -204,6 +217,7 @@ def main():
 
     raw_works = []
 
+    # 1. 分批抓取全亞洲核心期刊
     all_issns = [j["issn"] for j in cfg.get("journals", []) if j.get("issn")]
     for i in range(0, len(all_issns), 8):
         chunk = "|".join(all_issns[i : i + 8])
@@ -220,8 +234,9 @@ def main():
         )
         time.sleep(2)
 
+    # 2. 抓取全亞洲關鍵字論文
     for q in cfg.get("keyword_queries", []):
-        print(f"Fetching keyword query: {q[:50]}...")
+        print(f"Fetching keyword query: {q[:55]}...")
         raw_works.extend(
             fetch_works(
                 {
@@ -234,9 +249,24 @@ def main():
         )
         time.sleep(2)
 
+    # 3. 抓取近期出版專書與書章
+    for bq in cfg.get("book_queries", []):
+        print(f"Fetching books query: {bq[:55]}...")
+        raw_works.extend(
+            fetch_works(
+                {
+                    "filter": f"title_and_abstract.search:{bq},type:book|edited-book|book-chapter,from_publication_date:{from_date}",
+                    "sort": "publication_date:desc",
+                    "per-page": 30,
+                },
+                mailto,
+            )
+        )
+        time.sleep(2)
+
     new_count = 0
     for w in raw_works:
-        parsed = parse_work(w, region_rules)
+        parsed = parse_work(w, region_rules, topic_rules)
         if not parsed:
             continue
         if parsed["id"] not in existing:
@@ -261,7 +291,7 @@ def main():
             p["summary_zh"] = summary
             ai_done += 1
             time.sleep(4)
-        print(f"AI reviewed & summarized {ai_done} papers.")
+        print(f"AI reviewed & summarized {ai_done} works.")
 
     all_papers = sorted(
         [p for p in existing.values() if p.get("is_relevant", True)],
@@ -272,7 +302,7 @@ def main():
     with open(DATA_PATH, "w", encoding="utf-8") as f:
         json.dump(all_papers, f, ensure_ascii=False, indent=2)
 
-    print(f"Done! Added {new_count} new papers. Total relevant papers: {len(all_papers)}")
+    print(f"Done! Added {new_count} new works. Total relevant works: {len(all_papers)}")
 
 
 if __name__ == "__main__":
