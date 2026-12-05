@@ -1,197 +1,211 @@
-site:
-  title_en: "Asian Christianity & Theology Research Index"
-  subtitle_en: "Daily automated index of open academic literature, books, and resources on Asian church history, mission, and contextual theology"
-  title_hant: "亞洲基督教與神學研究索引"
-  subtitle_hant: "每日自動追蹤全亞洲教會史、宣教、處境神學與基督教研究之最新論文與專書"
-  openalex_mailto: "librarian@stm2.edu.my"
+settings:
+  mailto: "librarian-stm@users.noreply.github.com"
+  from_publication_date: "2020-01-01"
+  max_papers_store: 300
+  max_ai_summaries_per_run: 15   # 每次最多呼叫 15 篇 AI 摘要，保護免費配額；每日排程會自動補齊
+  ai_sleep_seconds: 4.5
+  gemini_models:
+    - "gemini-2.5-flash"
+    - "gemini-2.5-flash-lite"
+    - "gemini-2.0-flash"
 
-fetch:
-  lookback_days: 180
-  per_page: 50
-  ai_max_per_run: 20
+# OpenAlex 查詢組（涵蓋區域論文與專書／專書章節）
+queries:
+  - name: "Malaysia & Singapore Christianity"
+    search: "Christianity OR church OR theology Malaysia Singapore"
+    types: "article|book|book-chapter"
+    per_page: 45
+  - name: "Indonesia Christianity"
+    search: "Christianity OR church OR theology Indonesia"
+    types: "article|book|book-chapter"
+    per_page: 45
+  - name: "Philippines Christianity"
+    search: "Christianity OR Catholic OR church OR theology Philippines"
+    types: "article|book|book-chapter"
+    per_page: 45
+  - name: "Mainland SEA Christianity"
+    search: "Christianity OR church OR mission Thailand Myanmar Vietnam Cambodia Laos"
+    types: "article|book|book-chapter"
+    per_page: 40
+  - name: "Southeast Asia Theology & Missions"
+    search: "Southeast Asia Christianity theology mission Pentecostal"
+    types: "article|book|book-chapter"
+    per_page: 45
+  - name: "Southeast Asia Christian Monographs & Chapters"
+    search: "Christianity church theology Southeast Asia Malaysia Singapore Indonesia Philippines"
+    types: "book|book-chapter"
+    per_page: 40
 
-# 全亞洲與全球宣教核心期刊白名單（命中即收錄）
-journals:
-  # 東南亞
-  - name: "Asia Journal of Theology"
-    issn: "0218-0812"
-  - name: "Indonesian Journal of Theology"
-    issn: "2339-0751"
-  - name: "Veritas: Jurnal Teologi dan Pelayanan (SAAT)"
-    issn: "1411-7649"
-  - name: "Jurnal Amanat Agung"
-    issn: "1858-0815"
-  - name: "Evangelikal: Jurnal Teologi Injili"
-    issn: "2548-7868"
-  - name: "Jurnal Jaffray"
-    issn: "1829-6203"
-  - name: "Philippiniana Sacra"
-    issn: "0115-9577"
-  - name: "Landas: Journal of Loyola School of Theology"
-    issn: "0116-4856"
-  - name: "Journal of Asian Mission (APTS)"
-    issn: "1655-4337"
-  - name: "Asian Journal of Pentecostal Studies (APTS)"
-    issn: "0118-8534"
-  - name: "Trinity Theological Journal (TTC)"
-    issn: "0219-4139"
-  # 東亞
-  - name: "Ching Feng"
-    issn: "0009-4668"
-  - name: "Sino-Christian Studies (漢語基督教學術論評)"
-    issn: "1990-2670"
-  - name: "Logos & Pneuma (道風：基督教文化評論)"
-    issn: "1023-2583"
-  - name: "Journal of Korean Religions"
-    issn: "2093-7288"
-  - name: "Taiwan Journal of Theology (台灣神學論刊)"
-    issn: "0251-4788"
-  # 南亞與普世宣教／世界基督教
-  - name: "Indian Journal of Theology"
-    issn: "0019-5685"
-  - name: "Journal of World Christianity"
-    issn: "2377-8784"
-  - name: "Studies in World Christianity"
-    issn: "1354-9901"
-  - name: "International Bulletin of Mission Research"
-    issn: "2396-9393"
-  - name: "Mission Studies"
-    issn: "0168-9789"
-  - name: "Exchange"
-    issn: "0166-2740"
-  - name: "Missiology: An International Review"
-    issn: "0091-8296"
+# 雙重本地過濾：文獻必須同時命中至少一個「基督教／神學」關鍵字與一個「東南亞」關鍵字，避免離題
+relevance:
+  christianity_keywords:
+    - "christian"
+    - "christianity"
+    - "church"
+    - "churches"
+    - "theolog"
+    - "ecclesi"
+    - "missionar"
+    - "missiolog"
+    - "pentecostal"
+    - "charismatic"
+    - "evangelical"
+    - "protestant"
+    - "catholic"
+    - "presbyterian"
+    - "methodist"
+    - "anglican"
+    - "lutheran"
+    - "baptist"
+    - "jesuit"
+    - "seminary"
+    - "biblical"
+    - "gospel"
+    - "christology"
+    - "pastoral"
+  sea_keywords:
+    - "southeast asia"
+    - "south-east asia"
+    - "asean"
+    - "malaysia"
+    - "malaya"
+    - "malaysian"
+    - "sarawak"
+    - "sabah"
+    - "penang"
+    - "singapore"
+    - "straits settlements"
+    - "indonesia"
+    - "indonesian"
+    - "java"
+    - "javanese"
+    - "sumatra"
+    - "batak"
+    - "papua"
+    - "sulawesi"
+    - "ambon"
+    - "kalimantan"
+    - "flores"
+    - "timor"
+    - "philippines"
+    - "philippine"
+    - "filipino"
+    - "manila"
+    - "mindanao"
+    - "thailand"
+    - "siam"
+    - "myanmar"
+    - "burma"
+    - "karen"
+    - "kachin"
+    - "vietnam"
+    - "cambodia"
+    - "laos"
+    - "brunei"
 
-# 論文關鍵字查詢（涵蓋東南亞、東亞、南亞與離散群體）
-keyword_queries:
-  - '("Southeast Asia" OR Malaysia OR Singapore OR Indonesia OR Philippines OR Thailand OR Myanmar OR Malaya OR Nanyang) AND (Christianity OR "Christian theology" OR "church history" OR missiology OR Protestantism OR Catholicism OR Pentecostalism)'
-  - '(China OR Chinese OR Taiwan OR "Hong Kong" OR Japan OR Korea OR "East Asia") AND (Christianity OR "Christian theology" OR "church history" OR "Sino-Christian" OR missionary OR Catholicism OR Protestantism)'
-  - '(India OR "South Asia" OR "Sri Lanka" OR Nepal OR "Asian diaspora") AND (Christianity OR "Christian theology" OR "church history" OR missiology OR "Dalit theology")'
+# 文獻類型定義
+work_types:
+  article:
+    en: "Journal Article"
+    zh-hant: "期刊論文"
+    zh-hans: "期刊论文"
+  book:
+    en: "Book / Monograph"
+    zh-hant: "專書"
+    zh-hans: "专书"
+  book-chapter:
+    en: "Book Chapter"
+    zh-hant: "專書章節"
+    zh-hans: "专书章节"
 
-# 專書與書章查詢（自動抓近期出版新書）
-book_queries:
-  - '(Asia OR Asian OR Malaysia OR Singapore OR Indonesia OR China OR Chinese OR Taiwan OR Japan OR Korea OR India) AND (Christianity OR "Christian theology" OR "church history" OR missionary OR Catholicism OR Protestantism)'
+# 次區域自動標記規則
+regions:
+  my_sg:
+    en: "Malaysia & Singapore"
+    zh-hant: "馬來西亞與新加坡"
+    zh-hans: "马来西亚与新加坡"
+    keywords: ["malaysia", "malaya", "malaysian", "sarawak", "sabah", "penang", "singapore", "straits settlements", "brunei"]
+  id:
+    en: "Indonesia"
+    zh-hant: "印尼"
+    zh-hans: "印尼"
+    keywords: ["indonesia", "indonesian", "java", "javanese", "sumatra", "batak", "papua", "sulawesi", "ambon", "kalimantan", "flores", "minahasa", "toraja", "timor"]
+  ph:
+    en: "Philippines"
+    zh-hant: "菲律賓"
+    zh-hans: "菲律宾"
+    keywords: ["philippines", "philippine", "filipino", "manila", "mindanao", "luzon", "visayas"]
+  mainland:
+    en: "Mainland SEA"
+    zh-hant: "中南半島"
+    zh-hans: "中南半岛"
+    keywords: ["thailand", "siam", "thai", "myanmar", "burma", "burmese", "karen", "kachin", "vietnam", "vietnamese", "cambodia", "khmer", "laos", "lao"]
+  regional:
+    en: "Regional SEA"
+    zh-hant: "東南亞整體"
+    zh-hans: "东南亚整体"
+    keywords: ["southeast asia", "south-east asia", "asean"]
 
-# 區域自動標記規則
-region_rules:
-  馬來西亞: ["malaysia", "malaya", "sarawak", "sabah", "penang", "seremban", "馬來西亞", "馬來亞"]
-  新加坡: ["singapore", "新加坡"]
-  印尼: ["indonesia", "indonesian", "java", "sumatra", "kalimantan", "papua", "印尼"]
-  菲律賓: ["philippines", "philippine", "filipino", "manila", "菲律賓"]
-  泰緬與中南半島: ["thailand", "thai", "siam", "myanmar", "burma", "vietnam", "cambodia", "laos", "泰國", "緬甸", "越南"]
-  中國大陸: ["china", "chinese", "beijing", "shanghai", "fujian", "guangdong", "ming", "qing", "中國", "中華", "漢語"]
-  台灣與香港: ["taiwan", "taiwanese", "hong kong", "macau", "台灣", "臺灣", "香港", "澳門"]
-  日本與韓國: ["japan", "japanese", "korea", "korean", "日本", "韓國", "朝鮮"]
-  南亞與印度: ["india", "indian", "south asia", "sri lanka", "nepal", "pakistan", "dalit", "印度", "南亞"]
-  亞洲與離散群體: ["asia", "asian", "southeast asia", "east asia", "nanyang", "diaspora", "overseas chinese", "亞洲", "南洋", "離散"]
+# 專題分類自動標記規則
+topics:
+  church_history:
+    en: "Church & Mission History"
+    zh-hant: "教會與宣教史"
+    zh-hans: "教会与宣教史"
+    keywords: ["history", "historical", "colonial", "missionary", "missionaries", "19th century", "18th century", "17th century", "16th century", "archive", "heritage", "presbyterian", "methodist", "jesuit", "london missionary"]
+  contextual_theology:
+    en: "Contextual & Public Theology"
+    zh-hant: "本色與公共神學"
+    zh-hans: "本色与公共神学"
+    keywords: ["contextual", "indigenous", "inculturation", "public theology", "liberation", "postcolonial", "asian theology", "ecotheology", "feminist", "hermeneutic", "theological education", "seminary"]
+  pentecostal_charismatic:
+    en: "Pentecostal & Charismatic"
+    zh-hant: "五旬節與靈恩運動"
+    zh-hans: "五旬节与灵恩运动"
+    keywords: ["pentecostal", "charismatic", "megachurch", "megachurches", "prosperity", "revival", "healing", "evangelical", "assemblies of god"]
+  interfaith_society:
+    en: "Interfaith & State Relations"
+    zh-hant: "宗教對話與政教關係"
+    zh-hans: "宗教对话与政教关系"
+    keywords: ["islam", "muslim", "buddhis", "hindu", "interfaith", "interreligious", "dialogue", "pluralism", "state", "politics", "political", "minority", "minorities", "freedom", "law", "allah", "pancasila", "identity"]
+  chinese_diaspora:
+    en: "Chinese & Diaspora Churches"
+    zh-hant: "華人與離散教會"
+    zh-hans: "华人与离散教会"
+    keywords: ["chinese", "overseas chinese", "diaspora", "migra", "migrant", "transnational", "hokkien", "cantonese", "hakka", "teochew", "peranakan", "nanyang"]
+  catholic_studies:
+    en: "Catholic Studies"
+    zh-hant: "天主教研究"
+    zh-hans: "天主教研究"
+    keywords: ["catholic", "catholicism", "vatican", "pope", "jesuit", "dominican", "franciscan", "diocese", "parish", "mariology", "santo nino", "devotion"]
 
-# 專題自動標記規則
-topic_rules:
-  教會史與宣教史: ["history", "historical", "missionary", "missionaries", "missiology", "colonial", "jesuit", "lms", "cim", "教會史", "宣教", "傳教士"]
-  處境神學與漢語神學: ["theology", "theological", "contextual", "sino-christian", "minjung", "dalit", "ecclesiology", "神學", "處境", "漢語神學"]
-  聖經研究與翻譯: ["bible", "biblical", "scripture", "translation", "hermeneutics", "exegesis", "old testament", "new testament", "聖經", "譯本", "詮釋"]
-  跨宗教與文化對話: ["interreligious", "interfaith", "dialogue", "islam", "buddhism", "confucian", "hindu", "daoism", "inculturation", "跨宗教", "儒家", "佛教", "伊斯蘭"]
-  出版檔案與報刊史: ["print", "printing", "press", "periodical", "newspaper", "archive", "manuscript", "book", "publishing", "出版", "報刊", "檔案", "文獻"]
-  社會政治與離散群體: ["politics", "political", "state", "nationalism", "cold war", "diaspora", "migration", "gender", "identity", "society", "政教", "冷戰", "離散", "身分"]
-
-# 神學院名錄與一手史料數位典藏
-resources:
-  seminaries:
-    - name_en: "Seminari Theoloji Malaysia (STM)"
-      name_hant: "馬來西亞神學院 (STM)"
-      country_en: "Malaysia"
-      country_hant: "馬來西亞"
-      url: "https://stm.edu.my"
-      opac_url: "https://libopac.stm.edu.my"
-      note_en: "Ecumenical seminary in Seremban; strong holdings in Malaysian church history and contextual theology."
-      note_hant: "位於芙蓉的跨宗派神學院，館藏涵蓋馬來西亞教會史與處境神學文獻。"
-    - name_en: "Malaysia Bible Seminary (MBS)"
-      name_hant: "馬來西亞聖經神學院 (MBS)"
-      country_en: "Malaysia"
-      country_hant: "馬來西亞"
-      url: "https://www.mbs.org.my"
-      note_en: "Evangelical seminary in Kuang, Selangor."
-      note_hant: "位於雪蘭莪轟埠的福音派神學院。"
-    - name_en: "Trinity Theological College (TTC)"
-      name_hant: "新加坡三一神學院 (TTC)"
-      country_en: "Singapore"
-      country_hant: "新加坡"
-      url: "https://www.ttc.edu.sg"
-      note_en: "Major ecumenical seminary in Singapore publishing Trinity Theological Journal."
-      note_hant: "新加坡主要跨宗派神學院，出版《三一神學期刊》。"
-    - name_en: "Singapore Bible College (SBC)"
-      name_hant: "新加坡神學院 (SBC)"
-      country_en: "Singapore"
-      country_hant: "新加坡"
-      url: "https://www.sbc.edu.sg"
-      note_en: "Bilingual evangelical seminary with extensive Chinese theological collections."
-      note_hant: "雙語福音派神學院，擁有豐富的華人神學館藏。"
-    - name_en: "Jakarta Theological Seminary (STFT Jakarta)"
-      name_hant: "雅加達神學院 (STFT Jakarta)"
-      country_en: "Indonesia"
-      country_hant: "印尼"
-      url: "https://www.stftjakarta.ac.id"
-      note_en: "Oldest Protestant theological school in Indonesia."
-      note_hant: "印尼歷史最悠久的新教神學院。"
-    - name_en: "Southeast Asia Bible Seminary (SAAT)"
-      name_hant: "東南亞聖道神學院 (SAAT)"
-      country_en: "Indonesia"
-      country_hant: "印尼"
-      url: "https://www.seabs.ac.id"
-      note_en: "Located in Malang; publishes Veritas: Jurnal Teologi dan Pelayanan."
-      note_hant: "位於印尼瑪琅，出版開放取用期刊《Veritas》。"
-    - name_en: "Asia Pacific Theological Seminary (APTS)"
-      name_hant: "亞太神學院 (APTS)"
-      country_en: "Philippines"
-      country_hant: "菲律賓"
-      url: "https://www.apts.edu"
-      note_en: "Located in Baguio; publishes Asian Journal of Pentecostal Studies & Journal of Asian Mission."
-      note_hant: "位於菲律賓碧瑤，出版多本開放取用宣教與五旬宗研究期刊。"
-    - name_en: "Institute of Sino-Christian Studies (ISCS)"
-      name_hant: "漢語基督教文化研究所 (ISCS)"
-      country_en: "Hong Kong"
-      country_hant: "香港"
-      url: "https://www.iscs.org.hk"
-      note_en: "Leading research institute for Sino-Christian theology; publishes Logos & Pneuma."
-      note_hant: "香港重要漢語基督教研究機構，出版《道風：基督教文化評論》。"
-    - name_en: "Divinity School of Chung Chi College, CUHK"
-      name_hant: "香港中文大學崇基學院神學院"
-      country_en: "Hong Kong"
-      country_hant: "香港"
-      url: "https://www.theology.cuhk.edu.hk"
-      note_en: "Publishes Ching Feng and hosts extensive archives on Chinese Christianity."
-      note_hant: "出版《景風》，並擁有豐富的華人基督教研究資源。"
-    - name_en: "Senate of Serampore College (University)"
-      name_hant: "印度塞蘭坡學院大學評議會"
-      country_en: "India"
-      country_hant: "印度"
-      url: "https://www.senateofseramporecollege.edu.in"
-      note_en: "Historic umbrella university for theological education across South Asia."
-      note_hant: "南亞歷史最悠久的神學教育聯盟與學位頒授機構。"
-
-  archives:
-    - name_en: "ATESEA Digital Repository"
-      name_hant: "東南亞神學教育協會數位典藏 (ATESEA)"
-      url: "https://atesea.net"
-      note_en: "Regional network of theological schools across Southeast Asia, Hong Kong, and Taiwan."
-      note_hant: "涵蓋東南亞與港台神學院的區域神學教育與數位典藏網絡。"
-    - name_en: "Chinese Christian Studies Network (CCSnet)"
-      name_hant: "漢語基督教研究網 (CCSnet)"
-      url: "https://ccsnet.cc"
-      note_en: "Comprehensive hub for Chinese Christian studies, conferences, new books, and CCT resources."
-      note_hant: "涵蓋漢語基督教研究新作、會議徵稿、期刊目錄與文獻資料庫的綜合入口。"
-    - name_en: "Yale Divinity Library — Day Missions Collection"
-      name_hant: "耶魯神學院圖書館 — 宣教史特藏"
-      url: "https://web.library.yale.edu/divinity/day-missions-library"
-      note_en: "Digitized missionary archives, photographs, and periodicals relating to Asia."
-      note_hant: "收錄大量與亞洲及南洋宣教相關的歷史檔案、老照片與期刊。"
-    - name_en: "SOAS Digital Collections (Missionary Archives)"
-      name_hant: "倫敦大學亞非學院 (SOAS) 宣教檔案數位典藏"
-      url: "https://digital.soas.ac.uk"
-      note_en: "London Missionary Society (LMS) and Presbyterian archives covering Malacca, Penang, Singapore, and China."
-      note_hant: "包含倫敦會 (LMS) 與長老會檔案，涵蓋馬六甲英華書院、檳城、新加坡與中國早期宣教史料。"
-    - name_en: "Ricci Institute / Chinese Christian Texts Database"
-      name_hant: "利氏學社／漢語基督教文獻資料庫"
-      url: "https://www.bc.edu/bc-web/centers/ricci.html"
-      note_en: "Primary sources on Chinese Christianity and cross-regional print networks."
-      note_hant: "研究漢語基督教與跨區域出版網絡的重要一手文獻資源。"
+# 一手史料、數位典藏與學術資源清單
+curated_resources:
+  - id: "roxborogh"
+    url: "https://roxborogh.com/"
+    category:
+      en: "Primary Sources & Bibliography"
+      zh-hant: "一手史料與專題書目"
+      zh-hans: "一手史料与专题书目"
+    title:
+      en: "John Roxborogh — Malaysian & Southeast Asian Church History"
+      zh-hant: "John Roxborogh 個人學術站（馬來西亞與東南亞教會史）"
+      zh-hans: "John Roxborogh 个人学术站（马来西亚与东南亚教会史）"
+    description:
+      en: "Curated by former Seminari Theoloji Malaysia (STM) lecturer John Roxborogh. Features Malaysian & Singaporean church history essays, Presbyterian archival guides, and research methodology."
+      zh-hant: "前馬來西亞神學院（STM）教授 John Roxborogh 維護，收錄馬來西亞與東南亞教會史專文、長老會史料索引與教會史研究方法。"
+      zh-hans: "前马来西亚神学院（STM）教授 John Roxborogh 维护，收录马来西亚与东南亚教会史专文、长老会史料索引与教会史研究方法。"
+  - id: "stm_library"
+    url: "https://www.stm2.edu.my/"
+    category:
+      en: "Seminary & Institutional Hub"
+      zh-hant: "神學院與研究機構"
+      zh-hans: "神学院与研究机构"
+    title:
+      en: "Seminari Theoloji Malaysia (STM)"
+      zh-hant: "馬來西亞神學院（STM）"
+      zh-hans: "马来西亚神学院（STM）"
+    description:
+      en: "Ecumenical theological seminary in Seremban, Malaysia, supporting multilingual theological education and Southeast Asian contextual research."
+      zh-hant: "位於馬來西亞芙蓉的跨宗派神學院，致力於多語神學教育與東南亞處境化神學研究。"
+      zh-hans: "位于马来西亚芙蓉的跨宗派神学院，致力于多语神学教育与东南亚处境化神学研究。"
