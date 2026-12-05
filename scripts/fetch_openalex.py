@@ -14,7 +14,7 @@ DATA_PATH = ROOT / "data" / "papers.json"
 OPENALEX_API = "https://api.openalex.org/works"
 
 
-def get_gemini_url(api_key: str) -> str:
+def get_gemini_candidates(api_key: str) -> list[str]:
     try:
         resp = requests.get(
             f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}",
@@ -22,20 +22,37 @@ def get_gemini_url(api_key: str) -> str:
         )
         resp.raise_for_status()
         models = resp.json().get("models", [])
-        flash_models = [
+        bad_words = ("image", "audio", "tts", "thinking", "omni", "live", "embedding", "vision")
+        stable = [
             m["name"]
             for m in models
             if "flash" in m.get("name", "").lower()
             and "generateContent" in m.get("supportedGenerationMethods", [])
-            and not any(x in m.get("name", "").lower() for x in ("image", "audio", "tts", "thinking"))
+            and not any(w in m.get("name", "").lower() for w in bad_words)
+            and not any(w in m.get("name", "").lower() for w in ("preview", "exp"))
         ]
-        if flash_models:
-            chosen = sorted(flash_models)[-1]
-            print(f"Auto-selected Gemini model: {chosen}")
-            return f"https://generativelanguage.googleapis.com/v1beta/{chosen}:generateContent"
+        # 優先選穩定版，其次才考慮其他 flash 模型
+        candidates = sorted(stable, reverse=True)
+        if not candidates:
+            candidates = sorted(
+                [
+                    m["name"]
+                    for m in models
+                    if "flash" in m.get("name", "").lower()
+                    and "generateContent" in m.get("supportedGenerationMethods", [])
+                    and not any(w in m.get("name", "").lower() for w in bad_words)
+                ],
+                reverse=True,
+            )
+        print(f"Gemini candidate models: {candidates[:5]}")
+        if candidates:
+            return [
+                f"https://generativelanguage.googleapis.com/v1beta/{c}:generateContent"
+                for c in candidates[:5]
+            ]
     except Exception as e:
         print(f"Model auto-detect failed: {e}")
-    return "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
+    return ["https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"]
 
 
 def reconstruct_abstract(inverted_index: dict | None) -> str:
@@ -135,7 +152,7 @@ def fetch_works(params: dict, mailto: str, max_retries: int = 3) -> list[dict]:
     return []
 
 
-def ai_review_and_summarize(paper: dict, api_key: str, gemini_url: str) -> tuple[bool, str]:
+def ai_review_and_summarize(paper: dict, api_key: str, candidate_urls: list[str]) -> tuple[bool, str]:
     prompt = (
         "You are an academic librarian specializing in Christianity and Theology in Southeast Asia.\n"
         "Evaluate the following paper:\n"
@@ -151,19 +168,19 @@ def ai_review_and_summarize(paper: dict, api_key: str, gemini_url: str) -> tuple
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
     }
-    try:
-        resp = requests.post(
-            f"{gemini_url}?key={api_key}",
-            json=payload,
-            timeout=30,
-        )
-        resp.raise_for_status()
-        text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
-        result = json.loads(text)
-        return bool(result.get("relevant", True)), str(result.get("summary_zh", "")).strip()
-    except Exception as e:
-        print(f"AI summarize skipped for {paper['id']}: {e}")
-        return True, ""
+    for url in candidate_urls:
+        try:
+            resp = requests.post(f"{url}?key={api_key}", json=payload, timeout=30)
+            if resp.status_code in (404, 429):
+                continue
+            resp.raise_for_status()
+            text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
+            result = json.loads(text)
+            return bool(result.get("relevant", True)), str(result.get("summary_zh", "")).strip()
+        except Exception as e:
+            print(f"AI error with {url}: {e}")
+    print(f"AI summarize skipped for {paper['id']} (all candidate models failed)")
+    return True, ""
 
 
 def main():
@@ -232,18 +249,18 @@ def main():
 
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if gemini_key:
-        gemini_url = get_gemini_url(gemini_key)
+        candidate_urls = get_gemini_candidates(gemini_key)
         ai_done = 0
         for p in sorted(existing.values(), key=lambda x: x.get("publication_date", ""), reverse=True):
             if ai_done >= ai_max:
                 break
             if p.get("summary_zh") or p.get("is_relevant") is False:
                 continue
-            relevant, summary = ai_review_and_summarize(p, gemini_key, gemini_url)
+            relevant, summary = ai_review_and_summarize(p, gemini_key, candidate_urls)
             p["is_relevant"] = relevant
             p["summary_zh"] = summary
             ai_done += 1
-            time.sleep(1.5)
+            time.sleep(4)
         print(f"AI reviewed & summarized {ai_done} papers.")
 
     all_papers = sorted(
