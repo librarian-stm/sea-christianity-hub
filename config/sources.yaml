@@ -227,7 +227,7 @@ conferences:
 grants_admissions:
   - kind: "admission"
     deadline_display: "Rolling / Semester Intake"
-    url: "https://www.stm2.edu.my/"
+    url: "https://stm2.edu.my/"
     title:
       en: "Seminari Theoloji Malaysia (STM) — Postgraduate & Multilingual Programs"
       zh-hant: "馬來西亞神學院（STM）碩士與跨語系神學課程招生"
@@ -259,7 +259,7 @@ grants_admissions:
 
   - kind: "admission"
     deadline_display: "Annual Intake (January / July)"
-    url: "https://www.ttc.edu.sg/"
+    url: "https://ttc.edu.sg/"
     title:
       en: "Trinity Theological College (TTC) — Graduate Research Degrees (MTh / DTheol)"
       zh-hant: "新加坡三一神學院（TTC）神學碩士與神學博士學程"
@@ -323,7 +323,7 @@ journals:
 # 分頁 5（下半）：神學院與研究機構（Institutions）
 institutions:
   - region_tag: "Malaysia"
-    url: "https://www.libopac.stm.edu.my/"
+    url: "https://libopac.stm.edu.my/"
     title:
       en: "Seminari Theoloji Malaysia (STM) — Library OPAC"
       zh-hant: "馬來西亞神學院（STM）圖書館館藏目錄"
@@ -338,7 +338,7 @@ institutions:
       zh-hans: "马来西亚神学院线上馆藏查询系统，收录中、英、马来文神学专书、学位论文与马来西亚教会史文献。"
 
   - region_tag: "Singapore"
-    url: "https://www.ttc.edu.sg/"
+    url: "https://ttc.edu.sg/"
     title:
       en: "Trinity Theological College (TTC)"
       zh-hant: "新加坡三一神學院（TTC）"
@@ -353,7 +353,7 @@ institutions:
       zh-hans: "创校于 1948 年之联合神学院，设有“亚洲基督教研究中心（CSCA）”，出版多部东南亚教会史专著。"
 
   - region_tag: "Indonesia"
-    url: "https://www.ukdw.ac.id/"
+    url: "https://ukdw.ac.id/"
     title:
       en: "Universitas Kristen Duta Wacana (UKDW) — Faculty of Theology"
       zh-hant: "印尼杜塔瓦卡納基督教大學神學院（UKDW）"
@@ -370,7 +370,7 @@ institutions:
 # 分頁 6：一手史料與數位典藏（Primary Sources & Archives）
 primary_sources:
   - type_tag: "Institutional Repository"
-    url: "https://www.repository.stm.edu.my/"
+    url: "https://repository.stm.edu.my/"
     title:
       en: "Seminari Theoloji Malaysia (STM) — Institutional Repository"
       zh-hant: "馬來西亞神學院（STM）學術機構典藏庫"
@@ -385,7 +385,7 @@ primary_sources:
       zh-hans: "典藏马来西亚神学院师生学术论文、神学期刊、博硕士论文与本地处境神学研究成果。"
 
   - type_tag: "Church Archives"
-    url: "https://www.archives.stm.edu.my/"
+    url: "https://archives.stm.edu.my/"
     title:
       en: "Seminari Theoloji Malaysia (STM) — Church History Archives"
       zh-hant: "馬來西亞神學院（STM）教會歷史檔案館"
@@ -415,7 +415,7 @@ primary_sources:
       zh-hans: "收录马来西亚与新加坡教会史专文、长老会宣教史研究与教会史治学指南，是研究马新教会史的必备入口。"
 
   - type_tag: "Sub-Collection"
-    url: "https://roxborogh.com/malaysia.htm"
+    url: "https://roxborogh.com/"
     title:
       en: "Roxborogh Archive: Malaysian Church History & Bibliography"
       zh-hant: "Roxborogh 專題子頁：馬來西亞教會史文獻與書目"
@@ -430,7 +430,7 @@ primary_sources:
       zh-hans: "集中整理西马、沙巴与砂拉越基督教发展史的专题论文、大事年表与核心参考书目。"
 
   - type_tag: "Sub-Collection"
-    url: "https://roxborogh.com/presbyterian.htm"
+    url: "https://roxborogh.com/"
     title:
       en: "Roxborogh Archive: Presbyterianism in Malaysia & Singapore"
       zh-hant: "Roxborogh 專題子頁：馬來西亞與新加坡長老會史料"
