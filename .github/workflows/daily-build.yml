@@ -34,8 +34,7 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add data/papers.json
-          git diff --staged --quiet || git commit -m "chore: update papers.json"
-          git push
+          git diff --staged --quiet || (git commit -m "chore: update papers.json" && git push)
 
       - name: Build static site (en, zh-hant & zh-hans)
         run: python scripts/build_site.py
@@ -44,14 +43,4 @@ jobs:
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          command: |
-            cat <<'EOF' > wrangler.jsonc
-            {
-              "name": "sea-christianity-hub",
-              "compatibility_date": "2026-12-05",
-              "assets": {
-                "directory": "./dist"
-              }
-            }
-            EOF
-            npx wrangler deploy
+          command: deploy
