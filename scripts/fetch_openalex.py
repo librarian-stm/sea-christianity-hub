@@ -12,7 +12,30 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config" / "sources.yaml"
 DATA_PATH = ROOT / "data" / "papers.json"
 OPENALEX_API = "https://api.openalex.org/works"
-GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+
+
+def get_gemini_url(api_key: str) -> str:
+    try:
+        resp = requests.get(
+            f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}",
+            timeout=15,
+        )
+        resp.raise_for_status()
+        models = resp.json().get("models", [])
+        flash_models = [
+            m["name"]
+            for m in models
+            if "flash" in m.get("name", "").lower()
+            and "generateContent" in m.get("supportedGenerationMethods", [])
+            and not any(x in m.get("name", "").lower() for x in ("image", "audio", "tts", "thinking"))
+        ]
+        if flash_models:
+            chosen = sorted(flash_models)[-1]
+            print(f"Auto-selected Gemini model: {chosen}")
+            return f"https://generativelanguage.googleapis.com/v1beta/{chosen}:generateContent"
+    except Exception as e:
+        print(f"Model auto-detect failed: {e}")
+    return "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent"
 
 
 def reconstruct_abstract(inverted_index: dict | None) -> str:
@@ -112,7 +135,7 @@ def fetch_works(params: dict, mailto: str, max_retries: int = 3) -> list[dict]:
     return []
 
 
-def ai_review_and_summarize(paper: dict, api_key: str) -> tuple[bool, str]:
+def ai_review_and_summarize(paper: dict, api_key: str, gemini_url: str) -> tuple[bool, str]:
     prompt = (
         "You are an academic librarian specializing in Christianity and Theology in Southeast Asia.\n"
         "Evaluate the following paper:\n"
@@ -130,7 +153,7 @@ def ai_review_and_summarize(paper: dict, api_key: str) -> tuple[bool, str]:
     }
     try:
         resp = requests.post(
-            f"{GEMINI_API_URL}?key={api_key}",
+            f"{gemini_url}?key={api_key}",
             json=payload,
             timeout=30,
         )
@@ -164,7 +187,6 @@ def main():
 
     raw_works = []
 
-    # 分批抓取期刊 ISSN，避免單次 URL 過長
     all_issns = [j["issn"] for j in cfg.get("journals", []) if j.get("issn")]
     for i in range(0, len(all_issns), 8):
         chunk = "|".join(all_issns[i : i + 8])
@@ -208,16 +230,16 @@ def main():
             parsed["is_relevant"] = existing[parsed["id"]].get("is_relevant", True)
             existing[parsed["id"]] = parsed
 
-    # 若有設定 GEMINI_API_KEY，針對尚未生成摘要的論文進行 AI 審核與繁中摘要
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if gemini_key:
+        gemini_url = get_gemini_url(gemini_key)
         ai_done = 0
         for p in sorted(existing.values(), key=lambda x: x.get("publication_date", ""), reverse=True):
             if ai_done >= ai_max:
                 break
             if p.get("summary_zh") or p.get("is_relevant") is False:
                 continue
-            relevant, summary = ai_review_and_summarize(p, gemini_key)
+            relevant, summary = ai_review_and_summarize(p, gemini_key, gemini_url)
             p["is_relevant"] = relevant
             p["summary_zh"] = summary
             ai_done += 1
