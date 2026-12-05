@@ -1,8 +1,8 @@
 site:
-  title_en: "Southeast Asian Christianity & Theology Research Index"
-  subtitle_en: "Daily automated index of open academic literature on Southeast Asian church history, mission, and contextual theology"
-  title_hant: "東南亞基督教與神學研究索引"
-  subtitle_hant: "每日自動追蹤開放學術資料庫之東南亞教會史、宣教與處境神學最新文獻"
+  title_en: "Asian Christianity & Theology Research Index"
+  subtitle_en: "Daily automated index of open academic literature, books, and resources on Asian church history, mission, and contextual theology"
+  title_hant: "亞洲基督教與神學研究索引"
+  subtitle_hant: "每日自動追蹤全亞洲教會史、宣教、處境神學與基督教研究之最新論文與專書"
   openalex_mailto: "librarian@stm2.edu.my"
 
 fetch:
@@ -10,8 +10,9 @@ fetch:
   per_page: 50
   ai_max_per_run: 20
 
-# 東南亞與亞洲基督教／神學核心期刊白名單
+# 全亞洲與全球宣教核心期刊白名單（命中即收錄）
 journals:
+  # 東南亞
   - name: "Asia Journal of Theology"
     issn: "0218-0812"
   - name: "Indonesian Journal of Theology"
@@ -34,8 +35,22 @@ journals:
     issn: "0118-8534"
   - name: "Trinity Theological Journal (TTC)"
     issn: "0219-4139"
+  # 東亞
   - name: "Ching Feng"
     issn: "0009-4668"
+  - name: "Sino-Christian Studies (漢語基督教學術論評)"
+    issn: "1990-2670"
+  - name: "Logos & Pneuma (道風：基督教文化評論)"
+    issn: "1023-2583"
+  - name: "Journal of Korean Religions"
+    issn: "2093-7288"
+  - name: "Taiwan Journal of Theology (台灣神學論刊)"
+    issn: "0251-4788"
+  # 南亞與普世宣教／世界基督教
+  - name: "Indian Journal of Theology"
+    issn: "0019-5685"
+  - name: "Journal of World Christianity"
+    issn: "2377-8784"
   - name: "Studies in World Christianity"
     issn: "1354-9901"
   - name: "International Bulletin of Mission Research"
@@ -44,20 +59,40 @@ journals:
     issn: "0168-9789"
   - name: "Exchange"
     issn: "0166-2740"
+  - name: "Missiology: An International Review"
+    issn: "0091-8296"
 
+# 論文關鍵字查詢（涵蓋東南亞、東亞、南亞與離散群體）
 keyword_queries:
-  - '("Southeast Asia" OR Malaysia OR Singapore OR Indonesia OR Philippines OR Thailand OR Myanmar) AND (Christianity OR "Christian theology" OR "church history" OR missiology OR Protestantism OR Catholicism OR Pentecostalism OR Evangelicalism OR "biblical studies")'
-  - '(Malaya OR Sarawak OR Sabah OR Nanyang) AND (Christianity OR missionary OR seminary OR "Christian church" OR "Bible translation")'
+  - '("Southeast Asia" OR Malaysia OR Singapore OR Indonesia OR Philippines OR Thailand OR Myanmar OR Malaya OR Nanyang) AND (Christianity OR "Christian theology" OR "church history" OR missiology OR Protestantism OR Catholicism OR Pentecostalism)'
+  - '(China OR Chinese OR Taiwan OR "Hong Kong" OR Japan OR Korea OR "East Asia") AND (Christianity OR "Christian theology" OR "church history" OR "Sino-Christian" OR missionary OR Catholicism OR Protestantism)'
+  - '(India OR "South Asia" OR "Sri Lanka" OR Nepal OR "Asian diaspora") AND (Christianity OR "Christian theology" OR "church history" OR missiology OR "Dalit theology")'
 
+# 專書與書章查詢（自動抓近期出版新書）
+book_queries:
+  - '(Asia OR Asian OR Malaysia OR Singapore OR Indonesia OR China OR Chinese OR Taiwan OR Japan OR Korea OR India) AND (Christianity OR "Christian theology" OR "church history" OR missionary OR Catholicism OR Protestantism)'
+
+# 區域自動標記規則
 region_rules:
   馬來西亞: ["malaysia", "malaya", "sarawak", "sabah", "penang", "seremban", "馬來西亞", "馬來亞"]
   新加坡: ["singapore", "新加坡"]
-  印尼: ["indonesia", "indonesian", "java", "sumatra", "kalimantan", "papua", "印尼", "印度尼西亞"]
+  印尼: ["indonesia", "indonesian", "java", "sumatra", "kalimantan", "papua", "印尼"]
   菲律賓: ["philippines", "philippine", "filipino", "manila", "菲律賓"]
-  泰國: ["thailand", "thai", "siam", "泰國"]
-  緬甸: ["myanmar", "burma", "burmese", "緬甸"]
-  中南半島: ["vietnam", "cambodia", "laos", "indochina", "越南", "柬埔寨", "寮國"]
-  東南亞與跨區域: ["southeast asia", "nanyang", "asian theology", "東南亞", "南洋"]
+  泰緬與中南半島: ["thailand", "thai", "siam", "myanmar", "burma", "vietnam", "cambodia", "laos", "泰國", "緬甸", "越南"]
+  中國大陸: ["china", "chinese", "beijing", "shanghai", "fujian", "guangdong", "ming", "qing", "中國", "中華", "漢語"]
+  台灣與香港: ["taiwan", "taiwanese", "hong kong", "macau", "台灣", "臺灣", "香港", "澳門"]
+  日本與韓國: ["japan", "japanese", "korea", "korean", "日本", "韓國", "朝鮮"]
+  南亞與印度: ["india", "indian", "south asia", "sri lanka", "nepal", "pakistan", "dalit", "印度", "南亞"]
+  亞洲與離散群體: ["asia", "asian", "southeast asia", "east asia", "nanyang", "diaspora", "overseas chinese", "亞洲", "南洋", "離散"]
+
+# 專題自動標記規則
+topic_rules:
+  教會史與宣教史: ["history", "historical", "missionary", "missionaries", "missiology", "colonial", "jesuit", "lms", "cim", "教會史", "宣教", "傳教士"]
+  處境神學與漢語神學: ["theology", "theological", "contextual", "sino-christian", "minjung", "dalit", "ecclesiology", "神學", "處境", "漢語神學"]
+  聖經研究與翻譯: ["bible", "biblical", "scripture", "translation", "hermeneutics", "exegesis", "old testament", "new testament", "聖經", "譯本", "詮釋"]
+  跨宗教與文化對話: ["interreligious", "interfaith", "dialogue", "islam", "buddhism", "confucian", "hindu", "daoism", "inculturation", "跨宗教", "儒家", "佛教", "伊斯蘭"]
+  出版檔案與報刊史: ["print", "printing", "press", "periodical", "newspaper", "archive", "manuscript", "book", "publishing", "出版", "報刊", "檔案", "文獻"]
+  社會政治與離散群體: ["politics", "political", "state", "nationalism", "cold war", "diaspora", "migration", "gender", "identity", "society", "政教", "冷戰", "離散", "身分"]
 
 # 神學院名錄與一手史料數位典藏
 resources:
@@ -112,6 +147,27 @@ resources:
       url: "https://www.apts.edu"
       note_en: "Located in Baguio; publishes Asian Journal of Pentecostal Studies & Journal of Asian Mission."
       note_hant: "位於菲律賓碧瑤，出版多本開放取用宣教與五旬宗研究期刊。"
+    - name_en: "Institute of Sino-Christian Studies (ISCS)"
+      name_hant: "漢語基督教文化研究所 (ISCS)"
+      country_en: "Hong Kong"
+      country_hant: "香港"
+      url: "https://www.iscs.org.hk"
+      note_en: "Leading research institute for Sino-Christian theology; publishes Logos & Pneuma."
+      note_hant: "香港重要漢語基督教研究機構，出版《道風：基督教文化評論》。"
+    - name_en: "Divinity School of Chung Chi College, CUHK"
+      name_hant: "香港中文大學崇基學院神學院"
+      country_en: "Hong Kong"
+      country_hant: "香港"
+      url: "https://www.theology.cuhk.edu.hk"
+      note_en: "Publishes Ching Feng and hosts extensive archives on Chinese Christianity."
+      note_hant: "出版《景風》，並擁有豐富的華人基督教研究資源。"
+    - name_en: "Senate of Serampore College (University)"
+      name_hant: "印度塞蘭坡學院大學評議會"
+      country_en: "India"
+      country_hant: "印度"
+      url: "https://www.senateofseramporecollege.edu.in"
+      note_en: "Historic umbrella university for theological education across South Asia."
+      note_hant: "南亞歷史最悠久的神學教育聯盟與學位頒授機構。"
 
   archives:
     - name_en: "ATESEA Digital Repository"
@@ -119,18 +175,23 @@ resources:
       url: "https://atesea.net"
       note_en: "Regional network of theological schools across Southeast Asia, Hong Kong, and Taiwan."
       note_hant: "涵蓋東南亞與港台神學院的區域神學教育與數位典藏網絡。"
+    - name_en: "Chinese Christian Studies Network (CCSnet)"
+      name_hant: "漢語基督教研究網 (CCSnet)"
+      url: "https://ccsnet.cc"
+      note_en: "Comprehensive hub for Chinese Christian studies, conferences, new books, and CCT resources."
+      note_hant: "涵蓋漢語基督教研究新作、會議徵稿、期刊目錄與文獻資料庫的綜合入口。"
     - name_en: "Yale Divinity Library — Day Missions Collection"
       name_hant: "耶魯神學院圖書館 — 宣教史特藏"
-      url: "https://divinity.library.yale.edu"
+      url: "https://web.library.yale.edu/divinity/day-missions-library"
       note_en: "Digitized missionary archives, photographs, and periodicals relating to Asia."
       note_hant: "收錄大量與亞洲及南洋宣教相關的歷史檔案、老照片與期刊。"
     - name_en: "SOAS Digital Collections (Missionary Archives)"
       name_hant: "倫敦大學亞非學院 (SOAS) 宣教檔案數位典藏"
       url: "https://digital.soas.ac.uk"
-      note_en: "London Missionary Society (LMS) and Presbyterian archives covering Malacca, Penang, and Singapore."
-      note_hant: "包含倫敦會 (LMS) 與長老會檔案，涵蓋馬六甲英華書院、檳城與新加坡早期宣教史料。"
+      note_en: "London Missionary Society (LMS) and Presbyterian archives covering Malacca, Penang, Singapore, and China."
+      note_hant: "包含倫敦會 (LMS) 與長老會檔案，涵蓋馬六甲英華書院、檳城、新加坡與中國早期宣教史料。"
     - name_en: "Ricci Institute / Chinese Christian Texts Database"
       name_hant: "利氏學社／漢語基督教文獻資料庫"
-      url: "https://ricci.bc.edu"
+      url: "https://www.bc.edu/bc-web/centers/ricci.html"
       note_en: "Primary sources on Chinese Christianity and cross-regional print networks."
       note_hant: "研究漢語基督教與跨區域出版網絡的重要一手文獻資源。"
