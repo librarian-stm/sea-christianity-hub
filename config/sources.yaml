@@ -1,0 +1,38 @@
+site:
+  title_en: "Southeast Asian Christianity & Theology Research Index"
+  subtitle_en: "Daily automated index of open academic literature on Southeast Asian church history, mission, and contextual theology"
+  title_hant: "東南亞基督教與神學研究索引"
+  subtitle_hant: "每日自動追蹤開放學術資料庫之東南亞教會史、宣教與處境神學最新文獻"
+  openalex_mailto: "librarian@stm2.edu.my"
+
+fetch:
+  lookback_days: 180
+  per_page: 50
+
+journals:
+  - name: "Asia Journal of Theology"
+    issn: "0218-0812"
+  - name: "Indonesian Journal of Theology"
+    issn: "2339-0751"
+  - name: "Studies in World Christianity"
+    issn: "1354-9901"
+  - name: "International Bulletin of Mission Research"
+    issn: "2396-9393"
+  - name: "Mission Studies"
+    issn: "0168-9789"
+  - name: "Exchange"
+    issn: "0166-2740"
+
+keyword_queries:
+  - '("Southeast Asia" OR Malaysia OR Singapore OR Indonesia OR Philippines OR Thailand OR Myanmar) AND (Christianity OR Theology OR Mission OR Church OR Protestant OR Catholic)'
+  - '(Malaya OR Sarawak OR Sabah OR Nanyang) AND (Christian OR Missionary OR Seminary OR Bible)'
+
+region_rules:
+  馬來西亞: ["malaysia", "malaya", "sarawak", "sabah", "penang", "seremban", "馬來西亞", "馬來亞"]
+  新加坡: ["singapore", "新加坡"]
+  印尼: ["indonesia", "indonesian", "java", "sumatra", "kalimantan", "papua", "印尼", "印度尼西亞"]
+  菲律賓: ["philippines", "philippine", "filipino", "manila", "菲律賓"]
+  泰國: ["thailand", "thai", "siam", "泰國"]
+  緬甸: ["myanmar", "burma", "burmese", "緬甸"]
+  中南半島: ["vietnam", "cambodia", "laos", "indochina", "越南", "柬埔寨", "寮國"]
+  東南亞與跨區域: ["southeast asia", "nanyang", "asian theology", "東南亞", "南洋"]
