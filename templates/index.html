@@ -10,19 +10,22 @@
       --muted: #6b7280; --accent: #1e3a5f; --border: #e5e7eb; --oa: #047857;
     }
     body { font-family: system-ui, -apple-system, "Noto Sans TC", sans-serif; background: var(--bg); color: var(--text); margin: 0; padding-bottom: 80px; line-height: 1.6; }
-    header { background: var(--accent); color: #fff; padding: 1.5rem 1rem; }
+    header { background: var(--accent); color: #fff; padding: 1.5rem 1rem 0; }
     .container { max-width: 960px; margin: 0 auto; padding: 0 1rem; }
     .header-top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; }
     .lang-switch a { color: #dbeafe; text-decoration: none; margin-left: 0.75rem; font-size: 0.9rem; }
     .lang-switch a.active { color: #fff; font-weight: bold; text-decoration: underline; }
     .meta-bar { font-size: 0.85rem; color: #cbd5e1; margin-top: 0.4rem; }
+    .nav-tabs { display: flex; gap: 1.25rem; margin-top: 1.1rem; }
+    .nav-tab { background: none; border: none; color: #cbd5e1; font-size: 0.95rem; padding: 0.6rem 0.2rem; cursor: pointer; border-bottom: 3px solid transparent; font-weight: 500; }
+    .nav-tab.active { color: #fff; border-bottom-color: #60a5fa; font-weight: 700; }
     .controls { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; margin: 1.25rem 0; }
     .search-row { display: flex; gap: 0.75rem; flex-wrap: wrap; align-items: center; }
     input[type="search"] { flex: 1; min-width: 220px; padding: 0.55rem 0.75rem; border: 1px solid var(--border); border-radius: 6px; font-size: 0.95rem; }
     .tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
     .tag-btn { background: #f3f4f6; border: 1px solid var(--border); border-radius: 999px; padding: 0.25rem 0.75rem; font-size: 0.85rem; cursor: pointer; }
     .tag-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .paper-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.1rem 1.25rem; margin-bottom: 0.9rem; }
+    .paper-card, .res-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.1rem 1.25rem; margin-bottom: 0.9rem; }
     .paper-head { display: flex; gap: 0.75rem; align-items: flex-start; }
     .paper-title { font-size: 1.08rem; font-weight: 600; margin: 0; }
     .paper-title a { color: var(--accent); text-decoration: none; }
@@ -31,9 +34,10 @@
     .badge { display: inline-block; font-size: 0.75rem; padding: 0.1rem 0.5rem; border-radius: 4px; background: #eef2ff; color: #3730a3; margin-right: 0.35rem; }
     .badge.oa { background: #d1fae5; color: var(--oa); font-weight: 600; }
     .abstract { font-size: 0.9rem; color: #374151; margin-top: 0.5rem; }
-    .card-actions { margin-top: 0.6rem; display: flex; gap: 0.6rem; font-size: 0.85rem; }
-    .btn-sm { background: #fff; border: 1px solid var(--border); border-radius: 5px; padding: 0.25rem 0.6rem; cursor: pointer; font-size: 0.82rem; }
+    .card-actions { margin-top: 0.6rem; display: flex; gap: 0.6rem; font-size: 0.85rem; flex-wrap: wrap; }
+    .btn-sm { background: #fff; border: 1px solid var(--border); border-radius: 5px; padding: 0.25rem 0.6rem; cursor: pointer; font-size: 0.82rem; text-decoration: none; color: inherit; }
     .btn-sm:hover { background: #f3f4f6; }
+    .section-title { font-size: 1.15rem; color: var(--accent); margin: 1.5rem 0 0.8rem; border-left: 4px solid var(--accent); padding-left: 0.6rem; }
     .basket-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #111827; color: #fff; padding: 0.75rem 1rem; display: none; justify-content: center; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
     .basket-inner { max-width: 960px; width: 100%; display: flex; justify-content: space-between; align-items: center; }
     .btn-primary { background: #2563eb; color: #fff; border: none; border-radius: 6px; padding: 0.45rem 0.9rem; cursor: pointer; font-weight: 600; }
@@ -53,64 +57,103 @@
       <div class="meta-bar">
         {{ site_subtitle }} | {{ ui.updated }} {{ updated_at }} | {{ ui.total_prefix }} <span id="visibleCount">{{ papers|length }}</span> {{ ui.total_suffix }}
       </div>
+      <div class="nav-tabs">
+        <button class="nav-tab active" onclick="switchTab('papers', this)">{{ ui.tab_papers }}</button>
+        <button class="nav-tab" onclick="switchTab('resources', this)">{{ ui.tab_resources }}</button>
+      </div>
     </div>
   </header>
 
   <main class="container">
-    <section class="controls">
-      <div class="search-row">
-        <input type="search" id="searchInput" placeholder="{{ ui.search_placeholder }}">
-        <label style="font-size:0.9rem; cursor:pointer;">
-          <input type="checkbox" id="oaOnly"> {{ ui.oa_only }}
-        </label>
-      </div>
-      <div class="tags" id="regionFilters">
-        <button class="tag-btn active" data-region="ALL">{{ ui.all_regions }}</button>
-        {% for r in regions %}
-        <button class="tag-btn" data-region="{{ r }}">{{ region_labels.get(r, r) }}</button>
-        {% endfor %}
-      </div>
-    </section>
+    <div id="tab-papers">
+      <section class="controls">
+        <div class="search-row">
+          <input type="search" id="searchInput" placeholder="{{ ui.search_placeholder }}">
+          <label style="font-size:0.9rem; cursor:pointer;">
+            <input type="checkbox" id="oaOnly"> {{ ui.oa_only }}
+          </label>
+        </div>
+        <div class="tags" id="regionFilters">
+          <button class="tag-btn active" data-region="ALL">{{ ui.all_regions }}</button>
+          {% for r in regions %}
+          <button class="tag-btn" data-region="{{ r }}">{{ region_labels.get(r, r) }}</button>
+          {% endfor %}
+        </div>
+      </section>
 
-    <section id="paperList">
-      {% for p in papers %}
-      <article class="paper-card"
-               data-id="{{ p.id }}"
-               data-oa="{{ '1' if p.is_oa else '0' }}"
-               data-regions="{{ p.regions | join('|') }}"
-               data-search="{{ (p.title ~ ' ' ~ (p.authors|join(' ')) ~ ' ' ~ p.journal ~ ' ' ~ p.abstract) | lower }}">
-        <div class="paper-head">
-          <input type="checkbox" class="cite-check" value="{{ p.id }}" style="margin-top:0.35rem;">
-          <div style="flex:1;">
-            <h2 class="paper-title">
-              <a href="{{ p.oa_url or p.doi_url or '#' }}" target="_blank" rel="noopener">{{ p.title }}</a>
-            </h2>
-            <div class="paper-meta">
-              {{ p.authors | join(', ') if p.authors else ui.unknown_author }} · <em>{{ p.journal }}</em> · {{ p.publication_date }}
-            </div>
-            <div>
-              {% if p.is_oa %}<span class="badge oa">Open Access</span>{% endif %}
-              {% for r in p.regions %}<span class="badge">{{ region_labels.get(r, r) }}</span>{% endfor %}
-            </div>
-            {% if p.summary_zh and lang != 'en' %}
-            <p class="abstract"><strong>{{ ui.summary_label }}</strong>{{ p.summary_zh }}</p>
-            {% elif p.abstract %}
-            <details class="abstract">
-              <summary style="cursor:pointer; color:var(--muted);">{{ ui.show_abstract }}</summary>
-              <p>{{ p.abstract }}</p>
-            </details>
-            {% endif %}
-            <div class="card-actions">
-              <button class="btn-sm" onclick="copySingleBib('{{ p.id }}')">{{ ui.copy_bib }}</button>
-              {% if p.doi_url %}
-              <a class="btn-sm" href="{{ p.doi_url }}" target="_blank" rel="noopener" style="text-decoration:none; color:inherit;">DOI</a>
+      <section id="paperList">
+        {% for p in papers %}
+        <article class="paper-card"
+                 data-id="{{ p.id }}"
+                 data-oa="{{ '1' if p.is_oa else '0' }}"
+                 data-regions="{{ p.regions | join('|') }}"
+                 data-search="{{ (p.title ~ ' ' ~ (p.authors|join(' ')) ~ ' ' ~ p.journal ~ ' ' ~ p.abstract ~ ' ' ~ p.summary_zh) | lower }}">
+          <div class="paper-head">
+            <input type="checkbox" class="cite-check" value="{{ p.id }}" style="margin-top:0.35rem;">
+            <div style="flex:1;">
+              <h2 class="paper-title">
+                <a href="{{ p.oa_url or p.doi_url or '#' }}" target="_blank" rel="noopener">{{ p.title }}</a>
+              </h2>
+              <div class="paper-meta">
+                {{ p.authors | join(', ') if p.authors else ui.unknown_author }} · <em>{{ p.journal }}</em> · {{ p.publication_date }}
+              </div>
+              <div>
+                {% if p.is_oa %}<span class="badge oa">Open Access</span>{% endif %}
+                {% for r in p.regions %}<span class="badge">{{ region_labels.get(r, r) }}</span>{% endfor %}
+              </div>
+              {% if p.summary_zh and lang != 'en' %}
+              <p class="abstract"><strong>{{ ui.summary_label }}</strong>{{ p.summary_zh }}</p>
               {% endif %}
+              {% if p.abstract %}
+              <details class="abstract">
+                <summary style="cursor:pointer; color:var(--muted);">{{ ui.show_abstract }}</summary>
+                <p>{{ p.abstract }}</p>
+              </details>
+              {% endif %}
+              <div class="card-actions">
+                <button class="btn-sm" onclick="copySingleBib('{{ p.id }}')">{{ ui.copy_bib }}</button>
+                {% if p.doi_url %}
+                <a class="btn-sm" href="{{ p.doi_url }}" target="_blank" rel="noopener">DOI</a>
+                {% endif %}
+              </div>
             </div>
           </div>
+        </article>
+        {% endfor %}
+      </section>
+    </div>
+
+    <div id="tab-resources" style="display:none;">
+      <h2 class="section-title">{{ ui.sec_seminaries }}</h2>
+      {% for s in resources.seminaries %}
+      <article class="res-card">
+        <h3 class="paper-title">
+          <a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name_en if lang == 'en' else s.name_hant }}</a>
+          <span class="badge" style="margin-left:0.4rem;">{{ s.country_en if lang == 'en' else s.country_hant }}</span>
+        </h3>
+        <p class="abstract" style="margin:0.4rem 0;">{{ s.note_en if lang == 'en' else s.note_hant }}</p>
+        <div class="card-actions">
+          <a class="btn-sm" href="{{ s.url }}" target="_blank" rel="noopener">{{ ui.visit_site }}</a>
+          {% if s.opac_url %}
+          <a class="btn-sm" href="{{ s.opac_url }}" target="_blank" rel="noopener">{{ ui.visit_opac }}</a>
+          {% endif %}
         </div>
       </article>
       {% endfor %}
-    </section>
+
+      <h2 class="section-title">{{ ui.sec_archives }}</h2>
+      {% for a in resources.archives %}
+      <article class="res-card">
+        <h3 class="paper-title">
+          <a href="{{ a.url }}" target="_blank" rel="noopener">{{ a.name_en if lang == 'en' else a.name_hant }}</a>
+        </h3>
+        <p class="abstract" style="margin:0.4rem 0;">{{ a.note_en if lang == 'en' else a.note_hant }}</p>
+        <div class="card-actions">
+          <a class="btn-sm" href="{{ a.url }}" target="_blank" rel="noopener">{{ ui.visit_site }}</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
   </main>
 
   <div class="basket-bar" id="basketBar">
@@ -128,6 +171,13 @@
     const PAPER_MAP = Object.fromEntries(PAPERS.map(p => [p.id, p]));
     const COPIED_MSG = {{ ui.copied_msg | tojson }};
     let activeRegion = "ALL";
+
+    function switchTab(name, btn) {
+      document.getElementById("tab-papers").style.display = name === "papers" ? "" : "none";
+      document.getElementById("tab-resources").style.display = name === "resources" ? "" : "none";
+      document.querySelectorAll(".nav-tab").forEach(t => t.classList.remove("active"));
+      btn.classList.add("active");
+    }
 
     function toBibTeX(p) {
       const authors = (p.authors && p.authors.length) ? p.authors.join(" and ") : "Anonymous";
