@@ -6,44 +6,47 @@ content:
   - name: curated_links
     label: 有鏈接的精選資源與機構
     path: config/curated_links.yaml
-    type: collection
-    view:
-      fields: [title_hant, category, region, url]
+    type: file
     fields:
-      - name: title_hant
-        label: 名稱／標題
-        type: string
-        required: true
-      - name: url
-        label: 鏈接 (URL)
-        type: string
-        required: true
-      - name: category
-        label: 分類
-        type: select
-        options:
-          values:
-            - 一手史料與數位典藏
-            - 神學院與機構
-            - 精選文獻與書目
-            - 會議徵稿與獎助
-        default: 一手史料與數位典藏
-      - name: region
-        label: 區域
-        type: select
-        options:
-          values:
-            - 馬來西亞
-            - 新加坡
-            - 印尼
-            - 菲律賓
-            - 泰緬與中南半島
-            - 中國大陸
-            - 台灣與香港
-            - 日本與韓國
-            - 南亞與印度
-            - 亞洲與離散群體
-        default: 亞洲與離散群體
-      - name: note_hant
-        label: 說明
-        type: text
+      - name: items
+        label: 連結清單
+        type: object
+        list: true
+        fields:
+          - name: title_hant
+            label: 名稱／標題
+            type: string
+            required: true
+          - name: url
+            label: 鏈接 (URL)
+            type: string
+            required: true
+          - name: category
+            label: 分類
+            type: select
+            options:
+              values:
+                - 一手史料與數位典藏
+                - 神學院與機構
+                - 精選文獻與書目
+                - 會議徵稿與獎助
+            default: 一手史料與數位典藏
+          - name: region
+            label: 區域
+            type: select
+            options:
+              values:
+                - 馬來西亞
+                - 新加坡
+                - 印尼
+                - 菲律賓
+                - 泰緬與中南半島
+                - 中國大陸
+                - 台灣與香港
+                - 日本與韓國
+                - 南亞與印度
+                - 亞洲與離散群體
+            default: 亞洲與離散群體
+          - name: note_hant
+            label: 說明
+            type: text
