@@ -9,6 +9,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config" / "sources.yaml"
+CURATED_PATH = ROOT / "config" / "curated_links.yaml"
 DATA_PATH = ROOT / "data" / "papers.json"
 TEMPLATES_DIR = ROOT / "templates"
 DIST_DIR = ROOT / "dist"
@@ -176,6 +177,102 @@ UI_TEXT = {
 }
 
 
+def _bilingual_field(item: dict, zh_key: str, en_key: str, fallback: str = "") -> dict[str, str]:
+    zh_hant = (item.get(zh_key) or item.get(en_key) or fallback or "").strip()
+    en_val = (item.get(en_key) or zh_hant or fallback or "").strip()
+    zh_hans = (item.get(f"{zh_key}_hans") or zh_hant).strip()
+    return {
+        "en": en_val,
+        "zh-hant": zh_hant,
+        "zh-hans": zh_hans,
+    }
+
+
+def merge_curated_links(config: dict, curated_path: Path) -> dict:
+    merged_cfg = {
+        "conferences": list(config.get("conferences", [])),
+        "grants_admissions": list(config.get("grants_admissions", [])),
+        "journals": list(config.get("journals", [])),
+        "institutions": list(config.get("institutions", [])),
+        "primary_sources": list(config.get("primary_sources", [])),
+    }
+
+    if not curated_path.exists():
+        return merged_cfg
+
+    with curated_path.open("r", encoding="utf-8") as f:
+        curated_data = yaml.safe_load(f) or {}
+
+    for item in curated_data.get("items", []):
+        if not isinstance(item, dict):
+            continue
+
+        action = (item.get("action") or "新增").strip()
+        category = (item.get("category") or "一手史料與數位典藏").strip()
+
+        if category == "神學院與機構":
+            target_list = merged_cfg["institutions"]
+            target_kind = "institution"
+        else:
+            target_list = merged_cfg["primary_sources"]
+            target_kind = "primary_source"
+
+        key_hant = (item.get("name_hant") or "").strip()
+        key_en = (item.get("name") or "").strip()
+
+        def is_match(existing: dict) -> bool:
+            ex_title = existing.get("title") or {}
+            ex_hant = (ex_title.get("zh-hant") or ex_title.get("en") or "").strip()
+            ex_en = (ex_title.get("en") or ex_title.get("zh-hant") or "").strip()
+            return (
+                (key_hant and (ex_hant == key_hant or ex_en == key_hant))
+                or (key_en and (ex_en == key_en or ex_hant == key_en))
+            )
+
+        if action == "停用舊資料":
+            target_list[:] = [x for x in target_list if not is_match(x)]
+            continue
+       if target_kind == "institution":
+            entry = {
+                "region_tag": (item.get("country") or item.get("region_tag") or "SEA").strip(),
+                "url": (item.get("url") or item.get("opac") or "#").strip(),
+                "title": _bilingual_field(item, "name_hant", "name", "Unnamed Institution"),
+                "location": _bilingual_field(item, "country", "country", "Southeast Asia"),
+                "description": _bilingual_field(item, "description_hant", "description", ""),
+            }
+        else:
+            entry = {
+                "type_tag": (item.get("type_tag") or "Archive").strip(),
+                "url": (item.get("url") or "#").strip(),
+                "title": _bilingual_field(item, "name_hant", "name", "Unnamed Archive"),
+                "curator": _bilingual_field(item, "curator_hant", "curator", "Curated Resource"),
+                "description": _bilingual_field(item, "description_hant", "description", ""),
+            }
+
+        if action == "覆蓋舊資料":
+            replaced = False
+            for idx, existing in enumerate(target_list):
+                if is_match(existing):
+                    updated_entry = dict(existing)
+                    for k, v in entry.items():
+                        if isinstance(v, dict):
+                            old_d = dict(updated_entry.get(k) or {})
+                            for lang_k, lang_v in v.items():
+                                if lang_v:
+                                    old_d[lang_k] = lang_v
+                            updated_entry[k] = old_d
+                        elif v and v != "#":
+                            updated_entry[k] = v
+                    target_list[idx] = updated_entry
+                    replaced = True
+            if not replaced:
+                target_list.append(entry)
+        else:  # 新增
+            target_list.append(entry)
+
+    return merged_cfg
+
+
 def make_bibtex(paper: dict) -> str:
     work_type = paper.get("work_type", "article")
     entry_type = {
@@ -234,6 +331,8 @@ def build_root_redirect() -> str:
 </body>
 </html>
 """
+
+
 def build_facet_counts(items: list[dict], regions_cfg: dict, topics_cfg: dict) -> tuple[dict, dict]:
     r_counts = {k: 0 for k in regions_cfg}
     t_counts = {k: 0 for k in topics_cfg}
@@ -307,6 +406,8 @@ def main() -> None:
     with CONFIG_PATH.open("r", encoding="utf-8") as f:
         config = yaml.safe_load(f)
 
+    merged_lists = merge_curated_links(config, CURATED_PATH)
+
     papers = []
     if DATA_PATH.exists():
         with DATA_PATH.open("r", encoding="utf-8") as f:
@@ -373,7 +474,7 @@ def main() -> None:
         book_topic_filters = [{"key": k, "label": cfg[lang], "count": book_t_counts[k]} for k, cfg in topics_cfg.items()]
 
         conferences = []
-        for c in config.get("conferences", []):
+        for c in merged_lists.get("conferences", []):
             st = c.get("status", "upcoming")
             conferences.append({
                 "status": st,
@@ -388,8 +489,8 @@ def main() -> None:
                 "search_blob": f"{c['title']['en']} {c['title'][lang]} {c['organizer'][lang]} {c['location'][lang]} {c['description'][lang]}".lower(),
             })
 
-        grants = []
-        for g in config.get("grants_admissions", []):
+       grants = []
+        for g in merged_lists.get("grants_admissions", []):
             kd = g.get("kind", "grant")
             grants.append({
                 "kind": kd,
@@ -411,7 +512,7 @@ def main() -> None:
                 "description": j["description"][lang],
                 "search_blob": f"{j.get('code', '')} {j['title']['en']} {j['title'][lang]} {j['publisher'][lang]} {j['description'][lang]}".lower(),
             }
-            for j in config.get("journals", [])
+            for j in merged_lists.get("journals", [])
         ]
 
         institutions = [
@@ -423,7 +524,7 @@ def main() -> None:
                 "description": inst["description"][lang],
                 "search_blob": f"{inst.get('region_tag', '')} {inst['title']['en']} {inst['title'][lang]} {inst['location'][lang]} {inst['description'][lang]}".lower(),
             }
-            for inst in config.get("institutions", [])
+            for inst in merged_lists.get("institutions", [])
         ]
 
         primary_sources = [
@@ -435,7 +536,7 @@ def main() -> None:
                 "description": ps["description"][lang],
                 "search_blob": f"{ps.get('type_tag', '')} {ps['title']['en']} {ps['title'][lang]} {ps['curator'][lang]} {ps['description'][lang]}".lower(),
             }
-            for ps in config.get("primary_sources", [])
+            for ps in merged_lists.get("primary_sources", [])
         ]
 
         html = template.render(
@@ -468,4 +569,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-    
