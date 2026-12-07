@@ -16,7 +16,7 @@ OPENALEX_URL = "https://api.openalex.org/works"
 
 def load_yaml(path: Path) -> dict:
     with path.open("r", encoding="utf-8") as f:
-        return yaml.safe_load(f)
+        return yaml.safe_load(f) or {}
 
 
 def load_existing_papers(path: Path) -> dict[str, dict]:
@@ -40,7 +40,8 @@ def reconstruct_abstract(inv_idx: dict | None) -> str:
         if not isinstance(positions, list):
             continue
         for pos in positions:
-            pos_map[pos] = word
+            if isinstance(pos, int):
+                pos_map[pos] = word
     if not pos_map:
         return ""
     return " ".join(pos_map[i] for i in sorted(pos_map))
@@ -52,12 +53,14 @@ def normalize_work_type(raw_type: str | None) -> str:
         return "book"
     if t in {"book-chapter", "book-section", "book-part"}:
         return "book-chapter"
+    if t in {"dissertation", "thesis"}:
+        return "dissertation"
     return "article"
 
 
 def matches_any(text: str, keywords: list[str]) -> bool:
     for kw in keywords:
-        kw_l = kw.lower().strip()
+        kw_l = str(kw).lower().strip()
         if not kw_l:
             continue
         if len(kw_l) <= 4 and kw_l.isalpha():
@@ -70,18 +73,64 @@ def matches_any(text: str, keywords: list[str]) -> bool:
 
 def classify_tags(text: str, rule_map: dict[str, dict], fallback: list[str] | None = None) -> list[str]:
     matched = []
-    for key, cfg in rule_map.items():
-        if matches_any(text, cfg.get("keywords", [])):
+    for key, cfg in (rule_map or {}).items():
+        if matches_any(text, (cfg or {}).get("keywords", [])):
             matched.append(key)
     if not matched and fallback:
         return list(fallback)
     return matched
 
 
+def build_query_list(config: dict, default_per_page: int) -> list[dict]:
+    """整合 queries、可選的 book_queries 與 journal_queries，提高期刊與專書收錄量"""
+    query_items: list[dict] = []
+
+    for q in config.get("queries", []) or []:
+        if isinstance(q, dict) and q.get("search"):
+            query_items.append({
+                "name": q.get("name") or q["search"],
+                "search": q["search"],
+                "types": q.get("types", "article|book|book-chapter|dissertation"),
+                "per_page": int(q.get("per_page", default_per_page)),
+                "max_pages": int(q.get("max_pages", 3)),
+                "require_relevance": bool(q.get("require_relevance", True)),
+            })
+
+    # 若 sources.yaml 設有 book_queries，獨立補強專書、書章與博碩士論文
+    for bq in config.get("book_queries", []) or []:
+        if isinstance(bq, dict) and bq.get("search"):
+            query_items.append({
+                "name": bq.get("name") or f"[Books/Theses] {bq['search']}",
+                "search": bq["search"],
+                "types": bq.get("types", "book|book-chapter|dissertation"),
+                "per_page": int(bq.get("per_page", default_per_page)),
+                "max_pages": int(bq.get("max_pages", 3)),
+                "require_relevance": bool(bq.get("require_relevance", True)),
+            })
+
+    # 若 sources.yaml 設有 journal_queries，支援指定 source_id（如 S12345678）或期刊名稱抓取
+    for jq in config.get("journal_queries", []) or []:
+        if isinstance(jq, dict) and (jq.get("source_id") or jq.get("search")):
+            query_items.append({
+                "name": jq.get("name") or jq.get("source_id") or jq.get("search"),
+                "search": jq.get("search", ""),
+                "source_id": jq.get("source_id", ""),
+                "types": jq.get("types", "article"),
+                "per_page": int(jq.get("per_page", default_per_page)),
+                "max_pages": int(jq.get("max_pages", 3)),
+                "require_relevance": bool(jq.get("require_relevance", False)),
+            })
+
+    return query_items
+
+
 def fetch_works(config: dict) -> list[dict]:
     settings = config.get("settings", {})
     mailto = settings.get("mailto", "librarian-stm@users.noreply.github.com")
     from_date = settings.get("from_publication_date", "2020-01-01")
+    default_per_page = min(int(settings.get("default_per_page", 100)), 200)
+    default_max_pages = int(settings.get("max_pages_per_query", 4))
+
     rel_cfg = config.get("relevance", {})
     chr_kws = rel_cfg.get("christianity_keywords", [])
     sea_kws = rel_cfg.get("sea_keywords", [])
@@ -89,77 +138,111 @@ def fetch_works(config: dict) -> list[dict]:
     topic_rules = config.get("topics", {})
 
     collected: dict[str, dict] = {}
-    headers = {"User-Agent": f"sea-christianity-hub/2.0 (mailto:{mailto})"}
+    headers = {"User-Agent": f"sea-christianity-hub/2.1 (mailto:{mailto})"}
 
-    for q in config.get("queries", []):
-        types_filter = q.get("types", "article|book|book-chapter")
-        params = {
-            "search": q["search"],
-            "filter": f"from_publication_date:{from_date},type:{types_filter}",
-            "per-page": q.get("per_page", 40),
-            "sort": "publication_date:desc",
-            "mailto": mailto,
-        }
-        print(f"[INFO] Fetching OpenAlex query: {q['name']}")
-        try:
-            resp = requests.get(OPENALEX_URL, params=params, headers=headers, timeout=30)
-            resp.raise_for_status()
-            results = resp.json().get("results", [])
-        except Exception as exc:
-            print(f"[WARN] Query '{q['name']}' failed: {exc}")
-            continue
+    queries = build_query_list(config, default_per_page)
 
+    for q in queries:
+        types_filter = q["types"]
+        per_page = min(max(q.get("per_page", default_per_page), 1), 200)
+        max_pages = max(q.get("max_pages", default_max_pages), 1)
+        require_rel = q.get("require_relevance", True)
+
+        filter_parts = [f"from_publication_date:{from_date}"]
+        if types_filter:
+            filter_parts.append(f"type:{types_filter}")
+        if q.get("source_id"):
+            sid = str(q["source_id"]).strip()
+            if not sid.startswith("https://openalex.org/"):
+                sid = f"https://openalex.org/{sid}"
+            filter_parts.append(f"primary_location.source.id:{sid}")
+
+        cursor = "*"
+        total_returned = 0
         kept = 0
-        for w in results:
-            wid = w.get("id")
-            title = (w.get("display_name") or w.get("title") or "").strip()
-            if not wid or not title:
-                continue
+        print(f"[INFO] Fetching OpenAlex query: {q['name']} (up to {max_pages} pages x {per_page})")
 
-            abstract = reconstruct_abstract(w.get("abstract_inverted_index"))
-            primary_loc = w.get("primary_location") or {}
-            source = primary_loc.get("source") or {}
-            venue = (source.get("display_name") or "").strip()
-
-            combined_text = f"{title} {abstract} {venue}".lower()
-            if not (matches_any(combined_text, chr_kws) and matches_any(combined_text, sea_kws)):
-                continue
-
-            authors = []
-            for auth in (w.get("authorships") or [])[:8]:
-                name = ((auth.get("author") or {}).get("display_name") or "").strip()
-                if name:
-                    authors.append(name)
-
-            doi_raw = (w.get("doi") or "").strip()
-            oa_info = w.get("open_access") or {}
-            oa_url = (oa_info.get("oa_url") or "").strip()
-            landing_url = (primary_loc.get("landing_page_url") or doi_raw or wid).strip()
-
-            work_type = normalize_work_type(w.get("type"))
-            regions = classify_tags(combined_text, region_rules, fallback=["regional"])
-            topics = classify_tags(combined_text, topic_rules, fallback=[])
-
-            collected[wid] = {
-                "id": wid,
-                "doi": doi_raw,
-                "url": landing_url,
-                "oa_url": oa_url,
-                "is_oa": bool(oa_info.get("is_oa")),
-                "title": title,
-                "authors": authors,
-                "year": w.get("publication_year") or 0,
-                "publication_date": w.get("publication_date") or f"{w.get('publication_year') or 2000}-01-01",
-                "venue": venue,
-                "work_type": work_type,
-                "regions": regions,
-                "topics": topics,
-                "abstract": abstract[:2200],
+        for page_idx in range(max_pages):
+            params = {
+                "filter": ",".join(filter_parts),
+                "per-page": per_page,
+                "cursor": cursor,
+                "sort": "publication_date:desc",
+                "mailto": mailto,
             }
-            kept += 1
+            if q.get("search"):
+                params["search"] = q["search"]
 
-        print(f"       -> {len(results)} returned, {kept} matched SEA Christianity filter.")
-        time.sleep(0.5)
+            try:
+                resp = requests.get(OPENALEX_URL, params=params, headers=headers, timeout=30)
+                resp.raise_for_status()
+                payload = resp.json()
+                results = payload.get("results", [])
+                next_cursor = (payload.get("meta") or {}).get("next_cursor")
+            except Exception as exc:
+                print(f"[WARN] Query '{q['name']}' page {page_idx + 1} failed: {exc}")
+                break
+
+            if not results:
+                break
+
+            total_returned += len(results)
+
+            for w in results:
+                wid = w.get("id")
+                title = (w.get("display_name") or w.get("title") or "").strip()
+                if not wid or not title:
+                    continue
+
+                abstract = reconstruct_abstract(w.get("abstract_inverted_index"))
+                primary_loc = w.get("primary_location") or {}
+                source = primary_loc.get("source") or {}
+                venue = (source.get("display_name") or "").strip()
+
+                combined_text = f"{title} {abstract} {venue}".lower()
+                if require_rel and chr_kws and sea_kws:
+                    if not (matches_any(combined_text, chr_kws) and matches_any(combined_text, sea_kws)):
+                        continue
+
+                authors = []
+                for auth in (w.get("authorships") or [])[:10]:
+                    name = ((auth.get("author") or {}).get("display_name") or "").strip()
+                    if name:
+                        authors.append(name)
+
+                doi_raw = (w.get("doi") or "").strip()
+                oa_info = w.get("open_access") or {}
+                oa_url = (oa_info.get("oa_url") or "").strip()
+                landing_url = (primary_loc.get("landing_page_url") or doi_raw or wid).strip()
+
+                work_type = normalize_work_type(w.get("type"))
+                regions = classify_tags(combined_text, region_rules, fallback=["regional"])
+                topics = classify_tags(combined_text, topic_rules, fallback=[])
+
+                collected[wid] = {
+                    "id": wid,
+                    "doi": doi_raw,
+                    "url": landing_url,
+                    "oa_url": oa_url,
+                    "is_oa": bool(oa_info.get("is_oa")),
+                    "title": title,
+                    "authors": authors,
+                    "year": w.get("publication_year") or 0,
+                    "publication_date": w.get("publication_date") or f"{w.get('publication_year') or 2000}-01-01",
+                    "venue": venue,
+                    "work_type": work_type,
+                    "regions": regions,
+                    "topics": topics,
+                    "abstract": abstract[:2200],
+                }
+                kept += 1
+
+            time.sleep(0.35)
+            if not next_cursor or len(results) < per_page:
+                break
+            cursor = next_cursor
+
+        print(f"       -> {total_returned} returned across pages, {kept} matched.")
 
     return list(collected.values())
 
@@ -238,7 +321,6 @@ def main() -> None:
     existing = load_existing_papers(DATA_PATH)
     fetched = fetch_works(config)
 
-    # 合併新舊文獻，保留既有的 AI 中文標題與摘要
     merged: dict[str, dict] = dict(existing)
     for item in fetched:
         wid = item["id"]
@@ -254,13 +336,13 @@ def main() -> None:
         key=lambda p: (p.get("publication_date") or "", p.get("year") or 0),
         reverse=True,
     )
-    max_store = int(settings.get("max_papers_store", 300))
-    papers = papers[:max_store]
+    max_store = int(settings.get("max_papers_store", 1500))
+    if max_store > 0:
+        papers = papers[:max_store]
 
-    # 生成缺失的三語摘要
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    max_ai = int(settings.get("max_ai_summaries_per_run", 15))
-    sleep_sec = float(settings.get("ai_sleep_seconds", 4.5))
+    max_ai = int(settings.get("max_ai_summaries_per_run", 25))
+    sleep_sec = float(settings.get("ai_sleep_seconds", 3.5))
     models = settings.get("gemini_models", ["gemini-2.5-flash", "gemini-2.0-flash"])
 
     if not api_key:
@@ -291,7 +373,7 @@ def main() -> None:
     with DATA_PATH.open("w", encoding="utf-8") as f:
         json.dump(papers, f, ensure_ascii=False, indent=2)
 
-    print(f"[DONE] Saved {len(papers)} Southeast Asia papers at {datetime.now(timezone.utc).isoformat()}")
+    print(f"[DONE] Saved {len(papers)} papers at {datetime.now(timezone.utc).isoformat()}")
 
 
 if __name__ == "__main__":
