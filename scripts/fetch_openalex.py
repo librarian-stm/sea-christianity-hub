@@ -272,7 +272,7 @@ def parse_json_response(text: str) -> dict | None:
 def list_available_models(api_key: str) -> list[str]:
     try:
         resp = requests.get(
-            f"[https://generativelanguage.googleapis.com/v1beta/models?key=](https://generativelanguage.googleapis.com/v1beta/models?key=){api_key}",
+            f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}",
             timeout=15,
         )
         resp.raise_for_status()
@@ -315,7 +315,7 @@ def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[d
 
     saw_429 = False
     for model in models:
-        url = f"[https://generativelanguage.googleapis.com/v1beta/models/](https://generativelanguage.googleapis.com/v1beta/models/){model}:generateContent?key={api_key}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
         try:
             resp = requests.post(url, json=payload, timeout=45)
         except Exception as exc:
