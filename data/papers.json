@@ -17,7 +17,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This article reconsiders Kalimatun Sawa (Qur’an 3:64) as a theological and ethical resource for interreligious harmony through the lens of Islamic mysticism. Building on the manuscript’s central concern with the spiritual dimensions of interfaith encounter, the study moves beyond a purely normative reading of the verse and examines how Sufi concepts—including tawhid, mahabbah, ma‘rifah, fana’, fitrah, and waḥdat al-wujūd—can illuminate a mode of dialogue grounded in spiritual humility, ethical reciprocity, and recognition of difference. The study employs philosophical hermeneutics and qualitative textual analysis of Qur’anic discourse, classical and contemporary Islamic interpretations, the 2007 A Common Word initiative, selected Christian dialogical texts, and scholarship on Indonesian religious pluralism. The analysis finds that Kalimatun Sawa can function as a dialogical grammar rather than a claim that all religions are doctrinally identical. Its significance lies in identifying a shared ethical and theological horizon while preserving genuine disagreement concerning revelation, Christology, and religious authority. Islamic mysticism strengthens this framework by shifting dialogue from competitive truth-claims toward self-transformation, love of God, and responsibility toward others. The article argues that mystical dialogue is most productive when it is neither relativist nor triumphalist: it does not erase religious identities, but cultivates the moral dispositions required for peaceful coexistence. In the Indonesian context, this approach provides a constructive framework for moving from formal tolerance toward relational and transformative interreligious engagement."
+    "abstract": "This article reconsiders Kalimatun Sawa (Qur’an 3:64) as a theological and ethical resource for interreligious harmony through the lens of Islamic mysticism. Building on the manuscript’s central concern with the spiritual dimensions of interfaith encounter, the study moves beyond a purely normative reading of the verse and examines how Sufi concepts—including tawhid, mahabbah, ma‘rifah, fana’, fitrah, and waḥdat al-wujūd—can illuminate a mode of dialogue grounded in spiritual humility, ethical reciprocity, and recognition of difference. The study employs philosophical hermeneutics and qualitative textual analysis of Qur’anic discourse, classical and contemporary Islamic interpretations, the 2007 A Common Word initiative, selected Christian dialogical texts, and scholarship on Indonesian religious pluralism. The analysis finds that Kalimatun Sawa can function as a dialogical grammar rather than a claim that all religions are doctrinally identical. Its significance lies in identifying a shared ethical and theological horizon while preserving genuine disagreement concerning revelation, Christology, and religious authority. Islamic mysticism strengthens this framework by shifting dialogue from competitive truth-claims toward self-transformation, love of God, and responsibility toward others. The article argues that mystical dialogue is most productive when it is neither relativist nor triumphalist: it does not erase religious identities, but cultivates the moral dispositions required for peaceful coexistence. In the Indonesian context, this approach provides a constructive framework for moving from formal tolerance toward relational and transformative interreligious engagement.",
+    "title_zh_hant": "重塑「共同的話語」：伊斯蘭神秘主義、「共同的話語」倡議與跨宗教和諧倫理",
+    "title_zh_hans": "重塑“共同的话语”：伊斯兰神秘主义、“共同的话语”倡议与跨宗教和谐伦理",
+    "summary_en": "This article examines Qur'an 3:64 through Islamic mysticism to establish a theological framework for interreligious harmony, moving beyond normative readings to foster ethical reciprocity. By integrating Sufi concepts with the 'A Common Word' initiative, the study proposes a dialogical grammar that respects theological differences while cultivating spiritual humility in the Indonesian pluralistic context.",
+    "summary_zh_hant": "本文透過伊斯蘭神秘主義重新審視《古蘭經》3:64，為跨宗教和諧建立神學框架，超越規範性讀解以促進倫理互惠。結合蘇菲主義概念與「共同的話語」倡議，本研究提出一種尊重神學差異並在印尼多元脈絡中培養靈性謙遜的對話語法。",
+    "summary_zh_hans": "本文透过伊斯兰神秘主义重新审视《古兰经》3:64，为跨宗教和谐建立神学框架，超越规范性读解以促进伦理互惠。结合苏菲主义概念与“共同的话语”倡议，本研究提出一种尊重神学差异并在印尼多元脉络中培养灵性谦逊的对话语法。"
   },
   {
     "id": "https://openalex.org/W7212892875",
@@ -4347,9 +4352,9 @@
   {
     "id": "https://openalex.org/W7167611752",
     "doi": "https://doi.org/10.7488/era/7389",
-    "url": "https://era.ed.ac.uk/handle/1842/44875",
-    "oa_url": "https://era.ed.ac.uk/bitstreams/f0b00d8b-3b32-4a4a-993f-052d44988527/download",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/7389",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Freedom’s pilgrims: ethical schooling at the Korean crossroads",
     "authors": [
       "신예진"
@@ -10304,8 +10309,8 @@
     "id": "https://openalex.org/W4400550441",
     "doi": "https://doi.org/10.47191/ijcsrr/v7-i7-32",
     "url": "https://doi.org/10.47191/ijcsrr/v7-i7-32",
-    "oa_url": "https://ijcsrr.org/wp-content/uploads/2024/06/32-1107-2024.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Religious and Cultural Diversity in Indonesia: Dynamics of Acceptance and Conflict in a Multidimensional Perspective",
     "authors": [
       "Thita Moralitha Mazya",
@@ -11919,8 +11924,8 @@
     "id": "https://openalex.org/W4362475113",
     "doi": "https://doi.org/10.47191/ijsshr/v6-i3-73",
     "url": "https://doi.org/10.47191/ijsshr/v6-i3-73",
-    "oa_url": "https://ijsshr.in/v6i3/Doc/73.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Interreligious Relations in Several Regions in Indonesia",
     "authors": [
       "Muhammad Ikhsan Tanggok"
@@ -13071,8 +13076,8 @@
     "id": "https://openalex.org/W7137771742",
     "doi": "",
     "url": "http://nhuir.nhu.edu.tw/handle/987654321/29043",
-    "oa_url": "http://nhuir.nhu.edu.tw/bitstream/987654321/29043/1/110NHU00750004-001.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "[[alternative]]“MY DANCE JOURNEY”: Body Application, Self-Body Vocabulary Development and Performance Interpretation",
     "authors": [
       "Hsiao-Yuan Lin"
@@ -14704,9 +14709,9 @@
   {
     "id": "https://openalex.org/W3008864560",
     "doi": "https://doi.org/10.7488/era/121",
-    "url": "https://hdl.handle.net/1842/36819",
-    "oa_url": "https://hdl.handle.net/1842/36819",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/121",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Order from chaos: agonism and salvation among Khmer Evangelical Christians in Phnom Penh, Cambodia",
     "authors": [
       "Quentin Adam Marshall"
@@ -14724,9 +14729,9 @@
   {
     "id": "https://openalex.org/W3003340783",
     "doi": "https://doi.org/10.7488/era/18",
-    "url": "https://hdl.handle.net/1842/36711",
-    "oa_url": "https://hdl.handle.net/1842/36711",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/18",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Toward a Chinese American evangelical theology: the promise of neo-Calvinism",
     "authors": [
       "Andrew Ong"
@@ -16233,8 +16238,8 @@
     "id": "https://openalex.org/W7205208684",
     "doi": "",
     "url": "http://nhuir.nhu.edu.tw/handle/987654321/27962",
-    "oa_url": "http://nhuir.nhu.edu.tw/bitstream/987654321/27962/1/107NHU00672013-003.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "[[alternative]]The Theory of the Contrast of Numerology Systems in Taiwan--Focusing on the Meaning of Therapeutics",
     "authors": [
       "Shu-Wen Chi"
