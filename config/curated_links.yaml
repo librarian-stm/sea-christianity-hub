@@ -8,120 +8,120 @@ items:
     opac: ""
     description: "Academic archive of Malaysian and Southeast Asian church history, Presbyterian records, and research methods."
     description_hant: "前馬來西亞神學院教授 John Roxborogh 的學術網站，收錄馬來西亞與東南亞教會史文章、長老會史料與研究方法。"
- 
- - action: 新增
-    category: 神學院與機構
-    name_hant: 沙巴神學院（Sabah Theological Seminary）
-    name: Sabah Theological Seminary (STS)
-    country: 馬來西亞（沙巴亞庇）
-    url: https://stssabah.org/
-    description_hant: 位於沙巴亞庇之神學院，隸屬 ATESEA 體系，長期培育婆羅洲與東南亞教會領袖及神學研究人才。
-    description: Theological seminary in Kota Kinabalu, Sabah, affiliated with ATESEA, training church leaders and scholars across Borneo and Southeast Asia.
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 砂拉越衛理神學院（Methodist Theological School, Sibu）
-    name: Methodist Theological School (MTS Sibu)
-    country: 馬來西亞（砂拉越詩巫）
-    url: http://www.mtssibu.edu.my
-    description_hant: 位於砂拉越詩巫之神學院，參與 ATESEA 區域神學教育網絡，推動砂拉越與東馬教會事工與神學訓練。
-    description: Theological school in Sibu, Sarawak, participating in ATESEA and supporting ministry and theological education in East Malaysia.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Sabah Theological Seminary (STS)"
+    name_hant: "沙巴神學院（Sabah Theological Seminary）"
+    country: "馬來西亞（沙巴亞庇）"
+    url: "https://stssabah.org/"
+    description: "Theological seminary in Kota Kinabalu, Sabah, affiliated with ATESEA, training church leaders and scholars across Borneo and Southeast Asia."
+    description_hant: "位於沙巴亞庇之神學院，隸屬 ATESEA 體系，長期培育婆羅洲與東南亞教會領袖及神學研究人才。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 馬來西亞浸信會神學院（Malaysia Baptist Theological Seminary）
-    name: Malaysia Baptist Theological Seminary (MBTS)
-    country: 馬來西亞
-    url: https://www.mbts.org.my
-    description_hant: 馬來西亞浸信會神學教育機構，與 ATA 區域神學教育網絡連結，培育教會牧養與宣教同工。
-    description: Baptist theological institution in Malaysia connected with the ATA theological education network.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Methodist Theological School (MTS Sibu)"
+    name_hant: "砂拉越衛理神學院（Methodist Theological School, Sibu）"
+    country: "馬來西亞（砂拉越詩巫）"
+    url: "http://www.mtssibu.edu.my"
+    description: "Theological school in Sibu, Sarawak, participating in ATESEA and supporting ministry and theological education in East Malaysia."
+    description_hant: "位於砂拉越詩巫之神學院，參與 ATESEA 區域神學教育網絡，推動砂拉越與東馬教會事工與神學訓練。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 馬來西亞聖經神學院（Malaysia Bible Seminary）
-    name: Malaysia Bible Seminary (MBS)
-    country: 馬來西亞
-    url: https://www.mbs.org.my
-    description_hant: 馬來西亞神學訓練機構，與 ATA 認證與神學教育體系相關，推動聖經與教會事工裝備。
-    description: Theological seminary in Malaysia associated with ATA theological education and biblical ministry training.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Malaysia Baptist Theological Seminary (MBTS)"
+    name_hant: "馬來西亞浸信會神學院（Malaysia Baptist Theological Seminary）"
+    country: "馬來西亞"
+    url: "https://www.mbts.org.my"
+    description: "Baptist theological institution in Malaysia connected with the ATA theological education network."
+    description_hant: "馬來西亞浸信會神學教育機構，與 ATA 區域神學教育網絡連結，培育教會牧養與宣教同工。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 新加坡神學院（Singapore Bible College）
-    name: Singapore Bible College (SBC)
-    country: 新加坡
-    url: https://www.sbc.edu.sg/
-    description_hant: 新加坡神學教育機構，參與 ATA 體系並設有華文與英文神學課程及研究中心。
-    description: Theological college in Singapore connected with ATA, offering English and Chinese theological programs and research centers.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Malaysia Bible Seminary (MBS)"
+    name_hant: "馬來西亞聖經神學院（Malaysia Bible Seminary）"
+    country: "馬來西亞"
+    url: "https://www.mbs.org.my"
+    description: "Theological seminary in Malaysia associated with ATA theological education and biblical ministry training."
+    description_hant: "馬來西亞神學訓練機構，與 ATA 認證與神學教育體系相關，推動聖經與教會事工裝備。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 東亞神學院（East Asia School of Theology）
-    name: East Asia School of Theology (EAST)
-    country: 新加坡
-    url: https://www.east.edu.sg/
-    description_hant: 位於新加坡之跨宗派神學院，同時參與 ATESEA 與 ATA／AGST 區域神學教育合作。
-    description: Interdenominational seminary in Singapore engaged with both ATESEA and ATA/AGST regional theological networks.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Singapore Bible College (SBC)"
+    name_hant: "新加坡神學院（Singapore Bible College）"
+    country: "新加坡"
+    url: "https://www.sbc.edu.sg/"
+    description: "Theological college in Singapore connected with ATA, offering English and Chinese theological programs and research centers."
+    description_hant: "新加坡神學教育機構，參與 ATA 體系並設有華文與英文神學課程及研究中心。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 浸信會神學院（Baptist Theological Seminary, Singapore）
-    name: Baptist Theological Seminary (BTS Singapore)
-    country: 新加坡
-    url: https://www.bts.edu.sg/
-    description_hant: 新加坡浸信會神學院，隸屬 ATESEA 會員體系，培養教會牧職與神學研究人才。
-    description: Baptist theological seminary in Singapore and ATESEA member school training pastoral and theological leaders.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "East Asia School of Theology (EAST)"
+    name_hant: "東亞神學院（East Asia School of Theology）"
+    country: "新加坡"
+    url: "https://www.east.edu.sg/"
+    description: "Interdenominational seminary in Singapore engaged with both ATESEA and ATA/AGST regional theological networks."
+    description_hant: "位於新加坡之跨宗派神學院，同時參與 ATESEA 與 ATA／AGST 區域神學教育合作。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 雅加達神學哲學高等學校（STFT Jakarta）
-    name: Sekolah Tinggi Filsafat Theologi Jakarta (STFT Jakarta)
-    country: 印尼（雅加達）
-    url: https://stftjakarta.ac.id/
-    description_hant: 印尼歷史悠久之神學高等學府與 ATESEA 重要成員，深耕印尼教會史、處境神學與公共宗教研究。
-    description: Prominent theological school in Jakarta and ATESEA member known for Indonesian church history, contextual theology, and public religion studies.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Baptist Theological Seminary (BTS Singapore)"
+    name_hant: "浸信會神學院（Baptist Theological Seminary, Singapore）"
+    country: "新加坡"
+    url: "https://www.bts.edu.sg/"
+    description: "Baptist theological seminary in Singapore and ATESEA member school training pastoral and theological leaders."
+    description_hant: "新加坡浸信會神學院，隸屬 ATESEA 會員體系，培養教會牧職與神學研究人才。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 印尼薩蒂亞瓦卡納基督教大學神學院（UKSW）
-    name: Universitas Kristen Satya Wacana (UKSW)
-    country: 印尼（沙拉笛加）
-    url: https://www.uksw.edu
-    description_hant: 位於中爪哇沙拉笛加之基督教大學與 ATESEA 成員院校，涵蓋神學、社會科學與多元宗教研究。
-    description: Christian university in Salatiga, Central Java, and ATESEA member with strong programs in theology and interreligious studies.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Sekolah Tinggi Filsafat Theologi Jakarta (STFT Jakarta)"
+    name_hant: "雅加達神學哲學高等學校（STFT Jakarta）"
+    country: "印尼（雅加達）"
+    url: "https://stftjakarta.ac.id/"
+    description: "Prominent theological school in Jakarta and ATESEA member known for Indonesian church history, contextual theology, and public religion studies."
+    description_hant: "印尼歷史悠久之神學高等學府與 ATESEA 重要成員，深耕印尼教會史、處境神學與公共宗教研究。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 亞洲神學院（Asian Theological Seminary）
-    name: Asian Theological Seminary (ATS)
-    country: 菲律賓（奎松市）
-    url: https://ats.ph/
-    description_hant: 位於菲律賓奎松市之研究所層級神學院，隸屬 ATESEA 體系，聚焦亞洲宣教、領導力與處境神學。
-    description: Graduate theological seminary in Quezon City, Philippines, and ATESEA member focusing on Asian mission, leadership, and contextual theology.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Universitas Kristen Satya Wacana (UKSW)"
+    name_hant: "印尼薩蒂亞瓦卡納基督教大學神學院（UKSW）"
+    country: "印尼（沙拉笛加）"
+    url: "https://www.uksw.edu"
+    description: "Christian university in Salatiga, Central Java, and ATESEA member with strong programs in theology and interreligious studies."
+    description_hant: "位於中爪哇沙拉笛加之基督教大學與 ATESEA 成員院校，涵蓋神學、社會科學與多元宗教研究。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 亞太神學院（Asia Pacific Theological Seminary）
-    name: Asia Pacific Theological Seminary (APTS)
-    country: 菲律賓（碧瑤）
-    url: https://www.apts.edu
-    description_hant: 位於菲律賓碧瑤之神學院，隸屬 ATESEA 體系，在亞太五旬節與靈恩神學研究具重要地位。
-    description: Seminary in Baguio, Philippines, and ATESEA member with key strengths in Asia-Pacific Pentecostal and charismatic studies.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Asian Theological Seminary (ATS)"
+    name_hant: "亞洲神學院（Asian Theological Seminary）"
+    country: "菲律賓（奎松市）"
+    url: "https://ats.ph/"
+    description: "Graduate theological seminary in Quezon City, Philippines, and ATESEA member focusing on Asian mission, leadership, and contextual theology."
+    description_hant: "位於菲律賓奎松市之研究所層級神學院，隸屬 ATESEA 體系，聚焦亞洲宣教、領導力與處境神學。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 帕亞普大學麥吉爾瓦里神學院（McGilvary College of Divinity）
-    name: McGilvary College of Divinity, Payap University
-    country: 泰國（清邁）
-    url: https://mcd.payap.ac.th/info/
-    description_hant: 位於泰國清邁帕亞普大學之神學院，隸屬 ATESEA 體系，培育泰國與中南半島神學及教會事工人才。
-    description: Divinity college at Payap University in Chiang Mai, Thailand, and ATESEA member serving Thailand and Mainland Southeast Asia.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Asia Pacific Theological Seminary (APTS)"
+    name_hant: "亞太神學院（Asia Pacific Theological Seminary）"
+    country: "菲律賓（碧瑤）"
+    url: "https://www.apts.edu"
+    description: "Seminary in Baguio, Philippines, and ATESEA member with key strengths in Asia-Pacific Pentecostal and charismatic studies."
+    description_hant: "位於菲律賓碧瑤之神學院，隸屬 ATESEA 體系，在亞太五旬節與靈恩神學研究具重要地位。"
 
-  - action: 新增
-    category: 神學院與機構
-    name_hant: 緬甸神學院（Myanmar Institute of Theology）
-    name: Myanmar Institute of Theology (MIT)
-    country: 緬甸（仰光）
-    url: https://www.mitheo.com/
-    description_hant: 位於緬甸仰光之重要神學教育機構，隸屬 ATESEA 體系，涵蓋多元族群教會與神學研究。
-    description: Leading theological institution in Yangon, Myanmar, and ATESEA member engaging multi-ethnic church and theological studies.
+  - action: "新增"
+    category: "神學院與機構"
+    name: "McGilvary College of Divinity, Payap University"
+    name_hant: "帕亞普大學麥吉爾瓦里神學院（McGilvary College of Divinity）"
+    country: "泰國（清邁）"
+    url: "https://mcd.payap.ac.th/info/"
+    description: "Divinity college at Payap University in Chiang Mai, Thailand, and ATESEA member serving Thailand and Mainland Southeast Asia."
+    description_hant: "位於泰國清邁帕亞普大學之神學院，隸屬 ATESEA 體系，培育泰國與中南半島神學及教會事工人才。"
+
+  - action: "新增"
+    category: "神學院與機構"
+    name: "Myanmar Institute of Theology (MIT)"
+    name_hant: "緬甸神學院（Myanmar Institute of Theology）"
+    country: "緬甸（仰光）"
+    url: "https://www.mitheo.com/"
+    description: "Leading theological institution in Yangon, Myanmar, and ATESEA member engaging multi-ethnic church and theological studies."
+    description_hant: "位於緬甸仰光之重要神學教育機構，隸屬 ATESEA 體系，涵蓋多元族群教會與神學研究。"
