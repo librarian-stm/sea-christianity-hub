@@ -3410,9 +3410,9 @@
   {
     "id": "https://openalex.org/W7139946763",
     "doi": "https://doi.org/10.11588/heidok.00038150",
-    "url": "https://doi.org/10.11588/heidok.00038150",
-    "oa_url": "",
-    "is_oa": false,
+    "url": "https://archiv.ub.uni-heidelberg.de/volltextserver/38150/1/Deininger_Dissertation_Heidelberg.pdf",
+    "oa_url": "https://archiv.ub.uni-heidelberg.de/volltextserver/38150/1/Deininger_Dissertation_Heidelberg.pdf",
+    "is_oa": true,
     "title": "Building the Antioch of Asia: Christianity, religious diversity and the secular state in Singapore",
     "authors": [
       "Matthias Deininger"
@@ -5935,8 +5935,8 @@
     "id": "https://openalex.org/W4400550441",
     "doi": "https://doi.org/10.47191/ijcsrr/v7-i7-32",
     "url": "https://doi.org/10.47191/ijcsrr/v7-i7-32",
-    "oa_url": "https://ijcsrr.org/wp-content/uploads/2024/06/32-1107-2024.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Religious and Cultural Diversity in Indonesia: Dynamics of Acceptance and Conflict in a Multidimensional Perspective",
     "authors": [
       "Thita Moralitha Mazya",
@@ -7260,8 +7260,8 @@
     "id": "https://openalex.org/W4362475113",
     "doi": "https://doi.org/10.47191/ijsshr/v6-i3-73",
     "url": "https://doi.org/10.47191/ijsshr/v6-i3-73",
-    "oa_url": "https://ijsshr.in/v6i3/Doc/73.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Interreligious Relations in Several Regions in Indonesia",
     "authors": [
       "Muhammad Ikhsan Tanggok"
@@ -8406,7 +8406,7 @@
   {
     "id": "https://openalex.org/W3193034944",
     "doi": "https://doi.org/10.7488/era/1123",
-    "url": "https://hdl.handle.net/1842/37847",
+    "url": "https://doi.org/10.7488/era/1123",
     "oa_url": "https://doi.org/10.7488/era/1123",
     "is_oa": true,
     "title": "Conservative in theology, liberal in spirit: modernism and the American Presbyterian Mission in Thailand, 1891-1941",
@@ -9468,9 +9468,9 @@
   {
     "id": "https://openalex.org/W3008864560",
     "doi": "https://doi.org/10.7488/era/121",
-    "url": "https://hdl.handle.net/1842/36819",
-    "oa_url": "https://hdl.handle.net/1842/36819",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/121",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Order from chaos: agonism and salvation among Khmer Evangelical Christians in Phnom Penh, Cambodia",
     "authors": [
       "Quentin Adam Marshall"
@@ -9532,8 +9532,8 @@
     "id": "https://openalex.org/W3039093753",
     "doi": "",
     "url": "http://hdl.handle.net/10394/35029",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "http://hdl.handle.net/10394/35029",
+    "is_oa": true,
     "title": "Salvation as doctrine of Reconciliation: a theology of Reconciliation in the Context of Conflict between Myanmar ethnic Groups",
     "authors": [
       "Khin Thitar Zaw"
@@ -11788,8 +11788,8 @@
     "id": "https://openalex.org/W2737056189",
     "doi": "",
     "url": "http://hdl.handle.net/1842/22937",
-    "oa_url": "https://era.ed.ac.uk/bitstream/1842/22937/3/Viirand2016.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Ethnography of schooling, religion and ethnonationalism in the Kachin State, Myanmar : dreams and dilemmas of change",
     "authors": [
       "Mart Viirand"
@@ -12139,8 +12139,8 @@
     "id": "https://openalex.org/W2624889123",
     "doi": "",
     "url": "http://hdl.handle.net/10394/24992",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "http://hdl.handle.net/10394/24992",
+    "is_oa": true,
     "title": "Theological education and the effect of tribal identity upon Christian unity and mission in Burma",
     "authors": [
       "Steven Curtis"
