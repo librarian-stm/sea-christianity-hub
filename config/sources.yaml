@@ -1,58 +1,58 @@
 settings:
   mailto: "librarian-stm@users.noreply.github.com"
-  from_publication_date: "2015-01-01"
-  default_per_page: 100
-  max_pages_per_query: 3
-  max_papers_store: 1500
+  from_publication_date: "2016-01-01"
+  default_per_page: 60
+  max_pages_per_query: 1
+  max_papers_store: 800
   max_ai_summaries_per_run: 25
   ai_sleep_seconds: 4.5
   gemini_models:
     - "gemini-2.5-flash"
     - "gemini-2.5-flash-lite"
 
-# OpenAlex 查詢組（強化馬新、婆羅洲、中南半島、博碩士論文與中文覆蓋）
+# OpenAlex 查詢組（高純度東南亞聚焦版）
 queries:
   - name: "Malaysia & Singapore Christianity"
-    search: "Christianity church theology mission Malaysia Singapore Malaya"
+    search: 'Christianity theology church mission Malaysia Singapore Malaya'
     types: "article|book|book-chapter|dissertation"
-    per_page: 120
+    per_page: 80
   - name: "Borneo, Sarawak & Sabah Christianity"
-    search: "Christianity church mission indigenous Sarawak Sabah Borneo"
+    search: 'Christianity church mission Sarawak Sabah Borneo'
     types: "article|book|book-chapter|dissertation"
-    per_page: 100
+    per_page: 60
   - name: "Indonesia Christianity"
-    search: "Christianity church theology Indonesia Java Sumatra Papua"
+    search: 'Christianity church theology Indonesia Java Sumatra Papua'
     types: "article|book|book-chapter|dissertation"
-    per_page: 100
+    per_page: 60
   - name: "Philippines Christianity"
-    search: "Christianity Catholic church theology Philippines"
+    search: 'Christianity church theology Philippines Manila Mindanao'
     types: "article|book|book-chapter|dissertation"
-    per_page: 100
+    per_page: 60
   - name: "Thailand & Myanmar Christianity"
-    search: "Christianity church mission Baptist Karen Thailand Myanmar Burma"
+    search: 'Christianity church mission Thailand Myanmar Burma Karen'
     types: "article|book|book-chapter|dissertation"
-    per_page: 120
+    per_page: 60
   - name: "Vietnam, Cambodia & Laos Christianity"
-    search: "Christianity Catholic church mission Vietnam Cambodia Laos Indochina"
+    search: 'Christianity church mission Vietnam Cambodia Laos'
     types: "article|book|book-chapter|dissertation"
-    per_page: 120
+    per_page: 60
   - name: "Southeast Asia Theology & Missions"
-    search: "Southeast Asia Christianity theology mission Pentecostal ecumenical"
+    search: '"Southeast Asia" Christianity theology mission'
     types: "article|book|book-chapter|dissertation"
-    per_page: 100
+    per_page: 80
   - name: "Southeast Asia Christian Monographs & Chapters"
-    search: "Christianity church theology mission Southeast Asia Malaysia Singapore Indonesia Philippines"
+    search: '"Southeast Asia" Christianity church theology mission'
     types: "book|book-chapter"
-    per_page: 100
+    per_page: 80
   - name: "Southeast Asia Theses & Dissertations"
-    search: "Christianity church theology mission Southeast Asia Malaysia Singapore Indonesia Philippines Thailand Myanmar"
+    search: '"Southeast Asia" Christianity theology Malaysia Singapore Indonesia Philippines'
     types: "dissertation"
-    per_page: 120
+    per_page: 80
   - name: "Chinese SEA Christianity (繁簡中文東南亞基督教)"
-    search: "基督教 教会 教會 神学 神學 东南亚 東南亞 马来西亚 馬來西亞 新加坡 印尼"
+    search: '基督教 教會 神學 東南亞 馬來西亞 新加坡 印尼'
     types: "article|book|book-chapter|dissertation"
-    per_page: 100
+    per_page: 60
   - name: "Chinese Diaspora & Nanyang Church (華人教會與南洋宣教)"
-    search: "华人教会 華人教會 南洋 宣教 马来西亚 馬來西亞 新加坡 砂拉越 沙巴"
+    search: '華人教會 南洋 宣教 馬來西亞 新加坡 砂拉越 沙巴'
     types: "article|book|book-chapter|dissertation"
-    per_page: 100
+    per_page: 60
