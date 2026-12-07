@@ -1,8 +1,67 @@
 media:
-  input: dist
-  output: /
+  input: assets
+  output: /assets
 
 content:
+  - name: featured_books
+    label: 精選研究專著（含書封與簡介）
+    path: config/featured_books.yaml
+    type: file
+    fields:
+      - name: books
+        label: 專著書單
+        type: object
+        list: true
+        fields:
+          - name: title_hant
+            label: 繁體中文書名
+            type: string
+            required: true
+          - name: title_en
+            label: 英文原書名
+            type: string
+            required: true
+          - name: title_hans
+            label: 簡體中文書名（留空則自動同繁體）
+            type: string
+          - name: authors
+            label: 作者／編者
+            type: string
+            required: true
+          - name: year
+            label: 出版年份
+            type: number
+          - name: publisher
+            label: 出版社
+            type: string
+          - name: region
+            label: 次區域
+            type: select
+            options:
+              values:
+                - my_sg
+                - id
+                - ph
+                - mainland
+                - regional
+            default: regional
+          - name: cover_url
+            label: 書封圖片（可直接上傳或貼圖片網址）
+            type: image
+          - name: url
+            label: 館藏／購書／介紹連結 (URL)
+            type: string
+          - name: summary_hant
+            label: 繁體中文簡介
+            type: text
+            required: true
+          - name: summary_en
+            label: 英文簡介
+            type: text
+          - name: summary_hans
+            label: 簡體中文簡介（留空則自動同繁體）
+            type: text
+
   - name: curated_links
     label: 連結管理（新增／覆蓋／停用）
     path: config/curated_links.yaml
