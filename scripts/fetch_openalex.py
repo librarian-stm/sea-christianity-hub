@@ -285,7 +285,7 @@ def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[d
     }
 
     for model in models:
-        url = f"[https://generativelanguage.googleapis.com/v1beta/models/](https://generativelanguage.googleapis.com/v1beta/models/){model}:generateContent?key={api_key}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
         try:
             resp = requests.post(url, json=payload, timeout=45)
         except Exception as exc:
