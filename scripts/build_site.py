@@ -490,7 +490,7 @@ def main() -> None:
                 "search_blob": f"{c['title']['en']} {c['title'][lang]} {c['organizer'][lang]} {c['location'][lang]} {c['description'][lang]}".lower(),
             })
 
-       grants = []
+        grants = []
         for g in merged_lists.get("grants_admissions", []):
             kd = g.get("kind", "grant")
             grants.append({
@@ -503,7 +503,7 @@ def main() -> None:
                 "description": g["description"][lang],
                 "search_blob": f"{g['title']['en']} {g['title'][lang]} {g['institution'][lang]} {g['description'][lang]}".lower(),
             })
-
+            
         journals = [
             {
                 "code": j.get("code", ""),
