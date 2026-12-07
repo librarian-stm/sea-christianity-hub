@@ -56,3 +56,9 @@ queries:
     search: '華人教會 南洋 宣教 馬來西亞 新加坡 砂拉越 沙巴'
     types: "article|book|book-chapter|dissertation"
     per_page: 60
+
+discovery_sources:
+  - name: "ATESEA News & Announcements"
+    url: "https://atesea.net/"
+  - name: "AGST Alliance Consortium"
+    url: "https://agstalliance.org/consortium-partnership/"
