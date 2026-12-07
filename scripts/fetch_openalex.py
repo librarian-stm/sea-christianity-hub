@@ -332,14 +332,20 @@ def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[d
     for model in models:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
         try:
-            resp = requests.post(url, json=payload, timeout=45)
+            resp = requests.post(url, json=payload, timeout=60)
         except Exception as exc:
             print(f"[WARN] Network error calling {model}: {exc}")
+            time.sleep(2)
             continue
 
         if resp.status_code == 429:
             saw_429 = True
             print(f"[WARN] Rate limited (429) on {model}; trying next model.")
+            time.sleep(2)
+            continue
+        if resp.status_code in (500, 502, 503, 504):
+            print(f"[WARN] Temporary server error ({resp.status_code}) on {model}; trying next model.")
+            time.sleep(2)
             continue
         if resp.status_code == 404:
             print(f"[WARN] Model {model} not found (404): {resp.text[:250]}")
