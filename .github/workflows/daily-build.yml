@@ -39,6 +39,9 @@ jobs:
           git add data/papers.json config/sources.yaml
           git diff --staged --quiet || (git commit -m "chore: update papers.json and repair links" && git push)
 
+      - name: Fetch missing book covers
+        run: python scripts/fetch_covers.py
+
       - name: Build static site (en, zh-hant & zh-hans)
         run: python scripts/build_site.py
 
