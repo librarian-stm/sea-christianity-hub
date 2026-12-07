@@ -54,3 +54,16 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           wranglerVersion: '4'
           command: deploy
+      - name: Fetch works from OpenAlex & generate AI summaries
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/fetch_openalex.py
+
+      - name: Fetch additional journals & books from Crossref
+        run: python scripts/fetch_crossref.py
+
+      - name: Fetch missing book covers
+        run: python scripts/fetch_covers.py
+
+      - name: Build static site (en, zh-hant & zh-hans)
+        run: python scripts/build_site.py    
