@@ -5172,8 +5172,8 @@
     "id": "https://openalex.org/W7134122165",
     "doi": "",
     "url": "https://repositorio.uca.edu.ar/handle/123456789/21115",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://repositorio.uca.edu.ar/bitstream/123456789/21115/1/Diplomacia_Papa%20Benedicto_Papas.pdf",
+    "is_oa": true,
     "title": "La diplomacia silenciosa del Papa Benedicto XVI: logros papales no reconocidos",
     "authors": [
       "Victor Gaetan"
@@ -5935,8 +5935,8 @@
     "id": "https://openalex.org/W4400550441",
     "doi": "https://doi.org/10.47191/ijcsrr/v7-i7-32",
     "url": "https://doi.org/10.47191/ijcsrr/v7-i7-32",
-    "oa_url": "https://ijcsrr.org/wp-content/uploads/2024/06/32-1107-2024.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Religious and Cultural Diversity in Indonesia: Dynamics of Acceptance and Conflict in a Multidimensional Perspective",
     "authors": [
       "Thita Moralitha Mazya",
@@ -7260,8 +7260,8 @@
     "id": "https://openalex.org/W4362475113",
     "doi": "https://doi.org/10.47191/ijsshr/v6-i3-73",
     "url": "https://doi.org/10.47191/ijsshr/v6-i3-73",
-    "oa_url": "https://ijsshr.in/v6i3/Doc/73.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Interreligious Relations in Several Regions in Indonesia",
     "authors": [
       "Muhammad Ikhsan Tanggok"
@@ -7996,8 +7996,8 @@
     "id": "https://openalex.org/W4404382899",
     "doi": "https://doi.org/10.21275/sr22318141326",
     "url": "https://doi.org/10.21275/sr22318141326",
-    "oa_url": "https://www.ijsr.net/archive/v11i3/SR22318141326.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Cultural Inculturation: Riyaya Undhuh-Undhuh Celebration in Worship in Java Christian Church, Dagen-Palur, Surakarta",
     "authors": [
       "Indri Jatmoko"
@@ -8406,7 +8406,7 @@
   {
     "id": "https://openalex.org/W3193034944",
     "doi": "https://doi.org/10.7488/era/1123",
-    "url": "https://hdl.handle.net/1842/37847",
+    "url": "https://doi.org/10.7488/era/1123",
     "oa_url": "https://doi.org/10.7488/era/1123",
     "is_oa": true,
     "title": "Conservative in theology, liberal in spirit: modernism and the American Presbyterian Mission in Thailand, 1891-1941",
@@ -9468,9 +9468,9 @@
   {
     "id": "https://openalex.org/W3008864560",
     "doi": "https://doi.org/10.7488/era/121",
-    "url": "https://hdl.handle.net/1842/36819",
-    "oa_url": "https://hdl.handle.net/1842/36819",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/121",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Order from chaos: agonism and salvation among Khmer Evangelical Christians in Phnom Penh, Cambodia",
     "authors": [
       "Quentin Adam Marshall"
@@ -10982,8 +10982,8 @@
     "id": "https://openalex.org/W2883154364",
     "doi": "https://doi.org/10.22146/kawistara.25908",
     "url": "https://doi.org/10.22146/kawistara.25908",
-    "oa_url": "https://jurnal.ugm.ac.id/kawistara/article/download/25908/21549",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "CONNECTING GLOBAL AND LOCAL INDONESIAN RELIGIOUS ENVIRONMENTAL MOVEMENTS",
     "authors": [
       "Jonathan Davis Smith"
@@ -11788,8 +11788,8 @@
     "id": "https://openalex.org/W2737056189",
     "doi": "",
     "url": "http://hdl.handle.net/1842/22937",
-    "oa_url": "https://era.ed.ac.uk/bitstream/1842/22937/3/Viirand2016.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Ethnography of schooling, religion and ethnonationalism in the Kachin State, Myanmar : dreams and dilemmas of change",
     "authors": [
       "Mart Viirand"
