@@ -28,8 +28,8 @@
     "id": "https://openalex.org/W7242746303",
     "doi": "",
     "url": "https://jurnalalkhairat.org/ojs/index.php/jkpi/article/view/2282",
-    "oa_url": "https://jurnalalkhairat.org/ojs/index.php/jkpi/article/download/2282/1828",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "THE LOCALIZATION AND CONTINUITY OF THE KHALWATIYAH SAMMAN SUFI ORDER IN KALAENA, EAST LUWU, INDONESIA: MIGRATION, SPIRITUAL PRACTICE, AND COMMUNITY ACCEPTANCE",
     "authors": [
       "Ana Nirwana Nasir",
@@ -107,8 +107,8 @@
     "id": "https://openalex.org/W7240930439",
     "doi": "https://doi.org/10.30648/dun.v11i2.2560",
     "url": "https://doi.org/10.30648/dun.v11i2.2560",
-    "oa_url": "https://sttintheos.ac.id/e-journal/index.php/dunamis/article/download/2560/638",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Pelepasan, Pengenalan, dan Pendamaian: Manifesto Nazaret sebagai Tata Bahasa Pneumatologis bagi Pentakostalisme Indonesia",
     "authors": [
       "Florian Simatupang"
@@ -207,8 +207,8 @@
     "id": "https://openalex.org/W7224775802",
     "doi": "https://doi.org/10.30648/dun.v11i1.2134",
     "url": "https://doi.org/10.30648/dun.v11i1.2134",
-    "oa_url": "https://sttintheos.ac.id/e-journal/index.php/dunamis/article/download/2134/632",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Inkulturasi Transformatif dalam Liturgi Kehidupan: Relevansi Gagasan Peter C. Phan dalam Konteks Indonesia",
     "authors": [
       "Yoseph Selvinus Agut",
@@ -265,8 +265,8 @@
     "id": "https://openalex.org/W7223319336",
     "doi": "https://doi.org/10.29210/994240",
     "url": "https://doi.org/10.29210/994240",
-    "oa_url": "https://lentera.eloracenter.org/lentera/article/download/424/360",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Locus theologicus in marine ethno-conservation: theological phenomenology of Tiyaitiki practice in papuan coastal communities",
     "authors": [
       "Yane Rosmawati Maahury",
@@ -731,8 +731,8 @@
     "id": "https://openalex.org/W7204052365",
     "doi": "https://doi.org/10.24260/alalbab.v15i1.4068",
     "url": "https://doi.org/10.24260/alalbab.v15i1.4068",
-    "oa_url": "https://doi.org/10.24260/alalbab.v15i1.4068",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Cultivating Shalom–Salaam: Christian–Muslim Peacebuilding and Shared Ethical Values in Mindanao",
     "authors": [
       "Jerson Benia Narciso",
@@ -1085,6 +1085,34 @@
     "summary_zh_hans": "本研究探讨将额我略圣歌引入马来西亚诗巫华人卫理公会的可行性，并透过民族志方法记录了圣歌在圣餐礼中的实践过程。研究结果显示，透过适当的乐谱转译与文化适应，额我略圣歌能为当代卫理公会崇拜营造出具备默想性质的礼仪氛围。"
   },
   {
+    "id": "https://openalex.org/W7118528210",
+    "doi": "https://doi.org/10.1080/1369183x.2025.2601335",
+    "url": "https://doi.org/10.1080/1369183x.2025.2601335",
+    "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/1369183X.2025.2601335",
+    "is_oa": true,
+    "title": "Vietnamese food entrepreneurs in Bangkok’s Baan Yuan: everyday emplacement and ethnoreligious identity in a multicultural historical quarter",
+    "authors": [
+      "Thu Cuc Tran",
+      "Morakot Jewachinda Meyer",
+      "Zhu Tingshu",
+      "Thuy Thanh Thi Do"
+    ],
+    "year": 2026,
+    "publication_date": "2026-01-07",
+    "venue": "Journal of Ethnic and Migration Studies",
+    "work_type": "article",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "This article examines how Vietnamese food entrepreneurs subjectively experience and continuously reconfigure identity and difference through their engagement with the unique spatio-temporalities of Baan Yuan, Samsen – a community characterised by its shared Christian faith, the prominence of Vietnamese cuisine, and the enduring continuity of food entrepreneurship in Bangkok, Thailand. Through the lens of spatio-temporal emplacement, the findings indicate that these entrepreneurs actively negotiate and instrumentalise their ethnoreligious identity – as Vietnamese and/or Catholic Christians – across interrelated forms of othering that emerged from post-World War II geopolitical realignments to transform cultural difference into socio-political and entrepreneurial capital. Everyday entrepreneurial emplacement entails spatio-temporal negotiations, thereby contributing to the construction of porous urban spaces and shaping Bangkok’s cosmopolitan trajectories from below.",
+    "title_zh_hant": "曼谷越南社區的飲食創業家：Baan Yuan 的日常安置與族群宗教認同",
+    "title_zh_hans": "曼谷越南社区的饮食创业家：Baan Yuan 的日常安置与族群宗教认同",
+    "summary_en": "This article explores how Vietnamese food entrepreneurs in Bangkok’s Baan Yuan district navigate their ethnoreligious identity through the lens of spatio-temporal emplacement. It argues that these entrepreneurs transform their Catholic and Vietnamese heritage into socio-political capital, thereby shaping the urban cosmopolitanism of the historical quarter.",
+    "summary_zh_hant": "本文探討曼谷 Baan Yuan 地區的越南裔飲食創業家如何透過「空間安置」的視角，重構其族群與宗教認同。研究指出，這些創業家將其天主教信仰與越南文化背景轉化為社會政治資本，進而影響該歷史街區的都市多元文化發展。",
+    "summary_zh_hans": "本文探讨曼谷 Baan Yuan 地区的越南裔饮食创业家如何透过「空间安置」的视角，重构其族群与宗教认同。研究指出，这些创业家将其天主教信仰与越南文化背景转化为社会政治资本，进而影响该历史街区的都市多元文化发展。"
+  },
+  {
     "id": "https://openalex.org/W7167392424",
     "doi": "",
     "url": "https://hdl.handle.net/10125/113507",
@@ -1313,7 +1341,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "In the context of globalisation and the growing interplay between religion, politics, and culture, the inculturation of Catholicism in Asia presents a significant case for examining how universal faith traditions adapt within diverse socio-political environments. This study addresses two main problems, namely, (a) what forms of Catholic inculturation have emerged in Vietnam, the Philippines, and South Korea, and (b) how cultural traditions, historical trajectories, and political frameworks shape these processes. Adopting a comparative case-study approach, the research employs thematic content analysis of triangulated secondary sources, including scholarly literature, official state and Church documents, and institutional reports, within a theoretical framework that conceptualises inculturation as a dialogue between the Gospel and local culture. The findings identify three distinctive models: (a) the Philippines demonstrates ‘comprehensive integration’, where Catholicism is deeply embedded in national identity; (b) South Korea illustrates ‘contestation and adaptation’, where Catholic identity was forged through persecution, conflict, and socio-political activism; and (c) Vietnam reflects ‘adaptation within boundaries’, where Catholicism develops under a socialist legal framework while aligning with cultural and national principles. By highlighting the salient influence of political authority and historical pathways, this study contributes a refined comparative framework for understanding Catholic inculturation in Asia, moving beyond purely cultural explanations to show how contextualisation can operate as cultural integration, a socio-political force, or a state-accommodated (socialist-oriented) form of adaptation."
+    "abstract": "In the context of globalisation and the growing interplay between religion, politics, and culture, the inculturation of Catholicism in Asia presents a significant case for examining how universal faith traditions adapt within diverse socio-political environments. This study addresses two main problems, namely, (a) what forms of Catholic inculturation have emerged in Vietnam, the Philippines, and South Korea, and (b) how cultural traditions, historical trajectories, and political frameworks shape these processes. Adopting a comparative case-study approach, the research employs thematic content analysis of triangulated secondary sources, including scholarly literature, official state and Church documents, and institutional reports, within a theoretical framework that conceptualises inculturation as a dialogue between the Gospel and local culture. The findings identify three distinctive models: (a) the Philippines demonstrates ‘comprehensive integration’, where Catholicism is deeply embedded in national identity; (b) South Korea illustrates ‘contestation and adaptation’, where Catholic identity was forged through persecution, conflict, and socio-political activism; and (c) Vietnam reflects ‘adaptation within boundaries’, where Catholicism develops under a socialist legal framework while aligning with cultural and national principles. By highlighting the salient influence of political authority and historical pathways, this study contributes a refined comparative framework for understanding Catholic inculturation in Asia, moving beyond purely cultural explanations to show how contextualisation can operate as cultural integration, a socio-political force, or a state-accommodated (socialist-oriented) form of adaptation.",
+    "title_zh_hant": "越南、菲律賓與南韓的天主教本土化：一項比較研究",
+    "title_zh_hans": "越南、菲律宾与南韩的天主教本土化：一项比较研究",
+    "summary_en": "This article employs a comparative framework to analyze how Catholicism adapts to the distinct socio-political landscapes of Vietnam, the Philippines, and South Korea. It identifies three unique models of inculturation—comprehensive integration, contestation, and state-accommodated adaptation—to demonstrate the interplay between faith, history, and political authority.",
+    "summary_zh_hant": "本文採用比較研究框架，分析天主教如何在越南、菲律賓與南韓不同的社會政治環境中進行本土化適應。研究歸納出三種獨特的本土化模式，並探討了信仰、歷史軌跡與政治權力結構之間的互動關係。",
+    "summary_zh_hans": "本文采用比较研究框架，分析天主教如何在越南、菲律宾与南韩不同的社会政治环境中进行本土化适应。研究归纳出三种独特的本土化模式，并探讨了信仰、历史轨迹与政治权力结构之间的互动关系。"
   },
   {
     "id": "https://openalex.org/W7117306094",
@@ -1334,7 +1367,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This paper examines the earth-based spirituality of the Igorot peoples of the Cordillera region in Northern Luzon, Philippines, as a decolonial intervention against the human–nature divide perpetuated by Western modernity and anthropocentric Christian theology. Engaging recent decolonial discussions on how coloniality shapes knowledge and representation, alongside scholarship on Cordilleran identity and contemporary indigenous religiosity, the paper addresses a persistent fragmentation between colonial genealogies, lived religion, and ethical-ecological reflection. Methodologically, the study employs a qualitative, conceptual decolonial eco-theological analysis of purposively selected secondary sources, including ethnographic and historical works on Igorot lifeworld, as well as relevant theological and decolonial literature. Through iterative close reading and thematic mapping of Igorot beliefs and practices, the analysis highlights a relational worldview in which land and the more-than-human world are understood as an interdependent sacred community. Central to this framework is the recognition of nature as inhabited by ancestral and environmental spirits (anitos), which grounds ritual reciprocity—permission-seeking, offerings, and communal rites such as the cañao—that disciplines resource use toward restraint, gratitude, and communal well-being. The paper argues that these practices constitute a decolonial moral ecology that contests colonial-capitalist logics of extraction, offering constructive implications for ecological theology, environmental ethics, and justice-oriented solidarity with Indigenous peoples."
+    "abstract": "This paper examines the earth-based spirituality of the Igorot peoples of the Cordillera region in Northern Luzon, Philippines, as a decolonial intervention against the human–nature divide perpetuated by Western modernity and anthropocentric Christian theology. Engaging recent decolonial discussions on how coloniality shapes knowledge and representation, alongside scholarship on Cordilleran identity and contemporary indigenous religiosity, the paper addresses a persistent fragmentation between colonial genealogies, lived religion, and ethical-ecological reflection. Methodologically, the study employs a qualitative, conceptual decolonial eco-theological analysis of purposively selected secondary sources, including ethnographic and historical works on Igorot lifeworld, as well as relevant theological and decolonial literature. Through iterative close reading and thematic mapping of Igorot beliefs and practices, the analysis highlights a relational worldview in which land and the more-than-human world are understood as an interdependent sacred community. Central to this framework is the recognition of nature as inhabited by ancestral and environmental spirits (anitos), which grounds ritual reciprocity—permission-seeking, offerings, and communal rites such as the cañao—that disciplines resource use toward restraint, gratitude, and communal well-being. The paper argues that these practices constitute a decolonial moral ecology that contests colonial-capitalist logics of extraction, offering constructive implications for ecological theology, environmental ethics, and justice-oriented solidarity with Indigenous peoples.",
+    "title_zh_hant": "菲律賓原住民的土地靈性：對基督教神學中人與自然二元論的去殖民化干預",
+    "title_zh_hans": "菲律宾原住民的土地灵性：对基督教神学中人与自然二元论的去殖民化干预",
+    "summary_en": "This article explores the earth-based spirituality of the Igorot people as a decolonial critique of the anthropocentric human-nature divide in Western Christian theology. It argues that indigenous relational worldviews and ritual practices offer a moral ecology that challenges colonial-capitalist extraction and promotes ecological justice.",
+    "summary_zh_hant": "本文探討菲律賓伊戈羅特人的土地靈性，將其視為對西方基督教神學中人類中心主義與人與自然二元論的去殖民化批判。研究指出，原住民的關係性世界觀與儀式實踐構建了一種道德生態學，旨在對抗殖民資本主義的掠奪邏輯，並為當代生態神學提供新的倫理視角。",
+    "summary_zh_hans": "本文探讨菲律宾伊戈罗特人的土地灵性，将其视为对西方基督教神学中人类中心主义与人与自然二元论的去殖民化批判。研究指出，原住民的关系性世界观与仪式实践构建了一种道德生态学，旨在对抗殖民资本主义的掠夺逻辑，并为当代生态神学提供新的伦理视角。"
   },
   {
     "id": "https://openalex.org/W7117258573",
@@ -1354,7 +1392,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Inspired by Joel Robbins’s call for theology and anthropology to collaborate as theoretical partners, in this article, I examine the theologian Jojo M. Fung’s recent books, Sacred Sustainability, Polyhedral Christianity and Cosmic Challenges (2025) and A Shamanic Pneumatology in a Mystical Age of Sacred Sustainability (2017) from the point of view of an anthropologist. In these books, Fung builds a theoretical bridge to connect the Creative Spirit in the creation narratives of Genesis to spirits of nature in indigenous religious practices, in what he calls “creational pneumatology.” I argue that Fung’s theological engagement with indigenous religious communities in Southeast Asia illuminates the secular assumptions of the “more-than-human” turn in anthropology and beyond, and how such a turn remains inextricably tied to the “human” even in attempts to exceed it. Yet, I also point out that theologians like Fung can benefit from anthropology’s epistemic tools in explicitly highlighting how one’s interpretive lens colors one’s perception of the Other. Orchestrating this interdisciplinary dialogue between theology and anthropology illuminates the premises and assumptions embedded in each discipline, which will ultimately sharpen their respective aims."
+    "abstract": "Inspired by Joel Robbins’s call for theology and anthropology to collaborate as theoretical partners, in this article, I examine the theologian Jojo M. Fung’s recent books, Sacred Sustainability, Polyhedral Christianity and Cosmic Challenges (2025) and A Shamanic Pneumatology in a Mystical Age of Sacred Sustainability (2017) from the point of view of an anthropologist. In these books, Fung builds a theoretical bridge to connect the Creative Spirit in the creation narratives of Genesis to spirits of nature in indigenous religious practices, in what he calls “creational pneumatology.” I argue that Fung’s theological engagement with indigenous religious communities in Southeast Asia illuminates the secular assumptions of the “more-than-human” turn in anthropology and beyond, and how such a turn remains inextricably tied to the “human” even in attempts to exceed it. Yet, I also point out that theologians like Fung can benefit from anthropology’s epistemic tools in explicitly highlighting how one’s interpretive lens colors one’s perception of the Other. Orchestrating this interdisciplinary dialogue between theology and anthropology illuminates the premises and assumptions embedded in each discipline, which will ultimately sharpen their respective aims.",
+    "title_zh_hant": "神學與薩滿教的相遇：考察東南亞的薩滿教、基督教與自然",
+    "title_zh_hans": "神学与萨满教的相遇：考察东南亚的萨满教、基督教与自然",
+    "summary_en": "This article evaluates Jojo M. Fung’s 'creational pneumatology' by analyzing the intersection of indigenous spirit beliefs and Christian theology within Southeast Asian contexts. It argues that a collaborative dialogue between theology and anthropology reveals the underlying secular and human-centric biases inherent in both disciplines' approaches to the 'more-than-human' turn.",
+    "summary_zh_hant": "本文透過人類學視角，探討馮祖耀（Jojo M. Fung）關於「創造聖靈論」的論述，分析東南亞原住民靈性信仰與基督教神學的交匯。文章指出，神學與人類學的跨學科對話能有效揭示兩者在處理「超越人類」議題時所隱含的世俗化與人類中心主義偏見。",
+    "summary_zh_hans": "本文透过人类学视角，探讨冯祖耀（Jojo M. Fung）关于「创造圣灵论」的论述，分析东南亚原住民灵性信仰与基督教神学的交汇。文章指出，神学与人类学的跨学科对话能有效揭示两者在处理「超越人类」议题时所隐含的世俗化与人类中心主义偏见。"
   },
   {
     "id": "https://openalex.org/W7117477577",
@@ -1375,7 +1418,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This article examines Filipino youth’s perspectives on faith and religion in relation to their readiness to undertake an “evangelizing mission” in both strict and broad senses. The study is contextualized within the quincentennial commemoration of Christianity in the Philippines and the country’s identity as the oldest Christian nation in the Asia-Pacific region - a status described by successive Popes as one of “evangelizing responsibility.” Survey findings indicate that Filipino youth are generally theistic, prayer-oriented, and, among Christian respondents, engaged or at least open to Scripture. Catholic participants demonstrate sacramental awareness. Nevertheless, the data reveal limitations in doctrinal formation and catechetical depth, suggesting that their potential as agents of evangelization requires further development in theological literacy and faith coherence on key issues addressed in the study."
+    "abstract": "This article examines Filipino youth’s perspectives on faith and religion in relation to their readiness to undertake an “evangelizing mission” in both strict and broad senses. The study is contextualized within the quincentennial commemoration of Christianity in the Philippines and the country’s identity as the oldest Christian nation in the Asia-Pacific region - a status described by successive Popes as one of “evangelizing responsibility.” Survey findings indicate that Filipino youth are generally theistic, prayer-oriented, and, among Christian respondents, engaged or at least open to Scripture. Catholic participants demonstrate sacramental awareness. Nevertheless, the data reveal limitations in doctrinal formation and catechetical depth, suggesting that their potential as agents of evangelization requires further development in theological literacy and faith coherence on key issues addressed in the study.",
+    "title_zh_hant": "菲律賓青年的信仰足跡：五百年紀念與前瞻",
+    "title_zh_hans": "菲律宾青年的信仰足迹：五百年纪念与前瞻",
+    "summary_en": "This article evaluates the religious perspectives and evangelizing potential of Filipino youth within the context of the quincentennial of Christianity in the Philippines. The study finds that while youth exhibit strong theistic and prayer-oriented inclinations, there remains a critical need for deeper doctrinal formation and theological literacy to effectively fulfill their role in the Church's mission.",
+    "summary_zh_hant": "本文在菲律賓基督教五百週年紀念的背景下，探討了菲律賓青年對信仰的認知及其福傳使命的準備程度。研究指出，儘管青年展現出虔誠的祈禱生活，但其教義基礎與神學素養仍有待加強，以應對當代福傳工作的挑戰。",
+    "summary_zh_hans": "本文在菲律宾基督教五百周年纪念的背景下，探讨了菲律宾青年对信仰的认知及其福传使命的准备程度。研究指出，尽管青年展现出虔诚的祈祷生活，但其教义基础与神学素养仍有待加强，以应对当代福传工作的挑战。"
   },
   {
     "id": "https://openalex.org/W7202386690",
@@ -1395,7 +1443,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This article considers the striking case of a Filipino bishop, Gregorio Aglipay of the Iglesia Filipina Independiente, arguing against the use of the Bible in schools in the 1920s. By contextualizing his argument, it is shown that his concern is not so much with the Bible per se, but rather with racist biases against Filipinos and the cultural heritage of the Philippines. In doing so, attention is given to a catechism published by Aglipay somewhat earlier, in which relevant information can be found as to how and why the use of the Bible was entangled with racist prejudice in the Philippines and how he sought to counter it. Moving beyond the events of the early twentieth century, the article also considers how the dynamics initiated by Aglipay continued to influence the witness of the Iglesia Filipina Independiente by drawing attention to a later leading bishop of this church, Alberto Ramento."
+    "abstract": "This article considers the striking case of a Filipino bishop, Gregorio Aglipay of the Iglesia Filipina Independiente, arguing against the use of the Bible in schools in the 1920s. By contextualizing his argument, it is shown that his concern is not so much with the Bible per se, but rather with racist biases against Filipinos and the cultural heritage of the Philippines. In doing so, attention is given to a catechism published by Aglipay somewhat earlier, in which relevant information can be found as to how and why the use of the Bible was entangled with racist prejudice in the Philippines and how he sought to counter it. Moving beyond the events of the early twentieth century, the article also considers how the dynamics initiated by Aglipay continued to influence the witness of the Iglesia Filipina Independiente by drawing attention to a later leading bishop of this church, Alberto Ramento.",
+    "title_zh_hant": "反對菲律賓的聖經種族主義：以格雷戈里奧·阿格利帕伊與菲律賓獨立教會為例",
+    "title_zh_hans": "反对菲律宾的圣经种族主义：以格雷戈里奥·阿格利帕伊与菲律宾独立教会为例",
+    "summary_en": "This article examines how Gregorio Aglipay of the Iglesia Filipina Independiente challenged the use of the Bible in 1920s Philippine schools as a vehicle for colonial racist prejudice. By analyzing Aglipay's catechism and the subsequent theological legacy of Bishop Alberto Ramento, the study illustrates the church's ongoing commitment to decolonizing biblical interpretation.",
+    "summary_zh_hant": "本文探討菲律賓獨立教會的格雷戈里奧·阿格利帕伊主教，如何批判20世紀20年代將聖經作為推行種族偏見工具的教育政策。透過分析阿格利帕伊的教義問答及其後繼者阿爾貝托·拉門托主教的神學遺產，本文揭示了該教會在解構殖民種族主義與推動本土化聖經詮釋方面的持續努力。",
+    "summary_zh_hans": "本文探讨菲律宾独立教会的格雷戈里奥·阿格利帕伊主教，如何批判20世纪20年代将圣经作为推行种族偏见工具的教育政策。通过分析阿格利帕伊的教义问答及其后继者阿尔贝托·拉门托主教的神学遗产，本文揭示了该教会在解构殖民种族主义与推动本土化圣经诠释方面的持续努力。"
   },
   {
     "id": "https://openalex.org/W7133079271",
@@ -1415,7 +1468,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This dissertation explores the role of religion, culture, and politics in the formation of “Filipino servant subjectivity,” which revolves around practices of reciprocity, obligation, and sacrifice. Drawing from Foucault’s theory of governmentality, I argue that such subjectivity is a consequence of a person’s inculcation of cultural ethics that involve prioritizing one’s fellow human beings. To demonstrate how culture, religion, and politics in the Philippines overlap to form servant subjects, I focus on Couples for Christ (CFC), a Catholic charismatic group whose mission is to help renew the nation via the moral formation of each Filipino family. Operating both in the Philippines and in the diaspora, CFC promotes the Philippines’ moral and economic development by attempting to transform its members into moral subjects. In doing so, it aligns itself with the Catholic Church’s exhortation to the laity to actively contribute to the renewal of the Philippines through the formation of their social conscience, and with the Filipino government’s call for an active citizenship that entails the formation of resilient subjects. I also argue that CFC’s emphasis on the family is in accordance with the cultural concept of reciprocal indebtedness. Drawing on CFC’s moral manuals, seminars, and interviews with its members, I demonstrate that the family—which I interpret to be one’s closest kapwa— functions as a technology of subject formation, encouraging service and sacrifice for the good of its members. Among Filipino migrants in Canada where the policy of multiculturalism organizes society via a logic of difference, servant subjectivity is a currency of belonging that emphasizes their cultural difference, which in turn allows them to perform philanthropy in the Philippines via organizations such as CFC. Finally, I demonstrate the importance of Filipino cultural ethics in transforming beneficiaries of migrant philanthropy into moral subjects. Through the benevolence/gratitude binary, I show that the relationship between migrant philanthropists and Filipino beneficiaries parallels the civilizing mission of the United States to the Philippines in the twentieth century, a corr"
+    "abstract": "This dissertation explores the role of religion, culture, and politics in the formation of “Filipino servant subjectivity,” which revolves around practices of reciprocity, obligation, and sacrifice. Drawing from Foucault’s theory of governmentality, I argue that such subjectivity is a consequence of a person’s inculcation of cultural ethics that involve prioritizing one’s fellow human beings. To demonstrate how culture, religion, and politics in the Philippines overlap to form servant subjects, I focus on Couples for Christ (CFC), a Catholic charismatic group whose mission is to help renew the nation via the moral formation of each Filipino family. Operating both in the Philippines and in the diaspora, CFC promotes the Philippines’ moral and economic development by attempting to transform its members into moral subjects. In doing so, it aligns itself with the Catholic Church’s exhortation to the laity to actively contribute to the renewal of the Philippines through the formation of their social conscience, and with the Filipino government’s call for an active citizenship that entails the formation of resilient subjects. I also argue that CFC’s emphasis on the family is in accordance with the cultural concept of reciprocal indebtedness. Drawing on CFC’s moral manuals, seminars, and interviews with its members, I demonstrate that the family—which I interpret to be one’s closest kapwa— functions as a technology of subject formation, encouraging service and sacrifice for the good of its members. Among Filipino migrants in Canada where the policy of multiculturalism organizes society via a logic of difference, servant subjectivity is a currency of belonging that emphasizes their cultural difference, which in turn allows them to perform philanthropy in the Philippines via organizations such as CFC. Finally, I demonstrate the importance of Filipino cultural ethics in transforming beneficiaries of migrant philanthropy into moral subjects. Through the benevolence/gratitude binary, I show that the relationship between migrant philanthropists and Filipino beneficiaries parallels the civilizing mission of the United States to the Philippines in the twentieth century, a corr",
+    "title_zh_hant": "良僕即良民：菲律賓僕人主體的形塑",
+    "title_zh_hans": "良仆即良民：菲律宾仆人主体的形塑",
+    "summary_en": "This dissertation examines how the Catholic charismatic group Couples for Christ constructs a 'Filipino servant subjectivity' rooted in cultural ethics of reciprocity and sacrifice. By applying Foucault’s governmentality, the study analyzes how this moral formation aligns with both religious mandates and state-led citizenship agendas in the Philippines and the diaspora.",
+    "summary_zh_hant": "本論文探討天主教神恩復興團體「基督徒夫婦」（Couples for Christ）如何建構植根於互惠與犧牲文化倫理的「菲律賓僕人主體」。透過運用傅柯的治理術理論，研究分析了這種道德形塑過程如何與菲律賓國內及海外僑民社群中的宗教使命與國家公民議程相互呼應。",
+    "summary_zh_hans": "本论文探讨天主教神恩复兴团体“基督徒夫妇”（Couples for Christ）如何建构植根于互惠与牺牲文化伦理的“菲律宾仆人主体”。通过运用傅柯的治理术理论，研究分析了这种道德形塑过程如何与菲律宾国内及海外侨民社群中的宗教使命与国家公民议程相互呼应。"
   },
   {
     "id": "https://openalex.org/W7144385676",
@@ -1435,7 +1493,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": ""
+    "abstract": "",
+    "title_zh_hant": "田上菊舍的詩諧研究",
+    "title_zh_hans": "田上菊舍的诗谐研究",
+    "summary_en": "This dissertation provides a scholarly examination of the poetic works and humorous literary style of Tagami Kikusha, a notable female haikai poet of the Edo period. It analyzes her contributions to the development of the haikai tradition and her unique position within the broader landscape of Japanese classical literature.",
+    "summary_zh_hant": "本論文旨在深入探討江戶時代著名女性俳諧師田上菊舍的詩歌創作及其文學風格。研究透過分析其作品，闡明了她在俳諧傳統中的藝術貢獻及其在日本古典文學史上的獨特地位。",
+    "summary_zh_hans": "本论文旨在深入探讨江户时代著名女性俳谐师田上菊舍的诗歌创作及其文学风格。研究通过分析其作品，阐明了她在俳谐传统中的艺术贡献及其在日本古典文学史上的独特地位。"
   },
   {
     "id": "https://openalex.org/W4414392127",
@@ -1458,7 +1521,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Using Demeterio’s modified ideological spectrum, this article examines the dominant political ideologies reflected in the pastoral statements of the United Church of Christ in the Philippines (UCCP) under the administrations of Ferdinand Marcos Sr. and Ferdinand Marcos Jr. Through a hermeneutic lens grounded in a two-dimensional spectrum, progressive–retrogressive and libertarian–authoritarian, the analysis reveals that under Marcos Sr., the UCCP adopted a conservative and authoritarian position. From 1973 to 1975, its pastoral statements issued general appeals for peace and human dignity, while avoiding direct criticism of the regime. However, by the mid to late 1970s, the UCCP began to exhibit signs of quiet resistance. In contrast, during the administration of Marcos Jr., the UCCP’s stance became more assertive and prophetic. These statements directly addressed issues such as human rights violations, environmental justice, and the defense of historical truth. In Demeterio’s spectrum, this contemporary position aligns with moderate progressivism, occasionally leaning toward radical progressivism, particularly in its advocacy for grassroots movements and democratic participation. This study is therefore significant as it illustrates the ideological transformation of the UCCP, from conservative restraint to active resistance, and underscores the capacity of religious institutions to evolve from passive complicity into agents of prophetic resistance."
+    "abstract": "Using Demeterio’s modified ideological spectrum, this article examines the dominant political ideologies reflected in the pastoral statements of the United Church of Christ in the Philippines (UCCP) under the administrations of Ferdinand Marcos Sr. and Ferdinand Marcos Jr. Through a hermeneutic lens grounded in a two-dimensional spectrum, progressive–retrogressive and libertarian–authoritarian, the analysis reveals that under Marcos Sr., the UCCP adopted a conservative and authoritarian position. From 1973 to 1975, its pastoral statements issued general appeals for peace and human dignity, while avoiding direct criticism of the regime. However, by the mid to late 1970s, the UCCP began to exhibit signs of quiet resistance. In contrast, during the administration of Marcos Jr., the UCCP’s stance became more assertive and prophetic. These statements directly addressed issues such as human rights violations, environmental justice, and the defense of historical truth. In Demeterio’s spectrum, this contemporary position aligns with moderate progressivism, occasionally leaning toward radical progressivism, particularly in its advocacy for grassroots movements and democratic participation. This study is therefore significant as it illustrates the ideological transformation of the UCCP, from conservative restraint to active resistance, and underscores the capacity of religious institutions to evolve from passive complicity into agents of prophetic resistance.",
+    "title_zh_hant": "馬可仕政權下菲律賓基督聯合教會（UCCP）的政治意識形態",
+    "title_zh_hans": "马可仕政权下菲律宾基督联合教会（UCCP）的政治意识形态",
+    "summary_en": "This article employs Demeterio’s ideological spectrum to analyze the shift in the United Church of Christ in the Philippines' political stance across the Marcos Sr. and Marcos Jr. administrations. It demonstrates the church's evolution from initial conservative restraint under the former to a more assertive, prophetic resistance regarding human rights and social justice under the latter.",
+    "summary_zh_hant": "本文運用德梅特里奧（Demeterio）的意識形態光譜，分析菲律賓基督聯合教會（UCCP）在馬可仕父子執政期間政治立場的演變。研究指出，該教會從馬可仕一世時期的保守與克制，轉變為在馬可仕二世時期針對人權與社會正義議題所展現的先知性抵抗。",
+    "summary_zh_hans": "本文运用德梅特里奥（Demeterio）的意识形态光谱，分析菲律宾基督联合教会（UCCP）在马可仕父子执政期间政治立场的演变。研究指出，该教会从马可仕一世时期的保守与克制，转变为在马可仕二世时期针对人权与社会正义议题所展现的先知性抵抗。"
   },
   {
     "id": "https://openalex.org/W4413805195",
@@ -1478,7 +1546,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This article critically examines the complex relationship between Indonesian Pentecostalism and the marginalised Chinese ethnic identity, arguing that Pentecostal churches can serve as transformative spaces for negotiating and integrating identity. Grounded in the historical and cultural challenges faced by the Chinese diaspora in Indonesia, particularly during the New Order regime, the study employs a literature-based approach that incorporates historical, social and theological analyses supplemented by demographic data and narrative accounts. It contends that the Pentecostal movement offers a unique potential to reconcile fragmented identities by fostering spiritual experiences that transcend ethnic and cultural barriers. However, the article highlights that Pentecostal churches often struggle to fully adapt their doctrines to local cultural realities, which can limit their capacity to address the needs of diverse communities. Despite these challenges, Pentecostalism can make a significant contribution to shaping both the Chinese ethnic identity and the broader national discourse on multiculturalism. By promoting an inclusive vision of the Kingdom of God, Pentecostalism can facilitate healing, unity and dialogue within Indonesia’s multi-ethnic society, addressing historical wounds and supporting a shared sense of belonging. Contribution: This study contributes an interdisciplinary perspective by bridging insights from theology, sociology and cultural studies. It aims to provide a holistic understanding of how Pentecostalism intersects with broader sociopolitical and cultural processes in Indonesia."
+    "abstract": "This article critically examines the complex relationship between Indonesian Pentecostalism and the marginalised Chinese ethnic identity, arguing that Pentecostal churches can serve as transformative spaces for negotiating and integrating identity. Grounded in the historical and cultural challenges faced by the Chinese diaspora in Indonesia, particularly during the New Order regime, the study employs a literature-based approach that incorporates historical, social and theological analyses supplemented by demographic data and narrative accounts. It contends that the Pentecostal movement offers a unique potential to reconcile fragmented identities by fostering spiritual experiences that transcend ethnic and cultural barriers. However, the article highlights that Pentecostal churches often struggle to fully adapt their doctrines to local cultural realities, which can limit their capacity to address the needs of diverse communities. Despite these challenges, Pentecostalism can make a significant contribution to shaping both the Chinese ethnic identity and the broader national discourse on multiculturalism. By promoting an inclusive vision of the Kingdom of God, Pentecostalism can facilitate healing, unity and dialogue within Indonesia’s multi-ethnic society, addressing historical wounds and supporting a shared sense of belonging. Contribution: This study contributes an interdisciplinary perspective by bridging insights from theology, sociology and cultural studies. It aims to provide a holistic understanding of how Pentecostalism intersects with broader sociopolitical and cultural processes in Indonesia.",
+    "title_zh_hant": "五旬節運動與印尼邊緣化族群：華人身份的同化",
+    "title_zh_hans": "五旬节运动与印尼边缘化族群：华人身份的同化",
+    "summary_en": "This article explores how Indonesian Pentecostalism functions as a transformative space for the Chinese diaspora to negotiate and integrate their marginalized ethnic identity. It argues that while Pentecostal theology offers a framework for transcending ethnic barriers, the movement faces ongoing challenges in reconciling its doctrines with local cultural realities.",
+    "summary_zh_hant": "本文探討印尼五旬節運動如何作為華人移民協商與整合其邊緣化族群身份的轉化空間。研究指出，儘管五旬節神學提供了超越族群藩籬的框架，但該運動在調和教義與在地文化現實方面仍面臨持續挑戰。",
+    "summary_zh_hans": "本文探讨印尼五旬节运动如何作为华人移民协商与整合其边缘化族群身份的转化空间。研究指出，尽管五旬节神学提供了超越族群藩篱的框架，但该运动在调和教义与在地文化现实方面仍面临持续挑战。"
   },
   {
     "id": "https://openalex.org/W7145969957",
@@ -1498,7 +1571,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": ""
+    "abstract": "",
+    "title_zh_hant": "近代中日詞彙環流現象之研究：以「能率」一詞的傳播過程為例",
+    "title_zh_hans": "近代中日词汇环流现象之研究：以“能率”一词的传播过程为例",
+    "summary_en": "This dissertation examines the circulation and cross-linguistic exchange of modern vocabulary between China and Japan. By tracing the transmission process of the term 'nōritsu' (efficiency), the author analyzes the mechanisms of lexical adaptation and conceptual transformation in East Asian intellectual history.",
+    "summary_zh_hant": "本論文探討近代中日兩國之間詞彙的環流與跨語言交流現象。作者透過追蹤「能率」一詞的傳播過程，分析了東亞思想史中詞彙適應與概念轉化的機制。",
+    "summary_zh_hans": "本论文探讨近代中日两国之间词汇的环流与跨语言交流现象。作者透过追踪“能率”一词的传播过程，分析了东亚思想史中词汇适应与概念转化的机制。"
   },
   {
     "id": "https://openalex.org/W4412938416",
@@ -1518,7 +1596,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This article explores the history and development of Christianity in Burma, focusing on its profound impact on ethnic minorities, particularly the Chin, Kachin, and Karen. Christianity was introduced to Burma by Portuguese and Armenian traders in the 16th century, but significant evangelization efforts began during British colonial rule. American Baptist missionaries played a pivotal role in converting the Karen, Kachin, Chin, and other upland ethnic groups, often leveraging local traditions such as folklores of a \"lost book\" and monotheistic concepts of God. Missionaries not only introduced Christianity but also transformed these communities by creating written scripts, translating the Bible, and establishing schools, hospitals, and printing presses. These efforts elevated literacy, education, and ethnic consciousness among the converted groups. The Karen, Kachin, and Chin embraced Christianity partly to preserve their distinct identities amidst Burmanization and state persecution. Christianity also fostered urbanization, political organization, and national awakening among these groups. Despite challenges, including ethnic conflict and religious persecution, Christianity remains central to the lives of many ethnic minorities in Burma. Today, Christians constitute significant portions of the Chin, Kachin, and Karen populations, with diaspora communities thriving globally. The article underscores the enduring influence of Christianity in shaping ethnic identity, education, and societal progress in Burma."
+    "abstract": "This article explores the history and development of Christianity in Burma, focusing on its profound impact on ethnic minorities, particularly the Chin, Kachin, and Karen. Christianity was introduced to Burma by Portuguese and Armenian traders in the 16th century, but significant evangelization efforts began during British colonial rule. American Baptist missionaries played a pivotal role in converting the Karen, Kachin, Chin, and other upland ethnic groups, often leveraging local traditions such as folklores of a \"lost book\" and monotheistic concepts of God. Missionaries not only introduced Christianity but also transformed these communities by creating written scripts, translating the Bible, and establishing schools, hospitals, and printing presses. These efforts elevated literacy, education, and ethnic consciousness among the converted groups. The Karen, Kachin, and Chin embraced Christianity partly to preserve their distinct identities amidst Burmanization and state persecution. Christianity also fostered urbanization, political organization, and national awakening among these groups. Despite challenges, including ethnic conflict and religious persecution, Christianity remains central to the lives of many ethnic minorities in Burma. Today, Christians constitute significant portions of the Chin, Kachin, and Karen populations, with diaspora communities thriving globally. The article underscores the enduring influence of Christianity in shaping ethnic identity, education, and societal progress in Burma.",
+    "title_zh_hant": "緬甸基督教研究",
+    "title_zh_hans": "缅甸基督教研究",
+    "summary_en": "This article examines the historical development of Christianity in Burma, highlighting its transformative role in the education, literacy, and ethnic identity of upland minorities such as the Chin, Kachin, and Karen. It further analyzes how these communities utilized the faith as a mechanism for cultural preservation and political mobilization amidst ongoing state-led pressures.",
+    "summary_zh_hant": "本文探討了基督教在緬甸的歷史發展，重點分析其對欽族、克欽族及克倫族等少數民族在教育、識字率及族群認同方面的深遠影響。研究指出，這些群體透過信仰建構文化主體性，並以此作為應對國家同化政策與政治壓迫的重要社會資源。",
+    "summary_zh_hans": "本文探讨了基督教在缅甸的历史发展，重点分析其对钦族、克钦族及克伦族等少数民族在教育、识字率及族群认同方面的深远影响。研究指出，这些群体透过信仰构建文化主体性，并以此作为应对国家同化政策与政治压迫的重要社会资源。"
   },
   {
     "id": "https://openalex.org/W7212118762",
@@ -1538,14 +1621,19 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "在堂會缺乏牧者的情況下,為什麼香港「斜槓牧者」(slash pastor)仍以非宗教職業身份在堂會外進行牧養呢?以「道成肉身事工」理念為研究視角,本論文探討香港「斜槓牧者」的牧養動機和期望,透過與14位來自不同非宗教職業的香港「斜槓牧者」的深度訪談,以「反思性主題分析」(Reflexive Thematic Analysis)研究方法來歸納,發現香港「斜槓牧者」從「教導和指引」為主導,轉變為以「生活中經驗」為主導的牧養形態,藉此回應自2019年開始受到社運和疫情影響的香港牧養處境。香港「斜槓牧者」重視羊群為主體,尊重其獨特性,因而「道成肉身」地進入羊群的處境中進行牧養,並主動透過非宗教職業的身份,製造醞釀信仰的場景,讓人自然地在生活中經驗上主。香港「斜槓牧者」擺脫「圈養」的單向牧養方式,選擇「遊牧」的彼此牧養方式,期望與堂會一起合作,將羊群歸到唯一大牧人主耶穌基督之下。"
+    "abstract": "在堂會缺乏牧者的情況下,為什麼香港「斜槓牧者」(slash pastor)仍以非宗教職業身份在堂會外進行牧養呢?以「道成肉身事工」理念為研究視角,本論文探討香港「斜槓牧者」的牧養動機和期望,透過與14位來自不同非宗教職業的香港「斜槓牧者」的深度訪談,以「反思性主題分析」(Reflexive Thematic Analysis)研究方法來歸納,發現香港「斜槓牧者」從「教導和指引」為主導,轉變為以「生活中經驗」為主導的牧養形態,藉此回應自2019年開始受到社運和疫情影響的香港牧養處境。香港「斜槓牧者」重視羊群為主體,尊重其獨特性,因而「道成肉身」地進入羊群的處境中進行牧養,並主動透過非宗教職業的身份,製造醞釀信仰的場景,讓人自然地在生活中經驗上主。香港「斜槓牧者」擺脫「圈養」的單向牧養方式,選擇「遊牧」的彼此牧養方式,期望與堂會一起合作,將羊群歸到唯一大牧人主耶穌基督之下。",
+    "title_zh_hant": "從堂會進入社會：香港斜槓牧者的牧養形態",
+    "title_zh_hans": "从堂会进入社会：香港斜杠牧者的牧养形态",
+    "summary_en": "This dissertation examines the pastoral motivations and evolving paradigms of 'slash pastors' in Hong Kong who integrate secular employment with ministry. Through reflexive thematic analysis, the study reveals a shift from traditional didactic instruction to an incarnational, experience-based pastoral model that addresses the unique socio-political challenges of post-2019 Hong Kong.",
+    "summary_zh_hant": "本論文探討香港「斜槓牧者」如何結合非宗教職業與牧養事工，並透過反思性主題分析揭示其牧養形態從教導導向轉向經驗導向。研究指出，這種「道成肉身」的牧養模式旨在回應後2019年香港社會的變遷，強調在日常生活中與信徒建立共融的遊牧式牧養關係。",
+    "summary_zh_hans": "本论文探讨香港「斜杠牧者」如何结合非宗教职业与牧养事工，并透过反思性主题分析揭示其牧养形态从教导导向转向经验导向。研究指出，这种「道成肉身」的牧养模式旨在回应后2019年香港社会的变迁，强调在日常生活中与信徒建立共融的游牧式牧养关系。"
   },
   {
     "id": "https://openalex.org/W4412713985",
     "doi": "https://doi.org/10.24260/alalbab.v14i1.3668",
     "url": "https://doi.org/10.24260/alalbab.v14i1.3668",
-    "oa_url": "https://jurnaliainpontianak.or.id/index.php/alalbab/article/download/3668/1510",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "From Guest to Host Religion: The Transformation of Islam In Papua",
     "authors": [
       "Saidin Ernas",
@@ -1562,7 +1650,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This article examines the dynamics of Islamic da’wah in Papua, highlighting historical challenges and contemporary transformations within a social, political, and cultural context. This study uses a qualitative approach with historical and social analysis through a review of literature, Islamic organizational documents, and narratives from Papuan Muslim figures. The results show that although Islam was the first Abrahamic religion to arrive in Papua, its spread was hampered by the influence of colonialism and the dominance of Christian and Catholic missions, which relegated Islam to a minority position with an exclusive image. However, over time, Islamic da’wah has undergone significant transformation, particularly through educational and empowerment initiatives undertaken by organizations such as Nahdlatul Ulama, Muhammadiyah, and the Papuan Muslim Council. These changes have fostered the emergence of educated and influential Papuan Muslim figures and strengthened awareness of Islamic identity as an integral part of Papuan culture. These findings confirm that Islamic preaching based on a cultural approach and social empowerment is more effective in transforming the old narrative of Islam as a “newcomer religion,” toward recognizing it as a legitimate part of Papuan identity. Going forward, ethnographic-based research is needed to capture the pulse of Papuan Muslims at the grassroots level and understand Islam as growing from within, not simply coming from the outside."
+    "abstract": "This article examines the dynamics of Islamic da’wah in Papua, highlighting historical challenges and contemporary transformations within a social, political, and cultural context. This study uses a qualitative approach with historical and social analysis through a review of literature, Islamic organizational documents, and narratives from Papuan Muslim figures. The results show that although Islam was the first Abrahamic religion to arrive in Papua, its spread was hampered by the influence of colonialism and the dominance of Christian and Catholic missions, which relegated Islam to a minority position with an exclusive image. However, over time, Islamic da’wah has undergone significant transformation, particularly through educational and empowerment initiatives undertaken by organizations such as Nahdlatul Ulama, Muhammadiyah, and the Papuan Muslim Council. These changes have fostered the emergence of educated and influential Papuan Muslim figures and strengthened awareness of Islamic identity as an integral part of Papuan culture. These findings confirm that Islamic preaching based on a cultural approach and social empowerment is more effective in transforming the old narrative of Islam as a “newcomer religion,” toward recognizing it as a legitimate part of Papuan identity. Going forward, ethnographic-based research is needed to capture the pulse of Papuan Muslims at the grassroots level and understand Islam as growing from within, not simply coming from the outside.",
+    "title_zh_hant": "從客居到在地宗教：伊斯蘭教在巴布亞的轉型",
+    "title_zh_hans": "从客居到在地宗教：伊斯兰教在巴布亚的转型",
+    "summary_en": "This article investigates the historical and socio-cultural trajectory of Islamic da’wah in Papua, tracing its shift from a marginalized minority overshadowed by colonial rule and Christian dominance to an active local presence. It highlights how educational and empowerment initiatives by major Islamic organizations have recontextualized Islam, transforming its perception from an external 'newcomer' religion into an integral and legitimate component of Papuan identity.",
+    "summary_zh_hant": "本文探討伊斯蘭教在巴布亞的歷史進程與當代宣教動態，剖析其如何在殖民統治與基督宗教優勢環境下，從邊緣化的「外來客」地位走向在地整合。研究指出，藉由伊斯蘭組織在教育、社會賦權與文化對話上的努力，伊斯蘭教已逐步突破昔日的外來者敘事，深化為巴布亞本土身分認同中不可或缺的一部分。",
+    "summary_zh_hans": "本文探讨伊斯兰教在巴布亚的历史进程与当代宣教动态，剖析其如何在殖民统治与基督宗教优势环境下，从边缘化的“外来客”地位走向在地整合。研究指出，藉由伊斯兰组织在教育、社会赋权与文化对话上的努力，伊斯兰教已逐步突破昔日的外来者叙事，深化为巴布亚本土身份认同中不可或缺的一部分。"
   },
   {
     "id": "https://openalex.org/W4411659986",
@@ -1584,7 +1677,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Christianity and theology in Laos have their own unique specificity: they have developed as a minority religion in the context of Buddhism and animism, under constant state supervision and the experience of persecution. The identity of the Church is influenced by both the legacy of the ancient monarchical Buddhist tradition and contemporary socialism, which closes the state to the world and deepens the poverty of society. The Catholic and Protestant Churches build structures based on the testimony of martyrs, inculturation, dialogue and pastoral care for the poor. The main theological trends are the theology of martyrdom, inculturation and social involvement. Local clergy play a key role. Translations of liturgy and Holy Scripture and education of lay people support the development of local theology."
+    "abstract": "Christianity and theology in Laos have their own unique specificity: they have developed as a minority religion in the context of Buddhism and animism, under constant state supervision and the experience of persecution. The identity of the Church is influenced by both the legacy of the ancient monarchical Buddhist tradition and contemporary socialism, which closes the state to the world and deepens the poverty of society. The Catholic and Protestant Churches build structures based on the testimony of martyrs, inculturation, dialogue and pastoral care for the poor. The main theological trends are the theology of martyrdom, inculturation and social involvement. Local clergy play a key role. Translations of liturgy and Holy Scripture and education of lay people support the development of local theology.",
+    "title_zh_hant": "湄公河社會主義王國中的基督教：寮國的教會與神學",
+    "title_zh_hans": "湄公河社会主义王国中的基督教：老挝的教会与神学",
+    "summary_en": "This article examines the development of Christianity in Laos, focusing on how the Church navigates the intersection of Buddhist tradition, animism, and socialist state oversight. It highlights the emergence of a distinct local theology characterized by martyrdom, inculturation, and a commitment to social ministry amidst systemic poverty.",
+    "summary_zh_hant": "本文探討寮國基督教的發展，重點分析教會如何在佛教傳統、萬物有靈論與社會主義國家監管的交匯處中生存。研究指出，當地教會已發展出以殉道神學、本土化及社會關懷為核心的獨特神學路徑。",
+    "summary_zh_hans": "本文探讨老挝基督教的发展，重点分析教会如何在佛教传统、万物有灵论与社会主义国家监管的交汇处中生存。研究指出，当地教会已发展出以殉道神学、本土化及社会关怀为核心的独特神学路径。"
   },
   {
     "id": "https://openalex.org/W4414508765",
@@ -1604,7 +1702,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "The Philippines is often portrayed as the only “Catholic nation” in Asia—a narrative deeply rooted in the legacy of Spanish colonialism and perpetuated by religious institutions and the national education system. However, this singular identity conceals the rich diversity of spiritual traditions present across the archipelago, including Muslim Moro communities, Lumad indigenous groups, and practitioners of local ancestral belief systems. This article interrogates the intersection of religion, colonialism, and knowledge-power through a decolonial and collective-reflective approach. Employing a critical narrative methodology, the study draws on the lived experiences of five individuals from diverse religious and ethnic backgrounds. Their reflections are analyzed through the theoretical lenses of decoloniality, subaltern epistemologies, and critical sociology of religion. The findings reveal that religious studies in the Philippines continue to be shaped by hegemonic Catholic narratives, which marginalize non-dominant spiritualities through persistent epistemic violence. Nevertheless, the narratives also illuminate how local spiritualities function as sites of resistance and survival against these colonial legacies. This article contributes to the growing movement to decolonize religious studies in Southeast Asia by asserting the centrality of epistemic and spiritual plurality. Decolonization, as argued here, is not merely about inclusion, but about dismantling the very structures of knowledge that have historically silenced alternative voices—and rebuilding a more equitable, dialogical, and just academic field."
+    "abstract": "The Philippines is often portrayed as the only “Catholic nation” in Asia—a narrative deeply rooted in the legacy of Spanish colonialism and perpetuated by religious institutions and the national education system. However, this singular identity conceals the rich diversity of spiritual traditions present across the archipelago, including Muslim Moro communities, Lumad indigenous groups, and practitioners of local ancestral belief systems. This article interrogates the intersection of religion, colonialism, and knowledge-power through a decolonial and collective-reflective approach. Employing a critical narrative methodology, the study draws on the lived experiences of five individuals from diverse religious and ethnic backgrounds. Their reflections are analyzed through the theoretical lenses of decoloniality, subaltern epistemologies, and critical sociology of religion. The findings reveal that religious studies in the Philippines continue to be shaped by hegemonic Catholic narratives, which marginalize non-dominant spiritualities through persistent epistemic violence. Nevertheless, the narratives also illuminate how local spiritualities function as sites of resistance and survival against these colonial legacies. This article contributes to the growing movement to decolonize religious studies in Southeast Asia by asserting the centrality of epistemic and spiritual plurality. Decolonization, as argued here, is not merely about inclusion, but about dismantling the very structures of knowledge that have historically silenced alternative voices—and rebuilding a more equitable, dialogical, and just academic field.",
+    "title_zh_hant": "解構菲律賓的基督宗教敘事：宗教研究的去殖民化與邊緣群體的認同",
+    "title_zh_hans": "解构菲律宾的基督宗教叙事：宗教研究的去殖民化与边缘群体的认同",
+    "summary_en": "This article critically examines how hegemonic Catholic narratives in the Philippines marginalize indigenous and non-dominant spiritualities through colonial knowledge structures. By employing a decolonial methodology, the author highlights how diverse local belief systems serve as vital sites of resistance and epistemic survival.",
+    "summary_zh_hant": "本文批判性地探討了菲律賓主流天主教敘事如何透過殖民知識結構，邊緣化原住民及非主流靈性傳統。作者運用去殖民化方法論，揭示了多元在地信仰體系如何作為抵抗殖民遺緒與維繫知識主體性的重要場域。",
+    "summary_zh_hans": "本文批判性地探讨了菲律宾主流天主教叙事如何通过殖民知识结构，边缘化原住民及非主流灵性传统。作者运用去殖民化方法论，揭示了多元在地信仰体系如何作为抵抗殖民遗绪与维系知识主体性的重要场域。"
   },
   {
     "id": "https://openalex.org/W4411219395",
@@ -1628,14 +1731,19 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This article examines the historical development of Islamic expansion and the emergence of Muslim converts (mualaf) in Sabah during the British colonial period. It highlights the interplay between Islamic proselytization, Christian missionary efforts, colonial governance, and indigenous belief systems. Islam was first introduced in the 14th century through maritime trade with Brunei, Sulawesi, and Mindanao, followed by gradual conversions supported by Bruneian political influence and intermarriage. However, the 19th-century British administration actively supported Christian missions through legal, institutional, and infrastructural means-including access to education and healthcare-while Islamic propagation faced restrictions and lacked state backing. Using a qualitative approach based on historical document analysis, the study draws on primary sources such as census data, legislative records, and missionary archives. Through thematic analysis, the article identifies distinct religious dissemination patterns, power asymmetries, and socio-political shifts. While Islam grew through local initiatives and figures like Tun Datu Mustapha, Christianity gained rapid ground through colonial endorsement. Comparative demographic trends from 1921 to 1960 reveal a disproportionate increase in Christian converts, reflecting structural imbalances. The study concludes that Sabah's religious identity is the product of colonial-era negotiations between religious institutions, political structures, and indigenous agencydynamics that continue to shape the region's postcolonial religious landscape."
+    "abstract": "This article examines the historical development of Islamic expansion and the emergence of Muslim converts (mualaf) in Sabah during the British colonial period. It highlights the interplay between Islamic proselytization, Christian missionary efforts, colonial governance, and indigenous belief systems. Islam was first introduced in the 14th century through maritime trade with Brunei, Sulawesi, and Mindanao, followed by gradual conversions supported by Bruneian political influence and intermarriage. However, the 19th-century British administration actively supported Christian missions through legal, institutional, and infrastructural means-including access to education and healthcare-while Islamic propagation faced restrictions and lacked state backing. Using a qualitative approach based on historical document analysis, the study draws on primary sources such as census data, legislative records, and missionary archives. Through thematic analysis, the article identifies distinct religious dissemination patterns, power asymmetries, and socio-political shifts. While Islam grew through local initiatives and figures like Tun Datu Mustapha, Christianity gained rapid ground through colonial endorsement. Comparative demographic trends from 1921 to 1960 reveal a disproportionate increase in Christian converts, reflecting structural imbalances. The study concludes that Sabah's religious identity is the product of colonial-era negotiations between religious institutions, political structures, and indigenous agencydynamics that continue to shape the region's postcolonial religious landscape.",
+    "title_zh_hant": "殖民統治下的信仰競爭：沙巴宗教認同建構中的伊斯蘭擴張、基督教傳教士與穆拉夫（Mualaf）的興起",
+    "title_zh_hans": "殖民统治下的信仰竞争：沙巴宗教认同建构中的伊斯兰扩张、基督教传教士与穆拉夫（Mualaf）的兴起",
+    "summary_en": "This article analyzes the historical interplay between Islamic expansion and Christian missionary activities in colonial Sabah, highlighting how British administrative policies influenced religious demographic shifts. It argues that the contemporary religious identity of the region is a complex product of colonial power asymmetries, institutional support, and indigenous agency.",
+    "summary_zh_hant": "本文探討殖民時期沙巴伊斯蘭教擴張與基督教傳教活動之間的歷史互動，並分析英國殖民政策如何影響當地的宗教人口結構。研究指出，沙巴當代的宗教認同是殖民權力不對稱、制度性支持與本土能動性共同作用的複雜產物。",
+    "summary_zh_hans": "本文探讨殖民时期沙巴伊斯兰教扩张与基督教传教活动之间的历史互动，并分析英国殖民政策如何影响当地的宗教人口结构。研究指出，沙巴当代的宗教认同是殖民权力不对称、制度性支持与本土能动性共同作用的复杂产物。"
   },
   {
     "id": "https://openalex.org/W4410059392",
     "doi": "https://doi.org/10.55324/enrichment.v3i1.332",
     "url": "https://doi.org/10.55324/enrichment.v3i1.332",
-    "oa_url": "https://journalenrichment.com/index.php/jr/article/download/332/314",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Pastoral Theology Relevant for Contemporary Indonesia",
     "authors": [
       "Minta Jernih Ndruru",
@@ -1649,7 +1757,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Pastoral theology plays a crucial role in responding to social and spiritual challenges in Indonesia, particularly in the context of the increasing divorce rate. This article examines the relevance of pastoral theology in addressing family and marriage issues in Indonesia. Although divorce is undesirable, it is a reality that must be pastorally addressed through a holistic and love-based approach. This study explores the various causes of divorce, the pastoral theological perspective on marriage, and relevant pastoral care methods to support families in crisis. The church is expected to actively provide spiritual guidance, counseling, and social support for congregants facing marital challenges. By integrating biblical teachings with a contextual pastoral approach, church ministry can be more effective in strengthening family resilience and fostering a more harmonious community."
+    "abstract": "Pastoral theology plays a crucial role in responding to social and spiritual challenges in Indonesia, particularly in the context of the increasing divorce rate. This article examines the relevance of pastoral theology in addressing family and marriage issues in Indonesia. Although divorce is undesirable, it is a reality that must be pastorally addressed through a holistic and love-based approach. This study explores the various causes of divorce, the pastoral theological perspective on marriage, and relevant pastoral care methods to support families in crisis. The church is expected to actively provide spiritual guidance, counseling, and social support for congregants facing marital challenges. By integrating biblical teachings with a contextual pastoral approach, church ministry can be more effective in strengthening family resilience and fostering a more harmonious community.",
+    "title_zh_hant": "當代印尼語境下的牧養神學",
+    "title_zh_hans": "当代印尼语境下的牧养神学",
+    "summary_en": "This article examines the application of pastoral theology to address the rising divorce rates and marital crises within the Indonesian context. It advocates for a holistic, love-based pastoral approach that integrates biblical teachings with practical counseling to strengthen family resilience.",
+    "summary_zh_hant": "本文探討牧養神學在應對印尼當前離婚率上升及婚姻危機中的重要性。作者主張透過整合聖經教導與實踐諮商，建立一套以愛為基礎的整體性牧養策略，以增強家庭韌性並促進社區和諧。",
+    "summary_zh_hans": "本文探讨牧养神学在应对印尼当前离婚率上升及婚姻危机中的重要性。作者主张透过整合圣经教导与实践咨询，建立一套以爱为基础的整体性牧养策略，以增强家庭韧性并促进社区和谐。"
   },
   {
     "id": "https://openalex.org/W4409956120",
@@ -1672,7 +1785,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "More than 12,000 refugees in Indonesia face a life of uncertainty, as the country is not considered a destination for them. Moreover, Indonesia needs more adequate regulations regarding refugees. In practice, handling refugee issues in Indonesia relies on the United Nations High Commissioner for Refugees (UNHCR) and the International Organization for Migration (IOM). Unfortunately, most refugees cannot return to their home countries, primarily due to ongoing conflicts, with only about 1–1.5% being resettled in third countries. Consequently, they remain in Indonesia for years, even decades, without clear prospects for their future. This paper analyzes the urgency of establishing funding for refugees by civil society, mainly through faith-based organizations (FBOs), viewed through Jacques Derrida's theory. In this research, a socio-legal method was employed, which examines law through the lens of social phenomena. The research team's key findings are as follows: first, the interviewed refugees, having undergone several migrations, find themselves \"stranded\" in Indonesia. Although they feel safe, they lament the lack of a dignified life. Second, the significant role of FBOs is highlighted when the UNHCR and IOM cannot handle refugee issues optimally (Ashutosh & Mountz, 2011). Third, these facts raise the need for regulations concerning donations by civil society, especially FBOs for refugees, to ensure more humane treatment. This aligns with Derrida's perspective on hospitality, which seeks a balance between the extremes of neglect and boundless kindness (unconditional hospitality) towards the presence of foreigners in a country, in this case, refugees in Indonesia."
+    "abstract": "More than 12,000 refugees in Indonesia face a life of uncertainty, as the country is not considered a destination for them. Moreover, Indonesia needs more adequate regulations regarding refugees. In practice, handling refugee issues in Indonesia relies on the United Nations High Commissioner for Refugees (UNHCR) and the International Organization for Migration (IOM). Unfortunately, most refugees cannot return to their home countries, primarily due to ongoing conflicts, with only about 1–1.5% being resettled in third countries. Consequently, they remain in Indonesia for years, even decades, without clear prospects for their future. This paper analyzes the urgency of establishing funding for refugees by civil society, mainly through faith-based organizations (FBOs), viewed through Jacques Derrida's theory. In this research, a socio-legal method was employed, which examines law through the lens of social phenomena. The research team's key findings are as follows: first, the interviewed refugees, having undergone several migrations, find themselves \"stranded\" in Indonesia. Although they feel safe, they lament the lack of a dignified life. Second, the significant role of FBOs is highlighted when the UNHCR and IOM cannot handle refugee issues optimally (Ashutosh & Mountz, 2011). Third, these facts raise the need for regulations concerning donations by civil society, especially FBOs for refugees, to ensure more humane treatment. This aligns with Derrida's perspective on hospitality, which seeks a balance between the extremes of neglect and boundless kindness (unconditional hospitality) towards the presence of foreigners in a country, in this case, refugees in Indonesia.",
+    "title_zh_hant": "印尼宗教組織建立難民資助法規之迫切性",
+    "title_zh_hans": "印尼宗教组织建立难民资助法规之迫切性",
+    "summary_en": "This article examines the legal and ethical necessity for regulating refugee funding provided by faith-based organizations in Indonesia. Utilizing Jacques Derrida’s theory of hospitality, the study argues that formalizing civil society support is essential to bridge the gap left by international agencies and ensure a dignified life for long-term refugees.",
+    "summary_zh_hant": "本文探討印尼宗教組織在難民資助方面建立法規的法律與倫理必要性。研究運用雅克·德希達的款待理論，論證規範民間社會援助對於彌補國際機構資源缺口、保障長期滯留難民之尊嚴生活至關重要。",
+    "summary_zh_hans": "本文探讨印尼宗教组织在难民资助方面建立法规的法律与伦理必要性。研究运用雅克·德希达的款待理论，论证规范民间社会援助对于弥补国际机构资源缺口、保障长期滞留难民之尊严生活至关重要。"
   },
   {
     "id": "https://openalex.org/W7220355479",
@@ -1695,7 +1813,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "The dramatic growth of Christianity in the Global South during the postcolonial era of the mid-20th century has fundamentally transformed perceptions of Western dominance and cultural imperialism in missions. These rapidly emerging Southern churches—whether pre-colonial denominations or newly independent congregations—have themselves begun overseas missionary work. Founded in Beijing in 1917, the True Jesus Church utilized overseas immigrant networks for missionary work as early as the 1920s, pioneering “reverse mission” among non-Western churches. Following the establishment of the “International United General Association,” its global expansion intensified, with non-Chinese believers steadily increasing and gradually shedding its original ethnic Chinese orientation. Discussions on religion and transnational mobility have recently become a focus in religious studies. This paper will review and discuss the True Jesus Church's transnational mobility and missionary processes within this framework, comparing its overseas expansion with that of Taiwanese or other Chinese religious groups."
+    "abstract": "The dramatic growth of Christianity in the Global South during the postcolonial era of the mid-20th century has fundamentally transformed perceptions of Western dominance and cultural imperialism in missions. These rapidly emerging Southern churches—whether pre-colonial denominations or newly independent congregations—have themselves begun overseas missionary work. Founded in Beijing in 1917, the True Jesus Church utilized overseas immigrant networks for missionary work as early as the 1920s, pioneering “reverse mission” among non-Western churches. Following the establishment of the “International United General Association,” its global expansion intensified, with non-Chinese believers steadily increasing and gradually shedding its original ethnic Chinese orientation. Discussions on religion and transnational mobility have recently become a focus in religious studies. This paper will review and discuss the True Jesus Church's transnational mobility and missionary processes within this framework, comparing its overseas expansion with that of Taiwanese or other Chinese religious groups.",
+    "title_zh_hant": "移民與海外宣教：真耶穌教會近期的全球拓展",
+    "title_zh_hans": "移民与海外宣教：真耶稣教会近期的全球拓展",
+    "summary_en": "This article examines the transnational missionary strategies of the True Jesus Church, highlighting its historical use of immigrant networks to pioneer 'reverse mission' models. It further analyzes the church's transition from an ethnic-Chinese institution to a globalized religious body, situating its development within contemporary scholarship on religion and transnational mobility.",
+    "summary_zh_hant": "本文探討真耶穌教會如何運用移民網絡進行跨國宣教，並分析其從華人導向轉型為全球化宗教團體的過程。作者將該教會的海外擴展置於宗教與跨國流動的學術框架下，並與其他華人宗教團體進行比較研究。",
+    "summary_zh_hans": "本文探讨真耶稣教会如何运用移民网络进行跨国宣教，并分析其从华人导向转型为全球化宗教团体的过程。作者将该教会的海外扩展置于宗教与跨国流动的学术框架下，并与其他华人宗教团体进行比较研究。"
   },
   {
     "id": "https://openalex.org/W4414673112",
@@ -1717,7 +1840,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This study explores the role of teachers from diverse religious backgrounds in promoting religious moderation and tolerance in Indonesia, a nation characterized by its multicultural and multi-religious composition. Drawing on qualitative research methods, the study examines how teachers' personal beliefs, professional practices, and educational frameworks contribute to fostering interreligious harmony and peaceful coexistence. The research highlights the importance of religious moderation, particularly in the context of Indonesia's educational system, which emphasizes tolerance as part of national policy. By analyzing the perspectives and strategies employed by Islamic, Christian, Catholic, Hindu, Buddhist, and Confucian educators, the paper identifies key practices and challenges in cultivating inclusivity within classrooms and communities. The findings underscore the critical role of teachers as moral role models and agents of societal change, offering valuable insights for policymakers and practitioners aiming to advance harmony in Indonesia's pluralistic society. This research has significant implications for educational policy and curriculum development, suggesting that integrating structured interfaith dialogue, values-based education, and teacher training programs can further strengthen religious moderation efforts. Additionally, it provides a framework for other multicultural societies seeking to implement effective strategies for fostering tolerance and reducing sectarian divides through education."
+    "abstract": "This study explores the role of teachers from diverse religious backgrounds in promoting religious moderation and tolerance in Indonesia, a nation characterized by its multicultural and multi-religious composition. Drawing on qualitative research methods, the study examines how teachers' personal beliefs, professional practices, and educational frameworks contribute to fostering interreligious harmony and peaceful coexistence. The research highlights the importance of religious moderation, particularly in the context of Indonesia's educational system, which emphasizes tolerance as part of national policy. By analyzing the perspectives and strategies employed by Islamic, Christian, Catholic, Hindu, Buddhist, and Confucian educators, the paper identifies key practices and challenges in cultivating inclusivity within classrooms and communities. The findings underscore the critical role of teachers as moral role models and agents of societal change, offering valuable insights for policymakers and practitioners aiming to advance harmony in Indonesia's pluralistic society. This research has significant implications for educational policy and curriculum development, suggesting that integrating structured interfaith dialogue, values-based education, and teacher training programs can further strengthen religious moderation efforts. Additionally, it provides a framework for other multicultural societies seeking to implement effective strategies for fostering tolerance and reducing sectarian divides through education.",
+    "title_zh_hant": "教師作為宗教中道主義的推動者：以多元文化國家印尼為例的洞察",
+    "title_zh_hans": "教师作为宗教中道主义的推动者：以多元文化国家印尼为例的洞察",
+    "summary_en": "This study examines the pivotal role of educators from diverse religious backgrounds in fostering religious moderation and interfaith harmony within Indonesia's pluralistic educational landscape. By analyzing pedagogical strategies and personal practices, the research underscores how teachers serve as essential agents for promoting tolerance and societal cohesion.",
+    "summary_zh_hant": "本研究探討了印尼多元宗教背景下的教師如何在教育體系中推動宗教中道主義與跨宗教和諧。透過分析教師的教學實踐與個人信念，研究強調了教育工作者作為促進社會包容與和平共處之關鍵推動者的角色。",
+    "summary_zh_hans": "本研究探讨了印尼多元宗教背景下的教师如何在教育体系中推动宗教中道主义与跨宗教和谐。通过分析教师的教学实践与个人信念，研究强调了教育工作者作为促进社会包容与和平共处之关键推动者的角色。"
   },
   {
     "id": "https://openalex.org/W4409600573",
@@ -1737,7 +1865,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "The emergence of colonialism and the Cold War’s relocation of geopolitics had a profound effect not only on high politics but also on the populace on the ground. Vietnamese nationalists and communists utilised Thailand as a major geographic conduit in their anti-French colonialism and anti-American operations. During the Cold War, temples and churches became the political refuge for Overseas Vietnamese (Việt Kiều) and the arena of conflict between the various groups of supporters, namely Hanoi and Saigon supporters. As Thai authorities monitored these Vietnamese activities, religious space became a refuge for overseas Vietnamese who required protection from the Thai government. From the 1950s to the 1970s, the Cold War encompassed more than the proxy conflict between bipolar political ideologies. This was instead a fierce conflict between people on the ground. The Thai government was concerned about the Overseas Vietnamese in northeastern Thailand, who were predominantly perceived as communists and had ties to the anti-colonial struggle. Using Vietnamese and Thai archival sources as well as oral history, this chapter examines the history of the Cold War from below through the transnational lives of the Overseas Vietnamese, particularly the use of religious space as a sphere of the Overseas Vietnamese’ political mobilities."
+    "abstract": "The emergence of colonialism and the Cold War’s relocation of geopolitics had a profound effect not only on high politics but also on the populace on the ground. Vietnamese nationalists and communists utilised Thailand as a major geographic conduit in their anti-French colonialism and anti-American operations. During the Cold War, temples and churches became the political refuge for Overseas Vietnamese (Việt Kiều) and the arena of conflict between the various groups of supporters, namely Hanoi and Saigon supporters. As Thai authorities monitored these Vietnamese activities, religious space became a refuge for overseas Vietnamese who required protection from the Thai government. From the 1950s to the 1970s, the Cold War encompassed more than the proxy conflict between bipolar political ideologies. This was instead a fierce conflict between people on the ground. The Thai government was concerned about the Overseas Vietnamese in northeastern Thailand, who were predominantly perceived as communists and had ties to the anti-colonial struggle. Using Vietnamese and Thai archival sources as well as oral history, this chapter examines the history of the Cold War from below through the transnational lives of the Overseas Vietnamese, particularly the use of religious space as a sphere of the Overseas Vietnamese’ political mobilities.",
+    "title_zh_hant": "寺廟與教會：泰國海外越南人（Việt Kiều）的政治流動性、社會宗教空間與跨國生活",
+    "title_zh_hans": "寺庙与教会：泰国海外越南人（Việt Kiều）的政治流动性、社会宗教空间与跨国生活",
+    "summary_en": "This chapter examines how Overseas Vietnamese in Thailand utilized religious spaces as political refuges and arenas for ideological contestation during the Cold War era. By synthesizing archival research and oral histories, the study highlights the intersection of transnational mobility, state surveillance, and the lived experience of the Vietnamese diaspora.",
+    "summary_zh_hant": "本章探討冷戰時期泰國的海外越南人如何將寺廟與教會作為政治避難所及意識形態鬥爭的場域。透過結合檔案研究與口述歷史，本文揭示了跨國流動性、國家監控與越南僑民日常生活之間的複雜互動。",
+    "summary_zh_hans": "本章探讨冷战时期泰国的海外越南人如何将寺庙与教会作为政治避难所及意识形态斗争的场域。通过结合档案研究与口述历史，本文揭示了跨国流动性、国家监控与越南侨民日常生活之间的复杂互动。"
   },
   {
     "id": "https://openalex.org/W4409267947",
@@ -1757,7 +1890,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "The Philippines’ new religious movements (NRMs) emerged in the context of the rise of the religious nationalism movement and gradually flourished during the martial law period in the 1970s. Compared with traditional Catholicism, the theology of NRMs is more realistic and temporal, therefore creating an inherent demand to become politicized. After the People Power Movement, changes in the social environment, media technology, and electoral system in the Philippines created conditions for NRM groups to participate in politics more extensively and directly. They intervened in the political process through various means, such as bloc voting and running for public positions, with characteristics such as opposition to the Catholic Church, proactive and pragmatic political strategies, grassroots appeals, and a transnational mass base. The participation of NRM groups in politics has impacted the Catholic Church’s transcendental political status, enriched the political ecology dominated by oligarchic families, improved public welfare, and provided new channels for the voice of the grassroots. Overall, the rise of NRMs has not only changed the religious landscape of the Philippines but also profoundly affected its democratization process as an important factor, especially in the coming 2025 election."
+    "abstract": "The Philippines’ new religious movements (NRMs) emerged in the context of the rise of the religious nationalism movement and gradually flourished during the martial law period in the 1970s. Compared with traditional Catholicism, the theology of NRMs is more realistic and temporal, therefore creating an inherent demand to become politicized. After the People Power Movement, changes in the social environment, media technology, and electoral system in the Philippines created conditions for NRM groups to participate in politics more extensively and directly. They intervened in the political process through various means, such as bloc voting and running for public positions, with characteristics such as opposition to the Catholic Church, proactive and pragmatic political strategies, grassroots appeals, and a transnational mass base. The participation of NRM groups in politics has impacted the Catholic Church’s transcendental political status, enriched the political ecology dominated by oligarchic families, improved public welfare, and provided new channels for the voice of the grassroots. Overall, the rise of NRMs has not only changed the religious landscape of the Philippines but also profoundly affected its democratization process as an important factor, especially in the coming 2025 election.",
+    "title_zh_hant": "菲律賓的新興宗教運動：其發展、政治參與及影響",
+    "title_zh_hans": "菲律宾的新兴宗教运动：其发展、政治参与及影响",
+    "summary_en": "This article examines the historical evolution and political integration of new religious movements (NRMs) in the Philippines, tracing their emergence from the martial law era to their contemporary influence on democratic processes. It argues that these movements challenge the traditional hegemony of the Catholic Church by employing pragmatic political strategies and grassroots mobilization to reshape the national political landscape.",
+    "summary_zh_hant": "本文探討菲律賓新興宗教運動的歷史演變及其政治整合，分析其從戒嚴時期至今對民主進程的影響。研究指出，這些運動透過務實的政治策略與基層動員，挑戰了天主教會的傳統霸權，進而重塑了菲律賓的政治生態。",
+    "summary_zh_hans": "本文探讨菲律宾新兴宗教运动的历史演变及其政治整合，分析其从戒严时期至今对民主进程的影响。研究指出，这些运动通过务实的政治策略与基层动员，挑战了天主教会的传统霸权，进而重塑了菲律宾的政治生态。"
   },
   {
     "id": "https://openalex.org/W7146231829",
@@ -1775,7 +1913,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": ""
+    "abstract": "",
+    "title_zh_hant": "東京大學文學部考古學研究室漢籍分類目錄",
+    "title_zh_hans": "东京大学文学部考古学研究室汉籍分类目录",
+    "summary_en": "This work serves as a systematic bibliographic catalog of the Chinese classical collection housed within the Department of Archaeology at the University of Tokyo. It provides a structured inventory of historical texts, facilitating academic research into the intersection of East Asian archaeology and classical studies.",
+    "summary_zh_hant": "本書為東京大學文學部考古學研究室所藏漢籍的系統性分類目錄。該目錄詳細記錄了館藏的古典文獻，為東亞考古學與漢學研究提供了重要的文獻檢索基礎。",
+    "summary_zh_hans": "本书为东京大学文学部考古学研究室所藏汉籍的系统性分类目录。该目录详细记录了馆藏的古典文献，为东亚考古学与汉学研究提供了重要的文献检索基础。"
   },
   {
     "id": "https://openalex.org/W4408767649",
@@ -1800,7 +1943,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This article examines the historical trajectory of Islam in Sabah, Malaysia from the 14th century to its official proclamation as the state religion in 1973, analyzing the key factors that facilitated the Islamization process alongside the challenges encountered. Employing a qualitative methodology, this study utilizes historical analysis and secondary sources, including manuscripts, colonial records, and prior scholarly works on the spread of Islam in Sabah. The findings reveal that Islam's dissemination was primarily driven by maritime trade, diplomatic engagements with the Sultanates of Brunei and Sulu, and the role of converts (mualaf) as intermediaries between Islam and indigenous communities. However, during the British colonial period, Islamic expansion faced significant impediments due to policies favoring Christianization, restrictions on Islamic missionary activities, and the expulsion of Muslim preachers. Following independence, the leadership of Tun Datu Mustapha and the establishment of the United Sabah Islamic Association (USIA) played a pivotal role in consolidating Islamic influence, resulting in an increase in the Muslim population from 38% in 1960 to 51% in 1980. The official designation of Islam as the state religion in 1973 further institutionalized Islamic governance through entities such as the Sabah Islamic Religious Council (MUIS) and the Syariah Court. This study concludes that structured da'wah strategies, effective political leadership, and institutional development were instrumental in ensuring the sustained presence and expansion of Islam in Sabah. By contributing to the historiography of Islam in Malaysia, this article also offers valuable insights into da'wah efforts and the socioreligious identity formation of Sabah's Muslim community."
+    "abstract": "This article examines the historical trajectory of Islam in Sabah, Malaysia from the 14th century to its official proclamation as the state religion in 1973, analyzing the key factors that facilitated the Islamization process alongside the challenges encountered. Employing a qualitative methodology, this study utilizes historical analysis and secondary sources, including manuscripts, colonial records, and prior scholarly works on the spread of Islam in Sabah. The findings reveal that Islam's dissemination was primarily driven by maritime trade, diplomatic engagements with the Sultanates of Brunei and Sulu, and the role of converts (mualaf) as intermediaries between Islam and indigenous communities. However, during the British colonial period, Islamic expansion faced significant impediments due to policies favoring Christianization, restrictions on Islamic missionary activities, and the expulsion of Muslim preachers. Following independence, the leadership of Tun Datu Mustapha and the establishment of the United Sabah Islamic Association (USIA) played a pivotal role in consolidating Islamic influence, resulting in an increase in the Muslim population from 38% in 1960 to 51% in 1980. The official designation of Islam as the state religion in 1973 further institutionalized Islamic governance through entities such as the Sabah Islamic Religious Council (MUIS) and the Syariah Court. This study concludes that structured da'wah strategies, effective political leadership, and institutional development were instrumental in ensuring the sustained presence and expansion of Islam in Sabah. By contributing to the historiography of Islam in Malaysia, this article also offers valuable insights into da'wah efforts and the socioreligious identity formation of Sabah's Muslim community.",
+    "title_zh_hant": "馬來西亞沙巴伊斯蘭教與歸信者的歷史發展：從14世紀至伊斯蘭教被定為國教",
+    "title_zh_hans": "马来西亚沙巴伊斯兰教与归信者的历史发展：从14世纪至伊斯兰教被定为国教",
+    "summary_en": "This article examines the historical evolution of Islam in Sabah from the 14th century through its 1973 designation as the state religion, highlighting the roles of maritime trade and indigenous converts. It further analyzes how political leadership and institutional frameworks, such as the United Sabah Islamic Association, facilitated the consolidation of Islamic identity amidst colonial-era challenges.",
+    "summary_zh_hant": "本文探討了沙巴伊斯蘭教從14世紀至1973年被定為國教的歷史演變，重點分析了海上貿易與歸信者在傳播過程中的關鍵作用。研究指出，透過政治領導與如沙巴伊斯蘭教聯合會等制度性框架的建立，伊斯蘭教在後殖民時期得以鞏固並擴展其社會影響力。",
+    "summary_zh_hans": "本文探讨了沙巴伊斯兰教从14世纪至1973年被定为国教的历史演变，重点分析了海上贸易与归信者在传播过程中的关键作用。研究指出，通过政治领导与如沙巴伊斯兰教联合会等制度性框架的建立，伊斯兰教在后殖民时期得以巩固并扩展其社会影响力。"
   },
   {
     "id": "https://openalex.org/W7208675660",
@@ -2794,16 +2942,16 @@
   {
     "id": "https://openalex.org/W3045454352",
     "doi": "",
-    "url": "http://usir.salford.ac.uk/id/eprint/57292/1/FINAL%20Thesis%20%28YPS%29.pdf",
-    "oa_url": "http://usir.salford.ac.uk/id/eprint/57292/1/FINAL%20Thesis%20%28YPS%29.pdf",
-    "is_oa": true,
+    "url": "https://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.813824",
+    "oa_url": "",
+    "is_oa": false,
     "title": "New media and civil society : a study of Native Customary Rights (NCR) Land and Community-based Organisations (CBOs) in Sarawak, Malaysia",
     "authors": [
       "PS Yap"
     ],
     "year": 2020,
     "publication_date": "2020-06-06",
-    "venue": "University of Salford Institutional Repository (University of Salford)",
+    "venue": "",
     "work_type": "dissertation",
     "regions": [
       "regional"
@@ -2875,9 +3023,9 @@
   {
     "id": "https://openalex.org/W3008864560",
     "doi": "https://doi.org/10.7488/era/121",
-    "url": "https://doi.org/10.7488/era/121",
-    "oa_url": "",
-    "is_oa": false,
+    "url": "https://hdl.handle.net/1842/36819",
+    "oa_url": "https://hdl.handle.net/1842/36819",
+    "is_oa": true,
     "title": "Order from chaos: agonism and salvation among Khmer Evangelical Christians in Phnom Penh, Cambodia",
     "authors": [
       "Quentin Adam Marshall"
@@ -2983,7 +3131,7 @@
     "id": "https://openalex.org/W3169440224",
     "doi": "https://doi.org/10.32657/10356/140128",
     "url": "https://doi.org/10.32657/10356/140128",
-    "oa_url": "https://dr.ntu.edu.sg/bitstream/10356/140128/2/PhD%20thesis%20by%20Wang%20Zhitian%20-%20final.pdf",
+    "oa_url": "https://doi.org/10.32657/10356/140128",
     "is_oa": true,
     "title": "中晚唐詩歌“學問化”研究 ：從類書與“類”的觀念切入= The “erudite” tendency in Middle and Late Tang poetry (760s-870s CE) : from the perspectives of category-books (Leishu) and the concept of \"category\"",
     "authors": [
@@ -3323,7 +3471,7 @@
     "id": "https://openalex.org/W2775956060",
     "doi": "https://doi.org/10.32657/10356/73054",
     "url": "https://doi.org/10.32657/10356/73054",
-    "oa_url": "https://dr.ntu.edu.sg/bitstream/10356/73054/1/%e7%be%85%e6%a8%82%e7%84%b6-%e9%81%94%e5%bf%97%e9%80%9a%e6%ac%b2%ef%bc%8d%ef%bc%8d%e6%9c%9d%e9%ae%ae%e6%bc%a2%e8%aa%9e%e8%ad%af%e5%ae%98%e8%88%87%e5%8d%81%e4%b8%83%e8%87%b3%e5%8d%81%e4%b9%9d%e4%b8%96%e7%b4%80%e7%9a%84%e4%b8%ad%e6%9c%9d%e9%97%9c%e4%bf%82.pdf",
+    "oa_url": "https://doi.org/10.32657/10356/73054",
     "is_oa": true,
     "title": "達志通欲 ： 朝鮮漢語譯官與十七至十九世紀的中朝關係 = Communicating likings and needs : Chinese interpreters of Chosŏn and Sino-Chosŏn relations",
     "authors": [
