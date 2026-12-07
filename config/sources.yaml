@@ -7,8 +7,8 @@ settings:
   max_ai_summaries_per_run: 25
   ai_sleep_seconds: 4.5
   gemini_models:
-    - "gemini-3.5-flash"
     - "gemini-3.1-flash-lite"
+    - "gemini-3.5-flash"
     - "gemini-flash-latest"
     - "gemini-flash-lite-latest"
 
