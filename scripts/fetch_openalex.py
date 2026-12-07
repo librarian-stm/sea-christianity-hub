@@ -275,7 +275,9 @@ def list_available_models(api_key: str) -> list[str]:
             f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}",
             timeout=15,
         )
-        resp.raise_for_status()
+        if resp.status_code >= 400:
+            print(f"[WARN] Models endpoint HTTP {resp.status_code}: {resp.text[:300]}")
+            return []
         models = []
         for m in (resp.json().get("models") or []):
             name = (m.get("name") or "").replace("models/", "").strip()
@@ -286,6 +288,19 @@ def list_available_models(api_key: str) -> list[str]:
     except Exception as exc:
         print(f"[WARN] Could not query Gemini models list: {exc}")
         return []
+
+
+def resolve_working_models(configured_models: list[str], available_models: list[str]) -> list[str]:
+    if not available_models:
+        return configured_models
+    matched = [m for m in configured_models if m in available_models]
+    if matched:
+        return matched
+    preferred = [
+        m for m in available_models
+        if "gemini" in m and ("flash" in m or "pro" in m) and "embedding" not in m and "vision" not in m
+    ]
+    return preferred[:3] if preferred else available_models[:3]
 
 
 def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[dict | None, bool]:
@@ -315,7 +330,7 @@ def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[d
 
     saw_429 = False
     for model in models:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/){model}:generateContent?key={api_key}"
         try:
             resp = requests.post(url, json=payload, timeout=45)
         except Exception as exc:
@@ -362,71 +377,4 @@ def main() -> None:
     for item in fetched:
         wid = item["id"]
         d = normalize_doi(item.get("doi") or wid)
-        target_id = wid if wid in merged_by_id else doi_to_id.get(d, wid)
-
-        if target_id in merged_by_id:
-            old = merged_by_id[target_id]
-            for keep_key in ("title_zh_hant", "title_zh_hans", "summary_en", "summary_zh_hant", "summary_zh_hans"):
-                if old.get(keep_key) and not item.get(keep_key):
-                    item[keep_key] = old[keep_key]
-            # 保留原有已翻譯內容，若新抓到更完整摘要可一併更新
-            for keep_key in ("title_zh_hant", "title_zh_hans", "summary_en", "summary_zh_hant", "summary_zh_hans"):
-                if old.get(keep_key):
-                    item[keep_key] = old[keep_key]
-            if target_id != wid:
-                del merged_by_id[target_id]
-        merged_by_id[wid] = item
-        if d:
-            doi_to_id[d] = wid
-
-    papers = sorted(
-        merged_by_id.values(),
-        key=lambda p: (p.get("publication_date") or "", p.get("year") or 0),
-        reverse=True,
-    )
-    max_store = int(settings.get("max_papers_store", 1500))
-    if max_store > 0:
-        papers = papers[:max_store]
-
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    max_ai = int(settings.get("max_ai_summaries_per_run", 25))
-    sleep_sec = float(settings.get("ai_sleep_seconds", 3.5))
-    models = settings.get("gemini_models", ["gemini-2.5-flash", "gemini-2.0-flash"])
-
-    if not api_key:
-        print("[INFO] GEMINI_API_KEY not set; skipping AI summarization.")
-    else:
-        available_models = list_available_models(api_key)
-        if available_models:
-            print(f"[INFO] Available Gemini models: {available_models}")
-
-        ai_count = 0
-        for p in papers:
-            if ai_count >= max_ai:
-                break
-            if p.get("summary_zh_hant") and p.get("summary_zh_hans"):
-                continue
-
-            print(f"[AI {ai_count + 1}/{max_ai}] Summarizing: {p['title'][:75]}")
-            result, hit_limit = generate_ai_summary(p, api_key, models)
-            if result:
-                p["title_zh_hant"] = result.get("title_zh_hant", "").strip()
-                p["title_zh_hans"] = result.get("title_zh_hans", "").strip()
-                p["summary_en"] = result.get("summary_en", "").strip()
-                p["summary_zh_hant"] = result.get("summary_zh_hant", "").strip()
-                p["summary_zh_hans"] = result.get("summary_zh_hans", "").strip()
-                ai_count += 1
-                time.sleep(sleep_sec)
-            elif hit_limit:
-                print("[WARN] Stopping AI summarization early to avoid 429; progress preserved.")
-                break
-
-    DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
-    with DATA_PATH.open("w", encoding="utf-8") as f:
-        json.dump(papers, f, ensure_ascii=False, indent=2)
-
-    print(f"[DONE] Saved {len(papers)} papers at {datetime.now(timezone.utc).isoformat()}")
-
-
-if __name__ == "__main__":
-    main()
+        target_id
