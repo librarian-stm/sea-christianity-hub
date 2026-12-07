@@ -37,7 +37,14 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add data/papers.json config/sources.yaml config/featured_books.yaml
-          git diff --staged --quiet || (git commit -m "chore: update papers.json, sources, and featured books" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update papers.json, sources, and featured books"
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push origin main && break
+              echo "Push attempt $i failed, retrying..."
+              sleep 2
+            done
+          fi
 
       - name: Fetch missing book covers
         run: python scripts/fetch_covers.py
