@@ -342,7 +342,7 @@ def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[d
             print(f"[WARN] Rate limited (429) on {model}; trying next model.")
             continue
         if resp.status_code == 404:
-            print(f"[WARN] Model {model} not found (404); trying next model.")
+            print(f"[WARN] Model {model} not found (404): {resp.text[:250]}")
             continue
         if resp.status_code >= 400:
             print(f"[WARN] Gemini HTTP {resp.status_code} on {model}: {resp.text[:200]}")
@@ -359,7 +359,6 @@ def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[d
             return None, saw_429
 
     return None, saw_429
-
 
 def main() -> None:
     config = load_yaml(CONFIG_PATH)
