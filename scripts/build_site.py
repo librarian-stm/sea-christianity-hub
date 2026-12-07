@@ -232,7 +232,8 @@ def merge_curated_links(config: dict, curated_path: Path) -> dict:
         if action == "停用舊資料":
             target_list[:] = [x for x in target_list if not is_match(x)]
             continue
-       if target_kind == "institution":
+
+        if target_kind == "institution":
             entry = {
                 "region_tag": (item.get("country") or item.get("region_tag") or "SEA").strip(),
                 "url": (item.get("url") or item.get("opac") or "#").strip(),
@@ -267,7 +268,7 @@ def merge_curated_links(config: dict, curated_path: Path) -> dict:
                     replaced = True
             if not replaced:
                 target_list.append(entry)
-        else:  # 新增
+        else:
             target_list.append(entry)
 
     return merged_cfg
