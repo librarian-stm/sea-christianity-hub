@@ -714,8 +714,8 @@
     "id": "https://openalex.org/W7237238039",
     "doi": "https://doi.org/10.1017/s0010417526100796",
     "url": "https://doi.org/10.1017/s0010417526100796",
-    "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9E4C55AE30A6B7F6821EC3E021B45DB8/S0010417526100796a.pdf/div-class-title-localizing-twelver-shi-i-clerical-authority-in-east-and-west-africa-contrasting-prophetic-and-academic-genealogies-div.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Localizing Twelver Shi‘i Clerical Authority in East and West Africa: Contrasting Prophetic and Academic Genealogies",
     "authors": [
       "Mara A. Leichtman"
@@ -2330,8 +2330,8 @@
     "id": "https://openalex.org/W7214660473",
     "doi": "https://doi.org/10.1017/s0018246x26102015",
     "url": "https://doi.org/10.1017/s0018246x26102015",
-    "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F108626EFFDC9D71D2DB962612D150D4/S0018246X26102015a.pdf/div-class-title-beliefs-and-moral-order-in-the-sisal-plantations-of-tanga-tanzania-1920s-1960s-div.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Beliefs and Moral Order in the Sisal Plantations of Tanga, Tanzania, 1920s–1960s",
     "authors": [
       "Manka Mtoi"
@@ -2661,8 +2661,8 @@
     "id": "https://openalex.org/W7213283468",
     "doi": "https://doi.org/10.1017/trn.2026.10026",
     "url": "https://doi.org/10.1017/trn.2026.10026",
-    "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9E8D2CDAA867CB1C563A74A879F17C03/S2051364X2610026Xa.pdf/div-class-title-mediatised-agricultural-technoenvironments-in-indonesia-reimagining-embodied-knowledge-and-practice-in-technological-environments-div.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Mediatised Agricultural TechnoEnvironments in Indonesia. Reimagining Embodied Knowledge and Practice in Technological Environments",
     "authors": [
       "Patrick Keilbart"
@@ -4347,9 +4347,9 @@
   {
     "id": "https://openalex.org/W7167611752",
     "doi": "https://doi.org/10.7488/era/7389",
-    "url": "https://era.ed.ac.uk/handle/1842/44875",
-    "oa_url": "https://era.ed.ac.uk/bitstreams/f0b00d8b-3b32-4a4a-993f-052d44988527/download",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/7389",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Freedom’s pilgrims: ethical schooling at the Korean crossroads",
     "authors": [
       "신예진"
@@ -6156,8 +6156,8 @@
     "id": "https://openalex.org/W7167392424",
     "doi": "",
     "url": "https://hdl.handle.net/10125/113507",
-    "oa_url": "https://scholarspace.manoa.hawaii.edu/bitstreams/f1bf1ee7-cdab-4208-89c6-0312f824f216/download",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Conversion and power at the “ends of the earth”: Islam, Christianity, and localization in Southeast Asia’s eastern archipelago, 1450–1620",
     "authors": [
       "Benjamin Locke Moseley"
@@ -10900,8 +10900,8 @@
     "id": "https://openalex.org/W7111918313",
     "doi": "",
     "url": "https://nrs.harvard.edu/URN-3:HUL.INSTREPOS:37378468",
-    "oa_url": "https://dash.harvard.edu/bitstreams/889be2e6-98aa-4b11-9024-a692dfc05bfb/download",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Ministers, Martyrs, and Mystics: Religious Antiwar Activists in the Vietnam Era",
     "authors": [
       "Caughey, Sarah M"
@@ -14704,9 +14704,9 @@
   {
     "id": "https://openalex.org/W3008864560",
     "doi": "https://doi.org/10.7488/era/121",
-    "url": "https://hdl.handle.net/1842/36819",
-    "oa_url": "https://hdl.handle.net/1842/36819",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/121",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Order from chaos: agonism and salvation among Khmer Evangelical Christians in Phnom Penh, Cambodia",
     "authors": [
       "Quentin Adam Marshall"
@@ -14724,9 +14724,9 @@
   {
     "id": "https://openalex.org/W3003340783",
     "doi": "https://doi.org/10.7488/era/18",
-    "url": "https://hdl.handle.net/1842/36711",
-    "oa_url": "https://hdl.handle.net/1842/36711",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/18",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Toward a Chinese American evangelical theology: the promise of neo-Calvinism",
     "authors": [
       "Andrew Ong"
