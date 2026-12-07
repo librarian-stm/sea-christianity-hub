@@ -32,6 +32,14 @@ def load_existing_papers(path: Path) -> dict[str, dict]:
     return {}
 
 
+def normalize_doi(raw_doi: str | None) -> str:
+    if not raw_doi:
+        return ""
+    doi = str(raw_doi).strip().lower()
+    doi = re.sub(r"^https?://(dx\.)?doi\.org/", "", doi)
+    return doi.strip()
+
+
 def reconstruct_abstract(inv_idx: dict | None) -> str:
     if not inv_idx or not isinstance(inv_idx, dict):
         return ""
@@ -59,7 +67,7 @@ def normalize_work_type(raw_type: str | None) -> str:
 
 
 def matches_any(text: str, keywords: list[str]) -> bool:
-    for kw in keywords:
+    for kw in keywords or []:
         kw_l = str(kw).lower().strip()
         if not kw_l:
             continue
@@ -96,7 +104,6 @@ def build_query_list(config: dict, default_per_page: int) -> list[dict]:
                 "require_relevance": bool(q.get("require_relevance", True)),
             })
 
-    # 若 sources.yaml 設有 book_queries，獨立補強專書、書章與博碩士論文
     for bq in config.get("book_queries", []) or []:
         if isinstance(bq, dict) and bq.get("search"):
             query_items.append({
@@ -108,7 +115,6 @@ def build_query_list(config: dict, default_per_page: int) -> list[dict]:
                 "require_relevance": bool(bq.get("require_relevance", True)),
             })
 
-    # 若 sources.yaml 設有 journal_queries，支援指定 source_id（如 S12345678）或期刊名稱抓取
     for jq in config.get("journal_queries", []) or []:
         if isinstance(jq, dict) and (jq.get("source_id") or jq.get("search")):
             query_items.append({
@@ -134,6 +140,7 @@ def fetch_works(config: dict) -> list[dict]:
     rel_cfg = config.get("relevance", {})
     chr_kws = rel_cfg.get("christianity_keywords", [])
     sea_kws = rel_cfg.get("sea_keywords", [])
+    sea_in_title_venue_only = bool(rel_cfg.get("sea_in_title_venue_only", False))
     region_rules = config.get("regions", {})
     topic_rules = config.get("topics", {})
 
@@ -199,9 +206,12 @@ def fetch_works(config: dict) -> list[dict]:
                 source = primary_loc.get("source") or {}
                 venue = (source.get("display_name") or "").strip()
 
+                title_venue_text = f"{title} {venue}".lower()
                 combined_text = f"{title} {abstract} {venue}".lower()
+                sea_target_text = title_venue_text if sea_in_title_venue_only else combined_text
+
                 if require_rel and chr_kws and sea_kws:
-                    if not (matches_any(combined_text, chr_kws) and matches_any(combined_text, sea_kws)):
+                    if not (matches_any(combined_text, chr_kws) and matches_any(sea_target_text, sea_kws)):
                         continue
 
                 authors = []
@@ -259,6 +269,25 @@ def parse_json_response(text: str) -> dict | None:
         return None
 
 
+def list_available_models(api_key: str) -> list[str]:
+    try:
+        resp = requests.get(
+            f"[https://generativelanguage.googleapis.com/v1beta/models?key=](https://generativelanguage.googleapis.com/v1beta/models?key=){api_key}",
+            timeout=15,
+        )
+        resp.raise_for_status()
+        models = []
+        for m in (resp.json().get("models") or []):
+            name = (m.get("name") or "").replace("models/", "").strip()
+            methods = m.get("supportedGenerationMethods") or []
+            if name and "generateContent" in methods:
+                models.append(name)
+        return models
+    except Exception as exc:
+        print(f"[WARN] Could not query Gemini models list: {exc}")
+        return []
+
+
 def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[dict | None, bool]:
     """回傳 (結果 dict 或 None, 是否遇到限流而應中止本輪)"""
     prompt = (
@@ -284,8 +313,9 @@ def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[d
         },
     }
 
+    saw_429 = False
     for model in models:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        url = f"[https://generativelanguage.googleapis.com/v1beta/models/](https://generativelanguage.googleapis.com/v1beta/models/){model}:generateContent?key={api_key}"
         try:
             resp = requests.post(url, json=payload, timeout=45)
         except Exception as exc:
@@ -293,14 +323,15 @@ def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[d
             continue
 
         if resp.status_code == 429:
-            print(f"[WARN] Rate limited (429) on {model}; trying fallback or stopping AI batch.")
+            saw_429 = True
+            print(f"[WARN] Rate limited (429) on {model}; trying next model.")
             continue
         if resp.status_code == 404:
             print(f"[WARN] Model {model} not found (404); trying next model.")
             continue
         if resp.status_code >= 400:
             print(f"[WARN] Gemini HTTP {resp.status_code} on {model}: {resp.text[:200]}")
-            return None, False
+            return None, saw_429
 
         try:
             body = resp.json()
@@ -310,9 +341,9 @@ def generate_ai_summary(paper: dict, api_key: str, models: list[str]) -> tuple[d
                 return parsed, False
         except Exception as exc:
             print(f"[WARN] Failed to parse Gemini response from {model}: {exc}")
-            return None, False
+            return None, saw_429
 
-    return None, True
+    return None, saw_429
 
 
 def main() -> None:
@@ -321,18 +352,35 @@ def main() -> None:
     existing = load_existing_papers(DATA_PATH)
     fetched = fetch_works(config)
 
-    merged: dict[str, dict] = dict(existing)
+    merged_by_id: dict[str, dict] = dict(existing)
+    doi_to_id: dict[str, str] = {}
+    for k, v in merged_by_id.items():
+        d = normalize_doi(v.get("doi") or v.get("id"))
+        if d and d not in doi_to_id:
+            doi_to_id[d] = k
+
     for item in fetched:
         wid = item["id"]
-        if wid in merged:
-            old = merged[wid]
+        d = normalize_doi(item.get("doi") or wid)
+        target_id = wid if wid in merged_by_id else doi_to_id.get(d, wid)
+
+        if target_id in merged_by_id:
+            old = merged_by_id[target_id]
+            for keep_key in ("title_zh_hant", "title_zh_hans", "summary_en", "summary_zh_hant", "summary_zh_hans"):
+                if old.get(keep_key) and not item.get(keep_key):
+                    item[keep_key] = old[keep_key]
+            # 保留原有已翻譯內容，若新抓到更完整摘要可一併更新
             for keep_key in ("title_zh_hant", "title_zh_hans", "summary_en", "summary_zh_hant", "summary_zh_hans"):
                 if old.get(keep_key):
                     item[keep_key] = old[keep_key]
-        merged[wid] = item
+            if target_id != wid:
+                del merged_by_id[target_id]
+        merged_by_id[wid] = item
+        if d:
+            doi_to_id[d] = wid
 
     papers = sorted(
-        merged.values(),
+        merged_by_id.values(),
         key=lambda p: (p.get("publication_date") or "", p.get("year") or 0),
         reverse=True,
     )
@@ -348,6 +396,10 @@ def main() -> None:
     if not api_key:
         print("[INFO] GEMINI_API_KEY not set; skipping AI summarization.")
     else:
+        available_models = list_available_models(api_key)
+        if available_models:
+            print(f"[INFO] Available Gemini models: {available_models}")
+
         ai_count = 0
         for p in papers:
             if ai_count >= max_ai:
