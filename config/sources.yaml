@@ -54,10 +54,12 @@ queries:
     search: '基督教 教會 神學 東南亞 馬來西亞 新加坡 印尼'
     types: "article|book|book-chapter|dissertation"
     per_page: 60
+    require_relevance: false
   - name: "Chinese Diaspora & Nanyang Church (華人教會與南洋宣教)"
     search: '華人教會 南洋 宣教 馬來西亞 新加坡 砂拉越 沙巴'
     types: "article|book|book-chapter|dissertation"
     per_page: 60
+    require_relevance: false
 
 relevance:
   sea_in_title_venue_only: true
