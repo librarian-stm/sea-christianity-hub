@@ -36,8 +36,8 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add data/papers.json config/sources.yaml
-          git diff --staged --quiet || (git commit -m "chore: update papers.json and repair links" && git push)
+          git add data/papers.json config/sources.yaml config/featured_books.yaml
+          git diff --staged --quiet || (git commit -m "chore: update papers.json, sources, and featured books" && git push)
 
       - name: Fetch missing book covers
         run: python scripts/fetch_covers.py
