@@ -3317,8 +3317,8 @@
     "id": "https://openalex.org/W7214509124",
     "doi": "",
     "url": "https://hdl.handle.net/11693/119726",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://repository.bilkent.edu.tr/bitstreams/fb2a6366-6ebc-4146-9ecc-0671c966d8f3/download",
+    "is_oa": true,
     "title": "Dini otoriteyi müzakere etmek: Türkiye'de Diyanet, İslamcılık ve resmi İslam'ın sınırları, 1960-1980",
     "authors": [
       "İsmail Yazıcı"
@@ -4347,9 +4347,9 @@
   {
     "id": "https://openalex.org/W7167611752",
     "doi": "https://doi.org/10.7488/era/7389",
-    "url": "https://era.ed.ac.uk/handle/1842/44875",
-    "oa_url": "https://era.ed.ac.uk/bitstreams/f0b00d8b-3b32-4a4a-993f-052d44988527/download",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/7389",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Freedom’s pilgrims: ethical schooling at the Korean crossroads",
     "authors": [
       "신예진"
@@ -6156,8 +6156,8 @@
     "id": "https://openalex.org/W7167392424",
     "doi": "",
     "url": "https://hdl.handle.net/10125/113507",
-    "oa_url": "https://scholarspace.manoa.hawaii.edu/bitstreams/f1bf1ee7-cdab-4208-89c6-0312f824f216/download",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Conversion and power at the “ends of the earth”: Islam, Christianity, and localization in Southeast Asia’s eastern archipelago, 1450–1620",
     "authors": [
       "Benjamin Locke Moseley"
@@ -9114,8 +9114,8 @@
     "id": "https://openalex.org/W7134122165",
     "doi": "",
     "url": "https://repositorio.uca.edu.ar/handle/123456789/21115",
-    "oa_url": "https://repositorio.uca.edu.ar/bitstream/123456789/21115/1/Diplomacia_Papa%20Benedicto_Papas.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "La diplomacia silenciosa del Papa Benedicto XVI: logros papales no reconocidos",
     "authors": [
       "Victor Gaetan"
@@ -10304,8 +10304,8 @@
     "id": "https://openalex.org/W4400550441",
     "doi": "https://doi.org/10.47191/ijcsrr/v7-i7-32",
     "url": "https://doi.org/10.47191/ijcsrr/v7-i7-32",
-    "oa_url": "https://ijcsrr.org/wp-content/uploads/2024/06/32-1107-2024.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Religious and Cultural Diversity in Indonesia: Dynamics of Acceptance and Conflict in a Multidimensional Perspective",
     "authors": [
       "Thita Moralitha Mazya",
@@ -11919,8 +11919,8 @@
     "id": "https://openalex.org/W4362475113",
     "doi": "https://doi.org/10.47191/ijsshr/v6-i3-73",
     "url": "https://doi.org/10.47191/ijsshr/v6-i3-73",
-    "oa_url": "https://ijsshr.in/v6i3/Doc/73.pdf",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Interreligious Relations in Several Regions in Indonesia",
     "authors": [
       "Muhammad Ikhsan Tanggok"
@@ -13011,8 +13011,8 @@
     "id": "https://openalex.org/W7113772018",
     "doi": "",
     "url": "http://hdl.handle.net/10362/148117",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://run.unl.pt/bitstreams/67c74970-e7b2-4f6a-a4fd-0f8eb4ea5b5c/download",
+    "is_oa": true,
     "title": "Arts and the European Maritime Expansion (16th and 17th centuries)",
     "authors": [
       "Campos, Alexandra Curvelo da Silva"
@@ -14704,9 +14704,9 @@
   {
     "id": "https://openalex.org/W3008864560",
     "doi": "https://doi.org/10.7488/era/121",
-    "url": "https://hdl.handle.net/1842/36819",
-    "oa_url": "https://hdl.handle.net/1842/36819",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/121",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Order from chaos: agonism and salvation among Khmer Evangelical Christians in Phnom Penh, Cambodia",
     "authors": [
       "Quentin Adam Marshall"
@@ -14724,9 +14724,9 @@
   {
     "id": "https://openalex.org/W3003340783",
     "doi": "https://doi.org/10.7488/era/18",
-    "url": "https://hdl.handle.net/1842/36711",
-    "oa_url": "https://hdl.handle.net/1842/36711",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/18",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Toward a Chinese American evangelical theology: the promise of neo-Calvinism",
     "authors": [
       "Andrew Ong"
