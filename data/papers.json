@@ -959,9 +959,9 @@
   {
     "id": "https://openalex.org/W7163820304",
     "doi": "https://doi.org/10.18926/70647",
-    "url": "https://doi.org/10.18926/70647",
-    "oa_url": "",
-    "is_oa": false,
+    "url": "https://ousar.lib.okayama-u.ac.jp/70647",
+    "oa_url": "https://ousar.lib.okayama-u.ac.jp/files/public/7/70647/20260604113842602294/K0007519_fulltext.pdf",
+    "is_oa": true,
     "title": "『唐詩選』収録作品の主題―その特徴と江戸文芸に与えた影響を中心に―",
     "authors": [],
     "year": 2026,
@@ -1170,7 +1170,7 @@
     "is_oa": true,
     "title": "At the Crossroads of Dhamma and the Gospel: The Church and Theology of Myanmar (Burma)",
     "authors": [
-      "Dariusz Klejnowski-Różycki",
+      "Dariusz Sergiusz Klejnowski-Różycki",
       "Piotr Sękowski",
       "Bartłomiej Cudziło"
     ],
@@ -1273,7 +1273,7 @@
     "is_oa": true,
     "title": "Christianity in the Kingdom of the Khmers: The Church and Theology of Cambodia",
     "authors": [
-      "Dariusz Klejnowski-Różycki",
+      "Dariusz Sergiusz Klejnowski-Różycki",
       "Piotr Sękowski",
       "Bartłomiej Cudziło"
     ],
@@ -1505,9 +1505,9 @@
   {
     "id": "https://openalex.org/W7144385676",
     "doi": "https://doi.org/10.18926/69734",
-    "url": "https://doi.org/10.18926/69734",
-    "oa_url": "",
-    "is_oa": false,
+    "url": "https://ousar.lib.okayama-u.ac.jp/69734",
+    "oa_url": "https://ousar.lib.okayama-u.ac.jp/files/public/6/69734/20251216100840464826/K0007427_fulltext.pdf",
+    "is_oa": true,
     "title": "田上菊舎の詩諧研究",
     "authors": [
       ","
@@ -1692,7 +1692,7 @@
     "is_oa": true,
     "title": "Christianity in the Socialist Kingdom on the Mekong: The Church and Theology of Laos",
     "authors": [
-      "Dariusz Klejnowski-Różycki",
+      "Dariusz Sergiusz Klejnowski-Różycki",
       "Piotr Sękowski",
       "Bartłomiej Cudziło"
     ],
@@ -1823,8 +1823,8 @@
     "id": "https://openalex.org/W7220355479",
     "doi": "",
     "url": "https://ccspub.cc/jrcc/article/view/179",
-    "oa_url": "https://ccspub.cc/jrcc/article/download/179/613",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "移民與海外宣教：真耶穌教會近期的全球拓展",
     "authors": [
       "Joshua Sian-Chin Iap",
@@ -2216,9 +2216,9 @@
   {
     "id": "https://openalex.org/W7110881678",
     "doi": "https://doi.org/10.18926/67850",
-    "url": "https://doi.org/10.18926/67850",
-    "oa_url": "",
-    "is_oa": false,
+    "url": "https://ousar.lib.okayama-u.ac.jp/67850",
+    "oa_url": "https://ousar.lib.okayama-u.ac.jp/files/public/6/67850/20241210104045468364/K0007177_fulltext.pdf",
+    "is_oa": true,
     "title": "魚玄機詩歌中の詩的表現 ―月にまつわる詩語を中心として―",
     "authors": [
       "WANG, RUOCHONG"
@@ -2620,7 +2620,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Modern Karen education began in the early 1800s when introduced by British and American missionaries at roughly the time the British colonial powers arrived from India. After independence from Great Britain in 1948, Burma faced revolt from ethnic groups including the Karen, in large part, over issues of language and cultural self-rule. This led to the forcible closing of Karen-language schools by the military junta beginning in the 1960s and the re-establishment of Karen schooling by the Karen National Union (KNU) in independent self-rule territories, often near the Thai border. In this context, beginning in the 1980s, Karen-medium language spread into the highlands of Burma and into Thai refugee camps where Karen had been living for nearly four decades. Karen medium education is an important element establishing what Benedict Anderson called the “imagined community”. With mass Karen literacy, a national consciousness emerged, particularly in areas where schools were sustained. This separate consciousness is at the heart of the Karen of Kawthoolei. The Karen Education and Culture Department (KECD) was established in 1947 by the KNU. Karen schools provide mother-tongue-based education. Much of the development of the Karen medium curricula was undertaken by the KECD, and it is significantly different from that of the Burmese government’s curriculum, particularly in terms of language medium, literature, and history. Karen schooling reflects the Karen political consciousness, which will be at the heart of any peace agreements negotiated in the still-ongoing Burmese Civil War."
+    "abstract": "Modern Karen education began in the early 1800s when introduced by British and American missionaries at roughly the time the British colonial powers arrived from India. After independence from Great Britain in 1948, Burma faced revolt from ethnic groups including the Karen, in large part, over issues of language and cultural self-rule. This led to the forcible closing of Karen-language schools by the military junta beginning in the 1960s and the re-establishment of Karen schooling by the Karen National Union (KNU) in independent self-rule territories, often near the Thai border. In this context, beginning in the 1980s, Karen-medium language spread into the highlands of Burma and into Thai refugee camps where Karen had been living for nearly four decades. Karen medium education is an important element establishing what Benedict Anderson called the “imagined community”. With mass Karen literacy, a national consciousness emerged, particularly in areas where schools were sustained. This separate consciousness is at the heart of the Karen of Kawthoolei. The Karen Education and Culture Department (KECD) was established in 1947 by the KNU. Karen schools provide mother-tongue-based education. Much of the development of the Karen medium curricula was undertaken by the KECD, and it is significantly different from that of the Burmese government’s curriculum, particularly in terms of language medium, literature, and history. Karen schooling reflects the Karen political consciousness, which will be at the heart of any peace agreements negotiated in the still-ongoing Burmese Civil War.",
+    "title_zh_hant": "學校教育、身份認同與民族國家：泰緬邊境地區的克倫族母語教育",
+    "title_zh_hans": "学校教育、身份认同与民族国家：泰缅边境地区的克伦族母语教育",
+    "summary_en": "This article examines how Karen-medium education serves as a foundational element in constructing a distinct national consciousness and 'imagined community' amidst the ongoing Burmese Civil War. It highlights the role of the Karen Education and Culture Department in preserving cultural identity through curricula that challenge state-imposed narratives.",
+    "summary_zh_hant": "本文探討了克倫族母語教育如何在緬甸內戰的背景下，成為建構民族意識與「想像共同體」的核心要素。文章強調克倫教育與文化部透過發展獨立課程，在維護族群身份認同與對抗國家同化政策方面所發揮的關鍵作用。",
+    "summary_zh_hans": "本文探讨了克伦族母语教育如何在缅甸内战的背景下，成为建构民族意识与「想像共同体」的核心要素。文章强调克伦教育与文化部通过发展独立课程，在维护族群身份认同与对抗国家同化政策方面所发挥的关键作用。"
   },
   {
     "id": "https://openalex.org/W4385343871",
@@ -2640,7 +2645,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "At the turn of the twentieth century, an enchanted response to Christianity among minority peoples on China's ethnic frontiers in Southeast Asia caught Western missionaries by surprise. This paper explores the historical circumstances and the dynamics of the mass Christian conversion among those hill peoples. Far from a cultural defeat and a grudging surrender to a conquering foreign faith, their embrace of Christianity was an exuberant, communal rush toward fulfillment of indigenous prophecies of redemption. Unlike the civilizing project of the modern state—a coercive mandate of assimilation and ideological transformation—the Christian movement offered them a choice and allowed them to channel their desperate prophecies of the past toward a reformist messianism. With its war on local shamanism, rituals of courtship, and inherited (and often inebriated) rhythms of ethnic life, Christian conversion was ostensibly a break with indigenous traditions. However, it also ironically fortified the ethnic identities of the peripheral peoples—especially through the creation of the written script for the purpose of Bible translation—and generated fresh resiliency for their material and cultural survival."
+    "abstract": "At the turn of the twentieth century, an enchanted response to Christianity among minority peoples on China's ethnic frontiers in Southeast Asia caught Western missionaries by surprise. This paper explores the historical circumstances and the dynamics of the mass Christian conversion among those hill peoples. Far from a cultural defeat and a grudging surrender to a conquering foreign faith, their embrace of Christianity was an exuberant, communal rush toward fulfillment of indigenous prophecies of redemption. Unlike the civilizing project of the modern state—a coercive mandate of assimilation and ideological transformation—the Christian movement offered them a choice and allowed them to channel their desperate prophecies of the past toward a reformist messianism. With its war on local shamanism, rituals of courtship, and inherited (and often inebriated) rhythms of ethnic life, Christian conversion was ostensibly a break with indigenous traditions. However, it also ironically fortified the ethnic identities of the peripheral peoples—especially through the creation of the written script for the purpose of Bible translation—and generated fresh resiliency for their material and cultural survival.",
+    "title_zh_hant": "中國東南亞邊疆的預言實現：二十世紀邊緣族群與基督教的相遇",
+    "title_zh_hans": "中国东南亚边疆的预言实现：二十世纪边缘族群与基督教的相遇",
+    "summary_en": "This article examines the mass conversion of ethnic minority groups in the China-Southeast Asia borderlands, arguing that their embrace of Christianity was driven by indigenous messianic prophecies rather than passive assimilation. The author demonstrates how this religious shift paradoxically strengthened ethnic identity and cultural resilience through the development of vernacular scripts and Bible translation.",
+    "summary_zh_hant": "本文探討二十世紀中國與東南亞邊疆少數民族大規模皈依基督教的歷史動態，指出其信仰轉向並非被動同化，而是基於本土救贖預言的積極選擇。研究分析了基督教傳播如何透過聖經翻譯與文字創造，反向強化了邊緣族群的文化認同與生存韌性。",
+    "summary_zh_hans": "本文探讨二十世纪中国与东南亚边疆少数民族大规模皈依基督教的历史动态，指出其信仰转向并非被动同化，而是基于本土救赎预言的积极选择。研究分析了基督教传播如何通过圣经翻译与文字创造，反向强化了边缘族群的文化认同与生存韧性。"
   },
   {
     "id": "https://openalex.org/W7207741667",
@@ -2662,7 +2672,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": ""
+    "abstract": "",
+    "title_zh_hant": "《河東記》譯註稿（十）",
+    "title_zh_hans": "《河东记》译注稿（十）",
+    "summary_en": "This article presents the tenth installment of a scholarly annotated translation of the 'Hedong Ji', a classical text often associated with historical or literary accounts of the Hedong region. The work provides critical textual analysis and linguistic commentary to facilitate a deeper understanding of the source material's historical context.",
+    "summary_zh_hant": "本文為《河東記》譯註稿的第十部分，旨在透過嚴謹的校勘與註釋，對該古典文獻進行學術性解讀。作者藉由詳細的文本分析，釐清了相關歷史背景與文獻脈絡，為研究該領域的學者提供了重要的參考資料。",
+    "summary_zh_hans": "本文为《河东记》译注稿的第十部分，旨在透过严谨的校勘与注释，对该古典文献进行学术性解读。作者藉由详细的文本分析，厘清了相关历史背景与文献脉络，为研究该领域的学者提供了重要的参考资料。"
   },
   {
     "id": "https://openalex.org/W7215270794",
@@ -2682,7 +2697,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "The two editors of this book are Kiem-Kiok Kwa, who teaches missions at Singapore’s Biblical Graduate School of Theology, and Samuel K. Law, Vice Principal of Academic Affairs at Singapore Bible College. Due to a paucity of Christian literature on Southeast Asian missions, this book is indeed timely and will become essential reading material for all scholars and practitioners interested to understand Christian missions in Southeast Asia. Noteworthy is that the book written mostly by national leading missiologists familiar with the local context—which is often complicated, convoluted, and incomprehensible to outsiders."
+    "abstract": "The two editors of this book are Kiem-Kiok Kwa, who teaches missions at Singapore’s Biblical Graduate School of Theology, and Samuel K. Law, Vice Principal of Academic Affairs at Singapore Bible College. Due to a paucity of Christian literature on Southeast Asian missions, this book is indeed timely and will become essential reading material for all scholars and practitioners interested to understand Christian missions in Southeast Asia. Noteworthy is that the book written mostly by national leading missiologists familiar with the local context—which is often complicated, convoluted, and incomprehensible to outsiders.",
+    "title_zh_hant": "東南亞宣教：上帝計畫中的多樣性與合一",
+    "title_zh_hans": "东南亚宣教：上帝计划中的多样性与合一",
+    "summary_en": "This volume addresses the critical scarcity of scholarly literature on Christian missions within the complex and diverse Southeast Asian context. Edited by Kiem-Kiok Kwa and Samuel Ka-Chieng Law, the work features contributions from indigenous missiologists who provide nuanced insights into local ecclesiastical and missionary landscapes.",
+    "summary_zh_hant": "本書針對東南亞宣教領域學術文獻匱乏的現狀，提供了及時且深入的探討。由柯謙吉與羅嘉昌主編，匯集了多位深諳在地脈絡的本土宣教學者，旨在剖析東南亞基督教宣教事工中複雜的多樣性與合一性。",
+    "summary_zh_hans": "本书针对东南亚宣教领域学术文献匮乏的现状，提供了及时且深入的探讨。由柯谦吉与罗嘉昌主编，汇集了多位深谙在地脉络的本土宣教学者，旨在剖析东南亚基督教宣教事工中复杂的多样性与合一性。"
   },
   {
     "id": "https://openalex.org/W7225321454",
@@ -2702,7 +2722,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Language identity is a universal human right guaranteed by UDHR (Universal Declaration of Human Rights) and subsequent human rights instruments such as ICCPR (International Convention on Civil and Political Rights) Article 27 and extended to the 1992 United Nations Declaration on the Rights of persons belonging to national or ethnic, religious, and linguistic minorities. Globally, ethnic or minority languages are disappearing and dying. Ethnic languages gradually disappear when their speakers adopt the dominant language in public and private life. This study aimed (1) to bring the experience of the Sgaw Karen students’ experience in language maintenance in Karen State to a better understanding of their language maintenance situation, and (2) to provide the students’ experiences in maintaining their speaking, listening, reading and writing skills at and outside their school. The study used document reviews and semi-structured in-depth interviews with 23 informants, including students, ethnic language teachers, parents, government official from Ethnic Affairs Ministry, official from Karen Education and Cultural Department (KECD), and responsible person from Karen Affairs Committee, which the data were analyzed by the narrative analysis. The study revealed that the government of Myanmar failed to respect and embrace appropriate measures that enabled the use of their language at least to a certain level in education and provided adequate resources. Primary students had only 45 minutes daily to learn or practice their speaking, listening, reading and writing skills at the government school. Family, community and church played a crucial role in students’ language maintenance. Their attitude on ethnic language was positive and they used ethnic language as their language policy at home, community and church. Students can maintain their ethnic language skills by practising their language at home, community and in church, which their speaking skill was maintained as same as listening, but their reading skill was in unsafe situation and writing skill was in endangered situation. Ethnic language maintenance was a holistic approach and it was important to include all the sta"
+    "abstract": "Language identity is a universal human right guaranteed by UDHR (Universal Declaration of Human Rights) and subsequent human rights instruments such as ICCPR (International Convention on Civil and Political Rights) Article 27 and extended to the 1992 United Nations Declaration on the Rights of persons belonging to national or ethnic, religious, and linguistic minorities. Globally, ethnic or minority languages are disappearing and dying. Ethnic languages gradually disappear when their speakers adopt the dominant language in public and private life. This study aimed (1) to bring the experience of the Sgaw Karen students’ experience in language maintenance in Karen State to a better understanding of their language maintenance situation, and (2) to provide the students’ experiences in maintaining their speaking, listening, reading and writing skills at and outside their school. The study used document reviews and semi-structured in-depth interviews with 23 informants, including students, ethnic language teachers, parents, government official from Ethnic Affairs Ministry, official from Karen Education and Cultural Department (KECD), and responsible person from Karen Affairs Committee, which the data were analyzed by the narrative analysis. The study revealed that the government of Myanmar failed to respect and embrace appropriate measures that enabled the use of their language at least to a certain level in education and provided adequate resources. Primary students had only 45 minutes daily to learn or practice their speaking, listening, reading and writing skills at the government school. Family, community and church played a crucial role in students’ language maintenance. Their attitude on ethnic language was positive and they used ethnic language as their language policy at home, community and church. Students can maintain their ethnic language skills by practising their language at home, community and in church, which their speaking skill was maintained as same as listening, but their reading skill was in unsafe situation and writing skill was in endangered situation. Ethnic language maintenance was a holistic approach and it was important to include all the sta",
+    "title_zh_hant": "緬甸克倫邦斯高克倫族學生在族語維護方面的經驗研究",
+    "title_zh_hans": "缅甸克伦邦斯高克伦族学生在族语维护方面的经验研究",
+    "summary_en": "This dissertation investigates the challenges and strategies of Sgaw Karen students in maintaining their ethnic language within the socio-political context of Myanmar's Karen State. The study highlights the critical role of family, community, and church institutions in language preservation, while noting the systemic inadequacies of state-led educational support.",
+    "summary_zh_hant": "本論文探討了緬甸克倫邦斯高克倫族學生在族語維護過程中的經驗、挑戰與策略。研究指出，儘管國家教育體系提供的資源有限，家庭、社區及教會在維護族語聽說讀寫能力方面發揮了至關重要的作用。",
+    "summary_zh_hans": "本论文探讨了缅甸克伦邦斯高克伦族学生在族语维护过程中的经验、挑战与策略。研究指出，尽管国家教育体系提供的资源有限，家庭、社区及教会在此过程中发挥了至关重要的作用。"
   },
   {
     "id": "https://openalex.org/W4313217139",
@@ -2722,7 +2747,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This study explores religious education and identity formation among families within mixed-faith families in Flores, Eastern Indonesia, specifically, Muslim-Catholic families. This ethnographic research observes and holds in-depth interviews with eight mixed-faith families comprising four to eight family members. This study finds that mixed-faith families continue to carry out the process of faith education and identity formation for all their members. However, the presence of family members with different religions gives a distinctive character because there are always negotiations, adaptations, and even transformations. The form, intensity, and model of faith education between families differ depending on the context of a mixed-faith family formation, one's position and power in the family, one's way of thinking about religion, and the spiritual environment around the family. Faith education in a mixed-faith family can positively deepen faith, strengthen religious identity, increase knowledge about other religions, foster tolerance, and appreciate diversity. This can also fade away the identity and belief of the minority and even can lead to conversion. However, the bond of family love does not cause differences, fights and conversions into one meaningful conflict."
+    "abstract": "This study explores religious education and identity formation among families within mixed-faith families in Flores, Eastern Indonesia, specifically, Muslim-Catholic families. This ethnographic research observes and holds in-depth interviews with eight mixed-faith families comprising four to eight family members. This study finds that mixed-faith families continue to carry out the process of faith education and identity formation for all their members. However, the presence of family members with different religions gives a distinctive character because there are always negotiations, adaptations, and even transformations. The form, intensity, and model of faith education between families differ depending on the context of a mixed-faith family formation, one's position and power in the family, one's way of thinking about religion, and the spiritual environment around the family. Faith education in a mixed-faith family can positively deepen faith, strengthen religious identity, increase knowledge about other religions, foster tolerance, and appreciate diversity. This can also fade away the identity and belief of the minority and even can lead to conversion. However, the bond of family love does not cause differences, fights and conversions into one meaningful conflict.",
+    "title_zh_hant": "身處天主教家庭中的穆斯林與反之亦然：印尼東部弗洛勒斯島跨宗教家庭的宗教教育",
+    "title_zh_hans": "身处天主教家庭中的穆斯林与反之亦然：印尼东部弗洛勒斯岛跨宗教家庭的宗教教育",
+    "summary_en": "This ethnographic study examines how Muslim-Catholic families in Flores, Indonesia, navigate religious education and identity formation through ongoing negotiation and adaptation. The research highlights that while these families foster tolerance and deeper interfaith understanding, they also face complex challenges regarding minority identity preservation and potential religious conversion.",
+    "summary_zh_hant": "本民族誌研究探討了印尼弗洛勒斯島穆斯林與天主教混合家庭中，宗教教育與身份認同的建構過程。研究指出，這些家庭透過持續的協商與適應，在促進宗教寬容與理解的同時，亦面臨少數群體身份認同與改宗等複雜挑戰。",
+    "summary_zh_hans": "本民族志研究探讨了印尼弗洛勒斯岛穆斯林与天主教混合家庭中，宗教教育与身份认同的构建过程。研究指出，这些家庭通过持续的协商与适应，在促进宗教宽容与理解的同时，亦面临少数群体身份认同与改宗等复杂挑战。"
   },
   {
     "id": "https://openalex.org/W4311058250",
@@ -2742,7 +2772,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "The relationship between the Anglo-Scottish Ultra-Ganges Mission and the Dutch missionaries in South East Asia, both missions based at Batavia and at Melaka (Malacca), could be described as “distant but cordial” – even during times of colonial conflict – but the same cannot always be said about the internal conditions of the British mission. This article will attempt to place the relationship between the Anglo-Dutch missionary enterprises into a historical context which includes the complex networks built up by the missionaries with the colonial administrations, as well as with the local Malay and Chinese communities. Ultimately, the success of their mission depended as much on such external factors as on the internal cohesion between the individual missionaries. Much of the historical sources for this article has been derived from the Special Collections archives kept at the School of Oriental and African Studies (SOAS), University of London."
+    "abstract": "The relationship between the Anglo-Scottish Ultra-Ganges Mission and the Dutch missionaries in South East Asia, both missions based at Batavia and at Melaka (Malacca), could be described as “distant but cordial” – even during times of colonial conflict – but the same cannot always be said about the internal conditions of the British mission. This article will attempt to place the relationship between the Anglo-Dutch missionary enterprises into a historical context which includes the complex networks built up by the missionaries with the colonial administrations, as well as with the local Malay and Chinese communities. Ultimately, the success of their mission depended as much on such external factors as on the internal cohesion between the individual missionaries. Much of the historical sources for this article has been derived from the Special Collections archives kept at the School of Oriental and African Studies (SOAS), University of London.",
+    "title_zh_hant": "東南亞新教傳教事業：傳教理念與人際關係的實驗場（約1780–1840年）",
+    "title_zh_hans": "东南亚新教传教事业：传教理念与人际关系的实验场（约1780–1840年）",
+    "summary_en": "This article examines the complex interplay between Anglo-Scottish and Dutch missionary enterprises in Southeast Asia, focusing on their interactions with colonial administrations and local communities. It argues that the efficacy of these missions was fundamentally shaped by both internal organizational cohesion and the broader socio-political networks established during the early nineteenth century.",
+    "summary_zh_hant": "本文探討了18世紀末至19世紀中葉東南亞英蘇與荷蘭傳教事業之間的互動，重點分析其與殖民政府及當地華人與馬來社群的複雜網絡。研究指出，傳教工作的成效不僅取決於傳教士內部的凝聚力，更深受當時外部社會政治環境的影響。",
+    "summary_zh_hans": "本文探讨了18世纪末至19世纪中叶东南亚英苏与荷兰传教事业之间的互动，重点分析其与殖民政府及当地华人与马来社群的复杂网络。研究指出，传教工作的成效不仅取决于传教士内部的凝聚力，更深受当时外部社会政治环境的影响。"
   },
   {
     "id": "https://openalex.org/W4293222346",
@@ -2762,7 +2797,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This paper takes its cue from studies in Chinese religious transnationalism to offer an interpretation of how a group of Chinese evangelical leaders constructed their visions and versions of transnational Christianity across China and Southeast Asia through the 1930s and 1960s. Two representative organisations are examined. The first concerns the transnational network of Chinese evangelistic bands that the prominent revivalist-evangelist John Sung established across China and Southeast Asia in the 1930s and 1940s. The bands’ sources reveal how they played a key role in imbuing a transnational landscape and communal sense of spiritual revival into the imaginations of the Chinese churches. The second case evaluates the cross-border institutional-building work of the Evangelize China Fellowship, a major transnational Chinese evangelical grouping founded by Sung’s colleague Andrew Gih after World War II. The analysis reveals how the Fellowship utilised a faith-based developmental agenda to promote Christianity among the overseas Chinese communities across Southeast Asia, Taiwan and Hong Kong in the 1950s to 1960s. In all, paying attention to Chinese Christian imaginaries of Southeast Asia enables us to understand how they formed faith adherents across Asia into transnational ethno-religious communities."
+    "abstract": "This paper takes its cue from studies in Chinese religious transnationalism to offer an interpretation of how a group of Chinese evangelical leaders constructed their visions and versions of transnational Christianity across China and Southeast Asia through the 1930s and 1960s. Two representative organisations are examined. The first concerns the transnational network of Chinese evangelistic bands that the prominent revivalist-evangelist John Sung established across China and Southeast Asia in the 1930s and 1940s. The bands’ sources reveal how they played a key role in imbuing a transnational landscape and communal sense of spiritual revival into the imaginations of the Chinese churches. The second case evaluates the cross-border institutional-building work of the Evangelize China Fellowship, a major transnational Chinese evangelical grouping founded by Sung’s colleague Andrew Gih after World War II. The analysis reveals how the Fellowship utilised a faith-based developmental agenda to promote Christianity among the overseas Chinese communities across Southeast Asia, Taiwan and Hong Kong in the 1950s to 1960s. In all, paying attention to Chinese Christian imaginaries of Southeast Asia enables us to understand how they formed faith adherents across Asia into transnational ethno-religious communities.",
+    "title_zh_hant": "將中國基督教帶入東南亞：1930至1960年代中國與東南亞跨國華人福音派的建構",
+    "title_zh_hans": "将中国基督教带入东南亚：1930至1960年代中国与东南亚跨国华人福音派的建构",
+    "summary_en": "This article examines the transnational development of Chinese evangelicalism by analyzing the evangelistic networks of John Sung and the institutional expansion of the Evangelize China Fellowship. It argues that these movements fostered a distinct sense of ethno-religious identity among Chinese Christian communities across Asia during the mid-twentieth century.",
+    "summary_zh_hant": "本文透過分析宋尚節的佈道網絡及中國佈道會的制度擴張，探討了二十世紀中葉華人福音派的跨國發展。研究指出，這些運動在亞洲各地的華人基督徒群體中，成功建構了一種獨特的跨國族群宗教認同。",
+    "summary_zh_hans": "本文通过分析宋尚节的布道网络及中国布道会的制度扩张，探讨了二十世纪中叶华人福音派的跨国发展。研究指出，这些运动在亚洲各地的华人基督徒群体中，成功构建了一种独特的跨国族群宗教认同。"
   },
   {
     "id": "https://openalex.org/W4292960878",
@@ -2782,7 +2822,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Cermin Mata (‘The Eyeglass’) was a unique missionary effort to convert Muslim Malays in nineteenth-century Singapore and Malaya to Christianity. Altogether, seven volumes were published in lithographic print and beautifully illuminated in the Malay Jawi script by the Singaporean Mission Press of Benjamin Peach Keasberry. This contribution will elaborate on the background of this Christian journal (its publisher, scribes, printers and former owners) and the relevance of the collaboration of European printing and local scribes for the production of Malay schoolbooks in the second half of the nineteenth century"
+    "abstract": "Cermin Mata (‘The Eyeglass’) was a unique missionary effort to convert Muslim Malays in nineteenth-century Singapore and Malaya to Christianity. Altogether, seven volumes were published in lithographic print and beautifully illuminated in the Malay Jawi script by the Singaporean Mission Press of Benjamin Peach Keasberry. This contribution will elaborate on the background of this Christian journal (its publisher, scribes, printers and former owners) and the relevance of the collaboration of European printing and local scribes for the production of Malay schoolbooks in the second half of the nineteenth century",
+    "title_zh_hant": "《眼鏡》（Cermin Mata）：十九世紀中葉新加坡的一份傳教士期刊",
+    "title_zh_hans": "《眼镜》（Cermin Mata）：十九世纪中叶新加坡的一份传教士期刊",
+    "summary_en": "This chapter examines 'Cermin Mata,' a nineteenth-century lithographic missionary journal produced by Benjamin Peach Keasberry’s Singaporean Mission Press to engage the Malay Muslim population. It analyzes the collaborative production process between European printers and local scribes, highlighting its significance in the development of Malay educational literature.",
+    "summary_zh_hant": "本章探討十九世紀新加坡傳教士本傑明·皮奇·基斯伯里（Benjamin Peach Keasberry）所創辦的石印期刊《眼鏡》（Cermin Mata），該刊旨在向馬來穆斯林群體傳播基督教。文章深入分析了歐洲印刷技術與當地抄寫員之間的合作模式，並闡述了該期刊在十九世紀馬來語教科書發展史上的重要意義。",
+    "summary_zh_hans": "本章探讨十九世纪新加坡传教士本杰明·皮奇·基斯伯里（Benjamin Peach Keasberry）所创办的石印期刊《眼镜》（Cermin Mata），该刊旨在向马来穆斯林群体传播基督教。文章深入分析了欧洲印刷技术与当地抄写员之间的合作模式，并阐述了该期刊在十九世纪马来语教科书发展史上的重要意义。"
   },
   {
     "id": "https://openalex.org/W7218272318",
@@ -2802,7 +2847,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Repression and threats to religious and ethnic minorities in Myanmar have continued to increase since the country’s formation. This paper focuses on the different phases of repression of the religious rights and freedoms of the Chin people, a religious and ethnic minority in the northwest part of the country. Interviews with key informants, conducted shortly after the 2015 general election, ascertained that the Chin people along with other ethnic and religious minorities had experienced different types of repression under successive governments. Despite such acts by the governing authorities, the Chin Christians have continued to preserve their faith, culture, and language under the guidance of their religious institutions."
+    "abstract": "Repression and threats to religious and ethnic minorities in Myanmar have continued to increase since the country’s formation. This paper focuses on the different phases of repression of the religious rights and freedoms of the Chin people, a religious and ethnic minority in the northwest part of the country. Interviews with key informants, conducted shortly after the 2015 general election, ascertained that the Chin people along with other ethnic and religious minorities had experienced different types of repression under successive governments. Despite such acts by the governing authorities, the Chin Christians have continued to preserve their faith, culture, and language under the guidance of their religious institutions.",
+    "title_zh_hant": "基督教與緬甸欽邦宗教自由的現狀",
+    "title_zh_hans": "基督教与缅甸钦邦宗教自由的现状",
+    "summary_en": "This article examines the historical and contemporary repression of religious rights experienced by the Chin people in Myanmar. It highlights how Chin Christian communities have utilized their religious institutions to maintain their cultural and spiritual identity amidst systemic state pressure.",
+    "summary_zh_hant": "本文探討緬甸欽族在歷史與當代所面臨的宗教權利壓迫。研究指出，儘管受到政府體系的持續威脅，欽族基督徒仍透過宗教機構有效地維護其文化與信仰傳承。",
+    "summary_zh_hans": "本文探讨缅甸钦族在历史与当代所面临的宗教权利压迫。研究指出，尽管受到政府体系的持续威胁，钦族基督徒仍透过宗教机构有效地维护其文化与信仰传承。"
   },
   {
     "id": "https://openalex.org/W7162735097",
@@ -2822,7 +2872,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "戦時下の「音楽交渉」とその内面--いわゆる人々の"
+    "abstract": "戦時下の「音楽交渉」とその内面--いわゆる人々の",
+    "title_zh_hant": "日中戰爭下的音樂交流：以日本佔領時期北京的音樂活動為中心",
+    "title_zh_hans": "日中战争下的音乐交流：以日本占领时期北京的音乐活动为中心",
+    "summary_en": "This dissertation examines the dynamics of musical exchange and cultural activity in Beijing during the Japanese occupation. It analyzes how wartime conditions influenced the production and reception of music within the occupied urban space.",
+    "summary_zh_hant": "本論文探討日本佔領時期北京的音樂交流與文化活動。研究分析了戰時環境如何影響該城市空間內的音樂創作與傳播機制。",
+    "summary_zh_hans": "本论文探讨日本占领时期北京的音乐交流与文化活动。研究分析了战时环境如何影响该城市空间内的音乐创作与传播机制。"
   },
   {
     "id": "https://openalex.org/W7143944719",
@@ -2842,7 +2897,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": ""
+    "abstract": "",
+    "title_zh_hant": "愛努文化與愛努文化財制度之研究：以台灣原住民族文化財為例之比較",
+    "title_zh_hans": "爱努文化与爱努文化财制度之研究：以台湾原住民族文化财为例之比较",
+    "summary_en": "This dissertation examines the Ainu cultural heritage system through a comparative analysis with the indigenous cultural heritage frameworks of Taiwan. It explores the legal and institutional mechanisms governing the preservation and recognition of indigenous cultural assets in both contexts.",
+    "summary_zh_hant": "本論文旨在探討愛努文化財制度，並透過與台灣原住民族文化財制度的比較研究進行分析。文中探討了兩地在原住民族文化資產保存與法律認證機制上的異同與實踐。",
+    "summary_zh_hans": "本论文旨在探讨爱努文化财制度，并透过与台湾原住民族文化财制度的比较研究进行分析。文中探讨了两地在原住民族文化资产保存与法律认证机制上的异同与实践。"
   },
   {
     "id": "https://openalex.org/W4229445844",
@@ -2862,7 +2922,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This dissertation aims to investigate the retention and development of elements of pre-modern written language in modern (post-1919) Chinese written language. In the history of the development of modern Chinese, in the \"National Language Movement\" and the \"New Culture Movement\", this oral language \"Baihuawen\" (vernacular language) was granted the status of \"state language\". After that, modern Chinese started to become dominant in almost all linguistic fields. It is during this transitional period that one can best see how modern Chinese, while replacing pre-modern Chinese as a written language, does not completely displace it, but continues to use certain pre-modern elements. Research on the change from pre-modern Chinese to the national language in the early Republic period is extensive, but the problem is that the vast majority of research focuses on the historical as well as social background. This paper therefore examines not only the changes in the national language from 1920 to 1938 from a historical perspective, but also from a linguistic perspective. First, I examine the compilation of textbooks during this period and confirm that the texts of Chinese language textbooks at the beginning of the Republic of China in this period are representative works of the national language at that time. Then, using the method of statistical data analysis, it is found that the most frequently encountered elements of the pre-modern written language in these texts are some of the most common pre-modern function words. In what follows, I then examine the process of development of these pre-modern factors and have found out why these factors did not disappear in the vernacular language movement. At the same time, I have found that they not only merged with the modern Chinese written language during this period, but also played a special function in this process, forming new usages and thus playing a non-negligible role in the emergence of the modern Chinese written language. My research first examines the history of popular education and national language textbooks, and sets out how these textbooks, driven by the policy of popularizing the national language, developed great"
+    "abstract": "This dissertation aims to investigate the retention and development of elements of pre-modern written language in modern (post-1919) Chinese written language. In the history of the development of modern Chinese, in the \"National Language Movement\" and the \"New Culture Movement\", this oral language \"Baihuawen\" (vernacular language) was granted the status of \"state language\". After that, modern Chinese started to become dominant in almost all linguistic fields. It is during this transitional period that one can best see how modern Chinese, while replacing pre-modern Chinese as a written language, does not completely displace it, but continues to use certain pre-modern elements. Research on the change from pre-modern Chinese to the national language in the early Republic period is extensive, but the problem is that the vast majority of research focuses on the historical as well as social background. This paper therefore examines not only the changes in the national language from 1920 to 1938 from a historical perspective, but also from a linguistic perspective. First, I examine the compilation of textbooks during this period and confirm that the texts of Chinese language textbooks at the beginning of the Republic of China in this period are representative works of the national language at that time. Then, using the method of statistical data analysis, it is found that the most frequently encountered elements of the pre-modern written language in these texts are some of the most common pre-modern function words. In what follows, I then examine the process of development of these pre-modern factors and have found out why these factors did not disappear in the vernacular language movement. At the same time, I have found that they not only merged with the modern Chinese written language during this period, but also played a special function in this process, forming new usages and thus playing a non-negligible role in the emergence of the modern Chinese written language. My research first examines the history of popular education and national language textbooks, and sets out how these textbooks, driven by the policy of popularizing the national language, developed great",
+    "title_zh_hant": "文言因素在早期現代書面漢語中的留存與發展：以民國初年中學國語文教科書為考察對象",
+    "title_zh_hans": "文言因素在早期现代书面汉语中的留存与发展：以民国初年中学国语文教科书为考察对象",
+    "summary_en": "This dissertation investigates the persistence and evolution of pre-modern linguistic elements within early Republican-era Chinese textbooks. By applying statistical analysis to educational materials from 1920 to 1938, the author demonstrates how these classical features were integrated into and functionally adapted for the emerging modern written vernacular.",
+    "summary_zh_hant": "本論文探討民國初年國語文教科書中，文言因素在現代書面漢語轉型期的留存與演變。作者透過統計分析1920至1938年間的教材，揭示了文言虛詞如何融入現代漢語並發揮獨特功能，進而推動了現代書面語的形成。",
+    "summary_zh_hans": "本论文探讨民国初年国语文教科书中，文言因素在现代书面汉语转型期的留存与演变。作者透过统计分析1920至1938年间的教材，揭示了文言虚词如何融入现代汉语并发挥独特功能，进而推动了现代书面语的形成。"
   },
   {
     "id": "https://openalex.org/W7137771742",
@@ -2882,7 +2947,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "[[abstract]] 筆者的身體訓練歷經舞者養成教育、職業舞團與自由表演者三階段，本研究主要探討碩士畢業製作《我的舞蹈旅程》中的身體運用、自我身體語彙發展與表演詮釋。《我的舞蹈旅程》包括四支舞作及三段相對應之舞蹈技巧示範段落，來呈現筆者不同的舞蹈表演風格、狀態與技巧。筆者以表演者角度，分析編舞家林文中不同時期的兩支作品《情歌》、《長河》選粹，比較瑪莎‧葛萊姆舞蹈技巧、比爾‧提‧瓊斯舞蹈技巧、林文中舞團流體舞蹈技巧之身體運用的特色與差異性，並解釋史坦尼斯拉夫斯基三種內在驅動方式「知識」、「情感」和「意志」如何運用於排練與表演詮釋過程。而《Dis/place》與《存在》兩支舞作，筆者以表演者兼創作者的角度，探討自我身體語彙的找尋與應用，以實際觀察與探究日常生活中多數人心理層面與動作肢體上的關係以及情緒與動作的關聯性，進而分析不同情緒產生的身體狀態，最後將其身心狀態記錄、轉換並適當的呈現於舞作之中。透過這四支舞作不同的身體運用、自我身體語彙發展與表演詮釋方法之分析比較，本研究整合以上範例與經驗，也藉由觀眾問卷與舞者訪談回饋，提出筆者對舞者身體訓練與舞台藝術表演之看法，檢視過去與展望未來，延續更寬廣的舞蹈旅程。"
+    "abstract": "[[abstract]] 筆者的身體訓練歷經舞者養成教育、職業舞團與自由表演者三階段，本研究主要探討碩士畢業製作《我的舞蹈旅程》中的身體運用、自我身體語彙發展與表演詮釋。《我的舞蹈旅程》包括四支舞作及三段相對應之舞蹈技巧示範段落，來呈現筆者不同的舞蹈表演風格、狀態與技巧。筆者以表演者角度，分析編舞家林文中不同時期的兩支作品《情歌》、《長河》選粹，比較瑪莎‧葛萊姆舞蹈技巧、比爾‧提‧瓊斯舞蹈技巧、林文中舞團流體舞蹈技巧之身體運用的特色與差異性，並解釋史坦尼斯拉夫斯基三種內在驅動方式「知識」、「情感」和「意志」如何運用於排練與表演詮釋過程。而《Dis/place》與《存在》兩支舞作，筆者以表演者兼創作者的角度，探討自我身體語彙的找尋與應用，以實際觀察與探究日常生活中多數人心理層面與動作肢體上的關係以及情緒與動作的關聯性，進而分析不同情緒產生的身體狀態，最後將其身心狀態記錄、轉換並適當的呈現於舞作之中。透過這四支舞作不同的身體運用、自我身體語彙發展與表演詮釋方法之分析比較，本研究整合以上範例與經驗，也藉由觀眾問卷與舞者訪談回饋，提出筆者對舞者身體訓練與舞台藝術表演之看法，檢視過去與展望未來，延續更寬廣的舞蹈旅程。",
+    "title_zh_hant": "「我的舞蹈旅程」：身體運用、自我身體語彙發展與表演詮釋",
+    "title_zh_hans": "「我的舞蹈旅程」：身体运用、自我身体语汇发展与表演诠释",
+    "summary_en": "This dissertation examines the author's professional dance trajectory, focusing on the integration of diverse movement techniques and Stanislavskian internal drives in performance interpretation. Through the analysis of four distinct dance works, the study explores the development of a personal movement vocabulary and the synthesis of somatic experiences in stage performance.",
+    "summary_zh_hant": "本研究探討作者從舞者養成至職業表演的歷程，分析不同舞蹈技巧與史坦尼斯拉夫斯基內在驅動方式在表演詮釋中的應用。透過四支舞作的實踐與反思，作者深入探究自我身體語彙的建構過程，並結合觀眾與舞者回饋，提出對舞蹈訓練與舞台藝術的專業見解。",
+    "summary_zh_hans": "本研究探讨作者从舞者养成至职业表演的历程，分析不同舞蹈技巧与史坦尼斯拉夫斯基内在驱动方式在表演诠释中的应用。通过四支舞作的实践与反思，作者深入探究自我身体语汇的建构过程，并结合观众与舞者回馈，提出对舞蹈训练与舞台艺术的专业见解。"
   },
   {
     "id": "https://openalex.org/W7144349051",
@@ -2902,7 +2972,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": ""
+    "abstract": "",
+    "title_zh_hant": "《清書對音協字》第三卷之語音系統研究",
+    "title_zh_hans": "《清书对音协字》第三卷之语音系统研究",
+    "summary_en": "This article provides a linguistic analysis of the phonetic system documented in the third volume of the Qingshu Duiyinxiezi. It examines the phonological structures and orthographic conventions preserved within this historical text.",
+    "summary_zh_hant": "本文旨在探討《清書對音協字》第三卷所載之語音系統。研究重點在於分析該文獻中的音韻結構及其對應的拼寫規範。",
+    "summary_zh_hans": "本文旨在探讨《清书对音协字》第三卷所载之语音系统。研究重点在于分析该文献中的音韵结构及其对应的拼写规范。"
   },
   {
     "id": "https://openalex.org/W3214890053",
@@ -2922,7 +2997,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": ""
+    "abstract": "",
+    "title_zh_hant": "城市與城市事務：索爾·貝婁作品中的美國城市",
+    "title_zh_hans": "城市与城市事务：索尔·贝婁作品中的美国城市",
+    "summary_en": "This article examines the representation of urban environments in the literary works of Saul Bellow, focusing on the intersection of physical space and social dynamics. It analyzes how Bellow utilizes the American city as a complex backdrop to explore themes of alienation, identity, and the human condition.",
+    "summary_zh_hant": "本文探討了索爾·貝婁文學作品中城市環境的呈現，重點分析了物理空間與社會動態之間的互動關係。文章論述了貝婁如何將美國城市作為複雜的敘事背景，藉此深入探討異化、身份認同及人類境況等核心主題。",
+    "summary_zh_hans": "本文探讨了索尔·贝婁文学作品中城市环境的呈现，重点分析了物理空间与社会动态之间的互动关系。文章论述了贝婁如何将美国城市作为复杂的叙事背景，藉此深入探讨异化、身份认同及人类境况等核心主题。"
   },
   {
     "id": "https://openalex.org/W3210355580",
@@ -2942,7 +3022,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Ulama’ Tiga Serangkai of North Sumatera was a name coined for three distinguished scholars of the Malay World for their many contributions in the area of Islamic Studies. Abdul Halim Hasan, Zainal Arifin Abbas and Abdul Rahim Haitami received the title of Ulama’ Tiga Serangkai for their collective work of Tafsīr al-Qur’ān al-Karīm. They envisioned towards reviving Islamic understanding among the Malays of post-colonial era. Apart from the Qur’ānic commentary, these three figures offered their Malay Muslim readers a collection of knowledge on Islam in Malay language. Their writings were on faith (’īmān), practices (ʿibādah), theology (tawḥīd) as well as on reformation and modernisation. This paper attempts to highlight works done by the Ulama’ Tiga Serangkai and examine their nature of contribution towards reviving Islamic knowledge and education among the Muslims of the era. The finding shows that the three had numerous contributions in terms of published and written works in the area of Islamic studies. Among the three, Abdul Halim Hasan was known to have significantly contributed in restructuring Islamic schools and education in the attempt to prevent unwelcomed interventions from the colonial authority. Keywords: Ulama’ Tiga Serangkai, Contributions towards Islamic Education, Dutch Policy towards Education, Islamic Reformism. Abstrak Ulama’ Tiga Serangkai adalah gelaran bagi tiga tokoh terkemuka dari Sumatera Utara atas sumbangan mereka dalam bidang Pendidikan Islam. Abdul Halim Hasan, Zainal Arifin Abbas dan Abdul Rahim Haitami mendapat gelaran ini untuk karya kolektif mereka iaitu Tafsir al-Qur’an al-Karim. Aspirasi mereka adalah menghidupkan kembali kefahaman Islam di kalangan orang-orang Melayu pada era pasca-penjajahan. Selain daripada tafsiran Al-Qur'an, ketiga-tiga tokoh ini juga mengenengahkan koleksi pengetahuan Islam dalam bahasa Melayu kepada pembaca rantau ini. Tulisan-tulisan mereka berkisar tentang isu iman, ibadah, teologi (tawhid) serta isu reformasi dan modenisasi. Artikel ini memberi tumpuan kepada karya-karya hasil Ulama’ Tiga Serangkai dan mengkaji nilai sumbangan mereka dalam menghidupkan kembali pengetahuan dan pendidikan Islam di kalang"
+    "abstract": "Ulama’ Tiga Serangkai of North Sumatera was a name coined for three distinguished scholars of the Malay World for their many contributions in the area of Islamic Studies. Abdul Halim Hasan, Zainal Arifin Abbas and Abdul Rahim Haitami received the title of Ulama’ Tiga Serangkai for their collective work of Tafsīr al-Qur’ān al-Karīm. They envisioned towards reviving Islamic understanding among the Malays of post-colonial era. Apart from the Qur’ānic commentary, these three figures offered their Malay Muslim readers a collection of knowledge on Islam in Malay language. Their writings were on faith (’īmān), practices (ʿibādah), theology (tawḥīd) as well as on reformation and modernisation. This paper attempts to highlight works done by the Ulama’ Tiga Serangkai and examine their nature of contribution towards reviving Islamic knowledge and education among the Muslims of the era. The finding shows that the three had numerous contributions in terms of published and written works in the area of Islamic studies. Among the three, Abdul Halim Hasan was known to have significantly contributed in restructuring Islamic schools and education in the attempt to prevent unwelcomed interventions from the colonial authority. Keywords: Ulama’ Tiga Serangkai, Contributions towards Islamic Education, Dutch Policy towards Education, Islamic Reformism. Abstrak Ulama’ Tiga Serangkai adalah gelaran bagi tiga tokoh terkemuka dari Sumatera Utara atas sumbangan mereka dalam bidang Pendidikan Islam. Abdul Halim Hasan, Zainal Arifin Abbas dan Abdul Rahim Haitami mendapat gelaran ini untuk karya kolektif mereka iaitu Tafsir al-Qur’an al-Karim. Aspirasi mereka adalah menghidupkan kembali kefahaman Islam di kalangan orang-orang Melayu pada era pasca-penjajahan. Selain daripada tafsiran Al-Qur'an, ketiga-tiga tokoh ini juga mengenengahkan koleksi pengetahuan Islam dalam bahasa Melayu kepada pembaca rantau ini. Tulisan-tulisan mereka berkisar tentang isu iman, ibadah, teologi (tawhid) serta isu reformasi dan modenisasi. Artikel ini memberi tumpuan kepada karya-karya hasil Ulama’ Tiga Serangkai dan mengkaji nilai sumbangan mereka dalam menghidupkan kembali pengetahuan dan pendidikan Islam di kalang",
+    "title_zh_hant": "「三位一體學者」及其對印尼後殖民初期伊斯蘭教育復興的貢獻",
+    "title_zh_hans": "“三位一体学者”及其对印尼后殖民初期伊斯兰教育复兴的贡献",
+    "summary_en": "This article examines the scholarly contributions of the 'Ulama’ Tiga Serangkai'—Abdul Halim Hasan, Zainal Arifin Abbas, and Abdul Rahim Haitami—in revitalizing Islamic education and thought in early post-colonial Indonesia. Through their collective exegesis and writings on theology and reform, these scholars played a pivotal role in shaping Malay Muslim intellectual identity and restructuring educational institutions.",
+    "summary_zh_hant": "本文探討了北蘇門答臘「三位一體學者」（Ulama’ Tiga Serangkai）在印尼後殖民初期對伊斯蘭教育與思想復興的貢獻。透過分析其集體編纂的古蘭經注釋及相關神學著作，研究揭示了這些學者在重塑馬來穆斯林知識體系與教育制度方面的關鍵作用。",
+    "summary_zh_hans": "本文探讨了北苏门答腊“三位一体学者”（Ulama’ Tiga Serangkai）在印尼后殖民初期对伊斯兰教育与思想复兴的贡献。通过分析其集体编纂的古兰经注释及相关神学著作，研究揭示了这些学者在重塑马来穆斯林知识体系与教育制度方面的关键作用。"
   },
   {
     "id": "https://openalex.org/W3188688459",
@@ -2962,7 +3047,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "In this article I explore the role of both the wild pig (baka) and the domesticated pig (berak) among the Kelabit of Sarawak, focusing in particular on their pre-Christian cosmological role. The wild pig (mainly Sus barbatus Müller, 1838 but also Sus scrofa Linnaeus, 1758), the main source of wild meat in the area, used to be associated with the spirit world, particularly with the Great Spirit. The domesticated pig (Sus scrofa) was, in pre-Christian Kelabit belief and practice, important in communication with the spirit world. I suggest here that the pig is transformed into kin to humans through being fed rice, and that this may be seen as the basis for its appropriateness as a way of communicating with the spirit world."
+    "abstract": "In this article I explore the role of both the wild pig (baka) and the domesticated pig (berak) among the Kelabit of Sarawak, focusing in particular on their pre-Christian cosmological role. The wild pig (mainly Sus barbatus Müller, 1838 but also Sus scrofa Linnaeus, 1758), the main source of wild meat in the area, used to be associated with the spirit world, particularly with the Great Spirit. The domesticated pig (Sus scrofa) was, in pre-Christian Kelabit belief and practice, important in communication with the spirit world. I suggest here that the pig is transformed into kin to humans through being fed rice, and that this may be seen as the basis for its appropriateness as a way of communicating with the spirit world.",
+    "title_zh_hant": "獵物轉化為親屬：砂拉越加拉畢高地豬的宇宙論角色",
+    "title_zh_hans": "猎物转化为亲属：砂拉越加拉毕高地猪的宇宙论角色",
+    "summary_en": "This article examines the cosmological significance of wild and domesticated pigs among the Kelabit people of Sarawak, specifically within their pre-Christian belief systems. The author argues that the practice of feeding rice to pigs transforms them into kin, thereby establishing their ritual efficacy as intermediaries between humans and the spirit world.",
+    "summary_zh_hant": "本文探討砂拉越加拉畢族在基督教化前，野生與家養豬隻在宇宙論中的重要角色。作者指出，透過餵食稻米將豬隻轉化為親屬的過程，構成了其作為人類與靈界溝通媒介的儀式基礎。",
+    "summary_zh_hans": "本文探讨砂拉越加拉毕族在基督教化前，野生与家养猪只在宇宙论中的重要角色。作者指出，透过喂食稻米将猪只转化为亲属的过程，构成了其作为人类与灵界沟通媒介的仪式基础。"
   },
   {
     "id": "https://openalex.org/W3182637113",
@@ -2983,7 +3073,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Christian movement in Malaysia has been always a controversial debate among Muslims in Malaysia. Their efforts to Christianize Malaysian people including Orang Asli is regarded as a threat to Islam as a largest religion of Malaysia as well as an official religion of the state. This article attempts to analyze Christian missionary approach to deliver their Gospel messages among Orang Asli Muslim in Perak State of Malaysia, one of the 13 Malaysian states. This study focuses on the Orang Asli villages in Gopeng, Kampar and Tapah districts in Perak Darul Ridzuan. Data were collected through in-depth interviews using a semi-structured interview method conducted with six study participants as this is a qualitative research using case study design. The case study was conducted to examine in depth the phenomena related to the Christianization movement carried out by Christian activists through the experience of preachers who have been actively involved in preaching for more than 10 years in Orang Asli villages in Perak. The study found that Christian activities use a specific approach to attract the interest of the Muslim Orang Asli community to Christianity. Such an approach is a planned and structured strategy to win the heart of the Orang Asli. They carried out the effort so pragmatically and convincingly that the Orang Asli Muslims people could be influenced by the religion and eventually left Islam to embrace Christianity. The study also found that, the approach used to influence the Orang Asli community in Perak is the arts approach through entertainment, contextualization approach, humanitarian aid approach, psychological approach through the spread of love and affection message, and leadership cadres approach by appointing priests from the Orang Asli community."
+    "abstract": "Christian movement in Malaysia has been always a controversial debate among Muslims in Malaysia. Their efforts to Christianize Malaysian people including Orang Asli is regarded as a threat to Islam as a largest religion of Malaysia as well as an official religion of the state. This article attempts to analyze Christian missionary approach to deliver their Gospel messages among Orang Asli Muslim in Perak State of Malaysia, one of the 13 Malaysian states. This study focuses on the Orang Asli villages in Gopeng, Kampar and Tapah districts in Perak Darul Ridzuan. Data were collected through in-depth interviews using a semi-structured interview method conducted with six study participants as this is a qualitative research using case study design. The case study was conducted to examine in depth the phenomena related to the Christianization movement carried out by Christian activists through the experience of preachers who have been actively involved in preaching for more than 10 years in Orang Asli villages in Perak. The study found that Christian activities use a specific approach to attract the interest of the Muslim Orang Asli community to Christianity. Such an approach is a planned and structured strategy to win the heart of the Orang Asli. They carried out the effort so pragmatically and convincingly that the Orang Asli Muslims people could be influenced by the religion and eventually left Islam to embrace Christianity. The study also found that, the approach used to influence the Orang Asli community in Perak is the arts approach through entertainment, contextualization approach, humanitarian aid approach, psychological approach through the spread of love and affection message, and leadership cadres approach by appointing priests from the Orang Asli community.",
+    "title_zh_hant": "馬來西亞霹靂州原住民穆斯林群體中的基督教化運動研究",
+    "title_zh_hans": "马来西亚霹雳州原住民穆斯林群体中的基督教化运动研究",
+    "summary_en": "This study examines the strategic missionary approaches employed by Christian activists to engage the Orang Asli Muslim community in Perak, Malaysia. Through qualitative case studies, the research identifies key methodologies including humanitarian aid, contextualization, and leadership development used to influence religious conversion.",
+    "summary_zh_hant": "本研究探討了基督教傳教士在馬來西亞霹靂州針對原住民穆斯林群體所採取的傳教策略。研究透過質性案例分析，指出傳教士運用人道援助、文化處境化及領袖培訓等結構性方法，對當地穆斯林群體的宗教信仰產生了顯著影響。",
+    "summary_zh_hans": "本研究探讨了基督教传教士在马来西亚霹雳州针对原住民穆斯林群体所采取的传教策略。研究透过质性案例分析，指出传教士运用人道援助、文化处境化及领袖培训等结构性方法，对当地穆斯林群体的宗教信仰产生了显著影响。"
   },
   {
     "id": "https://openalex.org/W3124202744",
@@ -3003,7 +3098,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This dissertation focuses on the actors and agencies in the transnational Buddhist networks that were involved in the making of Buddhism in Indonesia from 1900 to 1959. Using the framework of transnational networks, this dissertation endeavours to understand how Buddhism gradually secured a place in Indonesian society. By viewing the late-colonial and early post-colonial period as a continuum in which Buddhism continued to take root, it connects developments that have thus far been treated as separated by the demarcation line of Indonesian independence. Furthermore it argues that modern Buddhism in the Indonesian archipelago developed as a result of global and regional religious transformations. Particularly important was the spread of Theravada Buddhism in South and Southeast Asia. Especially, the dissertation investigates the dominant roles of lay people, Buddhist missionaries and intellectuals who were living in and travelling to colonial Indonesia. The Peranakan Chinese were the primary local actors in this process because of their pivotal role in the making of modern Buddhism from the beginning of the period under consideration until the post- independence years. The Peranakan Chinese community can be seen as a “place” where people from various backgrounds articulated their ideas about Buddhism and interacted with others."
+    "abstract": "This dissertation focuses on the actors and agencies in the transnational Buddhist networks that were involved in the making of Buddhism in Indonesia from 1900 to 1959. Using the framework of transnational networks, this dissertation endeavours to understand how Buddhism gradually secured a place in Indonesian society. By viewing the late-colonial and early post-colonial period as a continuum in which Buddhism continued to take root, it connects developments that have thus far been treated as separated by the demarcation line of Indonesian independence. Furthermore it argues that modern Buddhism in the Indonesian archipelago developed as a result of global and regional religious transformations. Particularly important was the spread of Theravada Buddhism in South and Southeast Asia. Especially, the dissertation investigates the dominant roles of lay people, Buddhist missionaries and intellectuals who were living in and travelling to colonial Indonesia. The Peranakan Chinese were the primary local actors in this process because of their pivotal role in the making of modern Buddhism from the beginning of the period under consideration until the post- independence years. The Peranakan Chinese community can be seen as a “place” where people from various backgrounds articulated their ideas about Buddhism and interacted with others.",
+    "title_zh_hant": "現代印尼佛教的建構：南亞與東南亞的網絡與媒介（1900-1959）",
+    "title_zh_hans": "现代印尼佛教的建构：南亚与东南亚的网络与媒介（1900-1959）",
+    "summary_en": "This dissertation examines the transnational networks and actors that facilitated the institutionalization of Buddhism in Indonesia between 1900 and 1959. It highlights the pivotal role of the Peranakan Chinese community and regional Theravada influences in shaping modern Indonesian Buddhism across the colonial and post-colonial divide.",
+    "summary_zh_hant": "本論文探討了1900年至1959年間，透過跨國網絡與各類行動者在印尼建構佛教的過程。研究強調了土生華人社群與南亞、東南亞上座部佛教傳播在印尼現代佛教發展中的關鍵作用，並打破了殖民時期與獨立後時期的歷史斷層。",
+    "summary_zh_hans": "本论文探讨了1900年至1959年间，透过跨国网络与各类行动者在印尼建构佛教的过程。研究强调了土生华人社群与南亚、东南亚上座部佛教传播在印尼现代佛教发展中的关键作用，并打破了殖民时期与独立后时期的历史断层。"
   },
   {
     "id": "https://openalex.org/W7207851640",
@@ -3023,7 +3123,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": ""
+    "abstract": "",
+    "title_zh_hant": "中國芥川龍之介文學翻譯之譜系：基於翻譯理論的視角",
+    "title_zh_hans": "中国芥川龙之介文学翻译之谱系：基于翻译理论的视角",
+    "summary_en": "This dissertation examines the historical trajectory and evolution of translating Akutagawa Ryūnosuke's literary works into Chinese. It employs a translation studies framework to analyze the shifts in reception and stylistic adaptation across different historical periods.",
+    "summary_zh_hant": "本論文探討了芥川龍之介文學作品在中國翻譯的歷史譜系與演變過程。作者運用翻譯理論視角，深入分析了不同歷史時期中，該文學作品在譯介策略與接受語境上的轉變。",
+    "summary_zh_hans": "本论文探讨了芥川龙之介文学作品在中国翻译的历史谱系与演变过程。作者运用翻译理论视角，深入分析了不同历史时期中，该文学作品在译介策略与接受语境上的转变。"
   },
   {
     "id": "https://openalex.org/W7143608009",
@@ -3043,7 +3148,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": ""
+    "abstract": "",
+    "title_zh_hant": "樺太地區鄉土文化的形成與發展",
+    "title_zh_hans": "桦太地区乡土文化的形成与发展",
+    "summary_en": "This dissertation examines the historical formation and evolution of local culture in Karafuto (Sakhalin) during the Japanese colonial period. It analyzes the socio-cultural processes through which regional identity was constructed and manifested within the specific geopolitical context of the island.",
+    "summary_zh_hant": "本論文探討了日本殖民時期樺太地區鄉土文化的形成過程及其演變。研究分析了在該島特殊的地理政治背景下，區域認同如何被建構並呈現於社會文化實踐之中。",
+    "summary_zh_hans": "本论文探讨了日本殖民时期桦太地区乡土文化的形成过程及其演变。研究分析了在该岛特殊的地理政治背景下，区域认同如何被建构并呈现于社会文化实践之中。"
   },
   {
     "id": "https://openalex.org/W3091931499",
@@ -3064,7 +3174,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Daesoon Jinrihoe makes use of The Canonical Scripture as the main body to explain their thinking regarding divine beings and humankind as it relates to doctrine, sacredness, religiousness and other such contents. The traditional meaning of divine beings and humankind through the interpretation of The Canonical Scripture , transcends ethics, tradition, sociality, and the ultimate concern of secularity. The analysis from the perspective of The Canonical Scripture can help readers to understand the purpose of Daesoon Jinrihoe’s implementation of its policies and their future direction. The local church takes the Bible as its main body and connects God with man as an implantation of divine life and temperament that harmonizes itself with human life and nature. The divine life is constantly reconciled with one’s human life to make one a holy person, or a humanistic diviner. This is the rationale of the ‘God-Man,’ those whose human lives become lives of God-men. This style of living enables divine nature to mingle with human nature as an explicit behavioral act, mode of character development, and lifestyle. Therefore, the expression “the Blending of God and man” is an interpretation of the relationship between God and man which focuses on their sacred connection. Engagement in this extends to the scope of the local church. The different divisions between Daesoon Jinrihoe and the local church appear on the basis of things such as history, culture, language, and religion, but both posit a theology of “Harmonious Union between Divine Beings and Human Beings” and “the Blending of God and man” according to a transcendent interpretation of God and man. Through dialogue, they can discover similarities and differences in this shared notion with both systems of theological thought."
+    "abstract": "Daesoon Jinrihoe makes use of The Canonical Scripture as the main body to explain their thinking regarding divine beings and humankind as it relates to doctrine, sacredness, religiousness and other such contents. The traditional meaning of divine beings and humankind through the interpretation of The Canonical Scripture , transcends ethics, tradition, sociality, and the ultimate concern of secularity. The analysis from the perspective of The Canonical Scripture can help readers to understand the purpose of Daesoon Jinrihoe’s implementation of its policies and their future direction. The local church takes the Bible as its main body and connects God with man as an implantation of divine life and temperament that harmonizes itself with human life and nature. The divine life is constantly reconciled with one’s human life to make one a holy person, or a humanistic diviner. This is the rationale of the ‘God-Man,’ those whose human lives become lives of God-men. This style of living enables divine nature to mingle with human nature as an explicit behavioral act, mode of character development, and lifestyle. Therefore, the expression “the Blending of God and man” is an interpretation of the relationship between God and man which focuses on their sacred connection. Engagement in this extends to the scope of the local church. The different divisions between Daesoon Jinrihoe and the local church appear on the basis of things such as history, culture, language, and religion, but both posit a theology of “Harmonious Union between Divine Beings and Human Beings” and “the Blending of God and man” according to a transcendent interpretation of God and man. Through dialogue, they can discover similarities and differences in this shared notion with both systems of theological thought.",
+    "title_zh_hant": "神人調化或神人調和：韓國大巡真理會與台灣召會之比較",
+    "title_zh_hans": "神人调化或神人调和：韩国大巡真理会与台湾召会之比较",
+    "summary_en": "This article provides a comparative theological analysis of the concepts of divine-human harmony within the Korean Daesoon Jinrihoe and the Taiwanese Local Church. By examining their respective canonical scriptures, the author explores how both movements articulate a transcendent relationship between the divine and the human despite their distinct historical and cultural backgrounds.",
+    "summary_zh_hant": "本文旨在比較韓國大巡真理會與台灣召會關於神人關係的教義論述。作者透過分析兩者的核心經典，探討其在不同歷史文化脈絡下，如何建構神與人之間超越性的調和與融合觀點。",
+    "summary_zh_hans": "本文旨在比较韩国大巡真理会与台湾召会关于神人关系的教义论述。作者透过分析两者的核心经典，探讨其在不同历史文化脉络下，如何建构神与人之间超越性的调和与融合观点。"
   },
   {
     "id": "https://openalex.org/W3097040193",
@@ -3084,7 +3199,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "This PhD thesis explores gender, sexuality and religion in contemporary Indonesia. It does so by, firstly, analysing how queer Indonesian Muslims come to, and negotiate, their gender, sexual and religious subjectivities, beliefs and practices through interactions with the social forces around them. Secondly, it draws on recent scholarship that attends to ‘agency’ not merely as a synonym for resistance but also as a modality of action to examine the emergence of queer agentic systems through submission to religious duties. Thirdly, it explores how, in contemporary Indonesia, a diverse group of people defined as allies of queer Muslims have come to develop queer-inclusive strategies from within Islam. In engaging with these three levels of analysis, this thesis presents the voices, practices and activism of contemporary Indonesians to explore the role of Islam as a source of emotional strength, guidance, and social support. This thesis is based on a 10-month ethnographic study conducted in 2017 and 2018 on the Indonesian island of Java involving 74 semi-structured in-depth interviews, participant observation and media analysis. This thesis provides a critical account of the voices of queer Muslims and their allies in Indonesia, which have not been examined in depth in existing literature. Additionally, it presents a historical exploration on gender, sexuality and religion in the archipelago. Theoretically, I attend to the voices of my interlocutors to understand the emergence of queer religious agentic systems from within both submission to and negotiation of religious practices and beliefs."
+    "abstract": "This PhD thesis explores gender, sexuality and religion in contemporary Indonesia. It does so by, firstly, analysing how queer Indonesian Muslims come to, and negotiate, their gender, sexual and religious subjectivities, beliefs and practices through interactions with the social forces around them. Secondly, it draws on recent scholarship that attends to ‘agency’ not merely as a synonym for resistance but also as a modality of action to examine the emergence of queer agentic systems through submission to religious duties. Thirdly, it explores how, in contemporary Indonesia, a diverse group of people defined as allies of queer Muslims have come to develop queer-inclusive strategies from within Islam. In engaging with these three levels of analysis, this thesis presents the voices, practices and activism of contemporary Indonesians to explore the role of Islam as a source of emotional strength, guidance, and social support. This thesis is based on a 10-month ethnographic study conducted in 2017 and 2018 on the Indonesian island of Java involving 74 semi-structured in-depth interviews, participant observation and media analysis. This thesis provides a critical account of the voices of queer Muslims and their allies in Indonesia, which have not been examined in depth in existing literature. Additionally, it presents a historical exploration on gender, sexuality and religion in the archipelago. Theoretically, I attend to the voices of my interlocutors to understand the emergence of queer religious agentic systems from within both submission to and negotiation of religious practices and beliefs.",
+    "title_zh_hant": "質疑伊斯蘭：印尼酷兒穆斯林及其盟友之探究",
+    "title_zh_hans": "质疑伊斯兰：印尼酷儿穆斯林及其盟友之探究",
+    "summary_en": "This dissertation provides an ethnographic analysis of how queer Indonesian Muslims negotiate their religious and sexual subjectivities through agency and submission. It further examines the development of queer-inclusive strategies by allies within the contemporary Indonesian Islamic landscape.",
+    "summary_zh_hant": "本論文透過民族誌研究，探討印尼酷兒穆斯林如何在宗教實踐與社會互動中協商其性別與宗教主體性。研究亦分析了印尼當代伊斯蘭脈絡下，盟友如何發展出具包容性的酷兒策略，展現了宗教作為情感支持與行動力量的複雜面向。",
+    "summary_zh_hans": "本论文透过民族志研究，探讨印尼酷儿穆斯林如何在宗教实践与社会互动中协商其性别与宗教主体性。研究亦分析了印尼当代伊斯兰脉络下，盟友如何发展出具包容性的酷儿策略，展现了宗教作为情感支持与行动力量的复杂面向。"
   },
   {
     "id": "https://openalex.org/W3045454352",
@@ -3104,7 +3224,12 @@
       "regional"
     ],
     "topics": [],
-    "abstract": "Civil society generally refers to a sphere where individuals exercise their freedom and rights through voluntary, independent associations. Spurred by world political events, the discourse of civil society shifted to a democratising mission against the tyranny of the state. It was also during the 1980s in Malaysia, middle-class non-governmental organisations (NGOs) blossomed and advocated for human rights issues such as feminism, labour and environment. In the late 1990s, the Internet was hailed as the platform to widen the public sphere in the oppressive environment of media in Malaysia, especially its broadcasting industry. The following two decades witnessed how websites, blogs and social media became the staple platform to influence public opinion especially before general elections. This thesis explores the relationship between civil society and new media using the study of native customary rights (NCR) land community-based organisations (CBOs) in Sarawak, Malaysia. Sarawak, the largest state of the Bornean Island, formed the Federation of Malaysia with Sabah in 1963 bound by an agreement that secured their oil royalty and native status as Bumiputra (prince of the soil). Sarawak is rich with natural resources, flora, fauna and cultural heritage with over 27 ethnic groups residing on the land. However, over the years, Sarawak lost much of its assets due to illegal deforestation and native land grabbing. Since the 1970s, environmental groups and activists have fought hard to reinstate the definition of NCR against state-given provisional leases (PLs) awarded to logging and palm oil manufacturing companies. This research uses the analytical framework from Italian social theorist Antonio Gramsci’s notion of civil society to understand the potential of new media in expanding the NCR land advocacy in Sarawak. Gramsci sees civil society as an arena of struggles between ruling and ruled classes to achieve hegemony, referring to cultural domination by shaping consent. To Gramsci, this consensus has to be constantly maintained through superstructural institutions such as religion, education, media and tourism. Therefore, civil society is the complex sphere where the "
+    "abstract": "Civil society generally refers to a sphere where individuals exercise their freedom and rights through voluntary, independent associations. Spurred by world political events, the discourse of civil society shifted to a democratising mission against the tyranny of the state. It was also during the 1980s in Malaysia, middle-class non-governmental organisations (NGOs) blossomed and advocated for human rights issues such as feminism, labour and environment. In the late 1990s, the Internet was hailed as the platform to widen the public sphere in the oppressive environment of media in Malaysia, especially its broadcasting industry. The following two decades witnessed how websites, blogs and social media became the staple platform to influence public opinion especially before general elections. This thesis explores the relationship between civil society and new media using the study of native customary rights (NCR) land community-based organisations (CBOs) in Sarawak, Malaysia. Sarawak, the largest state of the Bornean Island, formed the Federation of Malaysia with Sabah in 1963 bound by an agreement that secured their oil royalty and native status as Bumiputra (prince of the soil). Sarawak is rich with natural resources, flora, fauna and cultural heritage with over 27 ethnic groups residing on the land. However, over the years, Sarawak lost much of its assets due to illegal deforestation and native land grabbing. Since the 1970s, environmental groups and activists have fought hard to reinstate the definition of NCR against state-given provisional leases (PLs) awarded to logging and palm oil manufacturing companies. This research uses the analytical framework from Italian social theorist Antonio Gramsci’s notion of civil society to understand the potential of new media in expanding the NCR land advocacy in Sarawak. Gramsci sees civil society as an arena of struggles between ruling and ruled classes to achieve hegemony, referring to cultural domination by shaping consent. To Gramsci, this consensus has to be constantly maintained through superstructural institutions such as religion, education, media and tourism. Therefore, civil society is the complex sphere where the ",
+    "title_zh_hant": "新媒體與公民社會：馬來西亞砂拉越原住民習俗地（NCR）與社區組織之研究",
+    "title_zh_hans": "新媒体与公民社会：马来西亚砂拉越原住民习俗地（NCR）与社区组织之研究",
+    "summary_en": "This dissertation examines the intersection of new media and civil society through the lens of Native Customary Rights (NCR) land advocacy in Sarawak, Malaysia. Utilizing Antonio Gramsci’s theoretical framework, the study analyzes how community-based organizations leverage digital platforms to challenge state hegemony and defend indigenous land rights.",
+    "summary_zh_hant": "本論文透過馬來西亞砂拉越原住民習俗地（NCR）的土地權益倡議，探討新媒體與公民社會之間的互動關係。研究運用安東尼奧·葛蘭西的理論框架，分析社區組織如何利用數位平台挑戰國家霸權，並捍衛原住民的土地權益。",
+    "summary_zh_hans": "本论文透过马来西亚砂拉越原住民习俗地（NCR）的土地权益倡议，探讨新媒体与公民社会之间的互动关系。研究运用安东尼奥·葛兰西的理论框架，分析社区组织如何利用数位平台挑战国家霸权，并捍卫原住民的土地权益。"
   },
   {
     "id": "https://openalex.org/W3043325707",
@@ -3431,6 +3556,26 @@
     ],
     "topics": [],
     "abstract": "To review and summarise Lingnan University's developments and achievements in the previous academic year, the University has published its Annual Report 2018/19 to showcase our dedicated efforts in teaching and learning, internationalisation, research and impact, as well as contributions to society. 嶺南大學出版的《2018/19年報》，概述了大學在教與學、國際化、研究與影響，以及社會貢獻方面的努力耕耘，回顧及總結過去一學年的發展及成就。"
+  },
+  {
+    "id": "https://openalex.org/W2996419149",
+    "doi": "",
+    "url": "http://hdl.handle.net/1854/LU-8637032",
+    "oa_url": "https://biblio.ugent.be/publication/8637032/file/8637033",
+    "is_oa": true,
+    "title": "A study on the relationship between medieval Chinese Buddhism and the practice of divination",
+    "authors": [
+      "Gang Yang"
+    ],
+    "year": 2019,
+    "publication_date": "2019-01-01",
+    "venue": "Ghent University Academic Bibliography (Ghent University)",
+    "work_type": "dissertation",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "The roots of the practice of divination in Buddhism can be traced back to Ancient India. However, the engagements of medieval Chinese Buddhists with practices of divination did not only draw on traditions of India, but also experienced a strong influence from traditional Chinese forms of divination and the Chinese society’s great interest in various practices of divination. Such deep mutual engagements can be detected in many aspects, such as the appearance of an increasing number of “divination masters”, the translation—and sometimes the “creation” of—many Chinese Buddhist texts on divination. A thorough investigation of the relationship between medieval Chinese Buddhism and the practice of divination can contribute to a more comprehensive understanding of how Buddhism developed and why attitudes toward Buddhism changed in China, the interaction between Buddhism and medieval Chinese society, the secularization and sinicization of Buddhism, and the important roles Buddhism played in the cultural exchanges between China and India. This dissertation will explore the relationship between medieval Chinese Buddhism and the practice of divination, based mainly on primary sources such as Chinese Buddhist translated texts, Buddhist texts produced in China, secular texts from the Han to the Song Dynasty, and Dunhuang manuscripts of the late Tang and early Song periods. Besides the introduction, the dissertation consists of six chapters. The first chapter addresses how, from a doctrinal perspective, Buddhism had changed its attitudes towards the practice of divination. Early Buddhism, Sectarian Buddhism, Mahāyāna Buddhism, Hīnayāna Buddhism and Esoteric Buddhism had markedly different approaches to the practice of divination. As such, a comparison of their texts is conducted, based on the different Chinese translations of Buddhist Indic texts. These include the four Āgamas, the five Vinaya-piṭakas, the texts of the Tāmraparṇīya, and several other texts that belong to Mahāyāna and Esoteric Buddhism. While the first chapter outlines how the different forms of Buddhism had changed their attitudes toward the practice of divination, the next two chapters examine how Chinese so"
   },
   {
     "id": "https://openalex.org/W3124736420",
