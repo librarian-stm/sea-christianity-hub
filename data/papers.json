@@ -25,6 +25,33 @@
     "summary_zh_hans": "本文透过分析印尼鲁滕教区三次主教代表会议的愿景，探讨宗教在地方社会变迁中所扮演的转型角色。研究采用建构式定性方法，深入剖析教会如何将自身定位为推动社会转型的动力源泉与实践主体。"
   },
   {
+    "id": "https://openalex.org/W7250953114",
+    "doi": "https://doi.org/10.22515/ajdc.v7i1.15087",
+    "url": "https://doi.org/10.22515/ajdc.v7i1.15087",
+    "oa_url": "",
+    "is_oa": false,
+    "title": "Philanthropy As Religious Contestation In Public Sphere: A Comparative Study of Islamic and Christian Organizations in Indonesia",
+    "authors": [
+      "Abdullah Muslich Rizal Maulana",
+      "Avatari Nashihatu 'Ulwania",
+      "Khofiffa Assakhyyu Qorib"
+    ],
+    "year": 2026,
+    "publication_date": "2026-12-13",
+    "venue": "Academic Journal of Da wa and Communication",
+    "work_type": "article",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "This study examines religion-based philanthropy in Indonesia by analyzing how Islamic da’wa and Christian missions interact and contest symbolic legitimacy within the public sphere. Using a qualitative comparative case study design, this research combines content analysis of institutional documents and media reports with semi-structured interviews involving selected major Islamic and Christian philanthropic organizations—namely Aksi Cepat Tanggap (ACT), Dompet Dhuafa, Mualaf Center Nasional Aya Sofya Indonesia, Wahana Visi Indonesia (WVI), MissionCare, and Yayasan Karina Kas. The findings demonstrate that while theological mandates of da’wa and diakonia drive inclusive humanitarian services across education, health, and disaster relief, philanthropic visibility in the public sphere also generates discursive contestation. Rather than resulting in overt institutional conflict, this contestation manifests in symbolic boundary-making, divergent media framings, and competing narratives of humanitarian legitimacy, as illustrated in disaster response controversies. The study concludes by highlighting the need for ethical interfaith frameworks in humanitarian governance.",
+    "title_zh_hant": "公共領域中的宗教競爭與慈善事業：印尼伊斯蘭與基督教組織之比較研究",
+    "title_zh_hans": "公共领域中的宗教竞争与慈善事业：印尼伊斯兰与基督教组织之比较研究",
+    "summary_en": "This study investigates how Islamic da’wa and Christian diakonia organizations in Indonesia utilize humanitarian philanthropy to negotiate symbolic legitimacy within the public sphere. It argues that these activities foster discursive contestation through boundary-making and media framing, necessitating the development of ethical interfaith frameworks for humanitarian governance.",
+    "summary_zh_hant": "本研究探討印尼的伊斯蘭宣教（da’wa）與基督教服務（diakonia）組織如何透過人道慈善事業，在公共領域中爭取象徵性的合法性。研究指出，這些慈善活動透過符號邊界劃定與媒體框架產生論述競爭，並強調建立跨宗教人道治理倫理框架的必要性。",
+    "summary_zh_hans": "本研究探讨印尼的伊斯兰宣教（da’wa）与基督教服务（diakonia）组织如何通过人道慈善事业，在公共领域中争取象征性的合法性。研究指出，这些慈善活动通过符号边界划定与媒体框架产生论述竞争，并强调建立跨宗教人道治理伦理框架的必要性。"
+  },
+  {
     "id": "https://openalex.org/W7248816289",
     "doi": "https://doi.org/10.7832/54-601",
     "url": "https://doi.org/10.7832/54-601",
@@ -133,8 +160,8 @@
     "id": "https://openalex.org/W7240930439",
     "doi": "https://doi.org/10.30648/dun.v11i2.2560",
     "url": "https://doi.org/10.30648/dun.v11i2.2560",
-    "oa_url": "https://sttintheos.ac.id/e-journal/index.php/dunamis/article/download/2560/638",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Pelepasan, Pengenalan, dan Pendamaian: Manifesto Nazaret sebagai Tata Bahasa Pneumatologis bagi Pentakostalisme Indonesia",
     "authors": [
       "Florian Simatupang"
@@ -233,8 +260,8 @@
     "id": "https://openalex.org/W7224775802",
     "doi": "https://doi.org/10.30648/dun.v11i1.2134",
     "url": "https://doi.org/10.30648/dun.v11i1.2134",
-    "oa_url": "https://sttintheos.ac.id/e-journal/index.php/dunamis/article/download/2134/632",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Inkulturasi Transformatif dalam Liturgi Kehidupan: Relevansi Gagasan Peter C. Phan dalam Konteks Indonesia",
     "authors": [
       "Yoseph Selvinus Agut",
@@ -291,8 +318,8 @@
     "id": "https://openalex.org/W7223319336",
     "doi": "https://doi.org/10.29210/994240",
     "url": "https://doi.org/10.29210/994240",
-    "oa_url": "https://lentera.eloracenter.org/lentera/article/download/424/360",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Locus theologicus in marine ethno-conservation: theological phenomenology of Tiyaitiki practice in papuan coastal communities",
     "authors": [
       "Yane Rosmawati Maahury",
@@ -1248,7 +1275,7 @@
     "is_oa": true,
     "title": "At the Crossroads of Dhamma and the Gospel: The Church and Theology of Myanmar (Burma)",
     "authors": [
-      "Dariusz Sergiusz Klejnowski-Różycki",
+      "Dariusz Klejnowski-Różycki",
       "Piotr Sękowski",
       "Bartłomiej Cudziło"
     ],
@@ -1351,7 +1378,7 @@
     "is_oa": true,
     "title": "Christianity in the Kingdom of the Khmers: The Church and Theology of Cambodia",
     "authors": [
-      "Dariusz Sergiusz Klejnowski-Różycki",
+      "Dariusz Klejnowski-Różycki",
       "Piotr Sękowski",
       "Bartłomiej Cudziło"
     ],
@@ -1795,7 +1822,7 @@
     "is_oa": true,
     "title": "Christianity in the Socialist Kingdom on the Mekong: The Church and Theology of Laos",
     "authors": [
-      "Dariusz Sergiusz Klejnowski-Różycki",
+      "Dariusz Klejnowski-Różycki",
       "Piotr Sękowski",
       "Bartłomiej Cudziło"
     ],
@@ -3488,9 +3515,9 @@
   {
     "id": "https://openalex.org/W3008864560",
     "doi": "https://doi.org/10.7488/era/121",
-    "url": "https://hdl.handle.net/1842/36819",
-    "oa_url": "https://hdl.handle.net/1842/36819",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/121",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Order from chaos: agonism and salvation among Khmer Evangelical Christians in Phnom Penh, Cambodia",
     "authors": [
       "Quentin Adam Marshall"
