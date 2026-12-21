@@ -1544,7 +1544,7 @@
     ],
     "year": 2025,
     "publication_date": "2025-12-31",
-    "venue": "ULUMUNA",
+    "venue": "Ulumuna",
     "work_type": "article",
     "regions": [
       "regional"
@@ -1573,7 +1573,7 @@
     ],
     "year": 2025,
     "publication_date": "2025-12-31",
-    "venue": "International Journal on Culture History and Religion",
+    "venue": "International Journal on Culture, History, and Religion",
     "work_type": "article",
     "regions": [
       "regional"
@@ -1641,8 +1641,8 @@
     "id": "https://openalex.org/W7117258573",
     "doi": "https://doi.org/10.46567/ijt.v13i2.661",
     "url": "https://doi.org/10.46567/ijt.v13i2.661",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://indotheologyjournal.org/index.php/home/article/download/661/359",
+    "is_oa": true,
     "title": "An Encounter Between Theology and Shamanism: Examining Shamanism, Christianity, and Nature in Southeast Asia",
     "authors": [
       "Kai Ngu"
@@ -2079,6 +2079,34 @@
     "summary_en": "This article examines the legal and ethical necessity for regulating refugee funding provided by faith-based organizations in Indonesia. Utilizing Jacques Derrida’s theory of hospitality, the study argues that formalizing civil society support is essential to bridge the gap left by international agencies and ensure a dignified life for long-term refugees.",
     "summary_zh_hant": "本文探討印尼宗教組織在難民資助方面建立法規的法律與倫理必要性。研究運用雅克·德希達的款待理論，論證規範民間社會援助對於彌補國際機構資源缺口、保障長期滯留難民之尊嚴生活至關重要。",
     "summary_zh_hans": "本文探讨印尼宗教组织在难民资助方面建立法规的法律与伦理必要性。研究运用雅克·德希达的款待理论，论证规范民间社会援助对于弥补国际机构资源缺口、保障长期滞留难民之尊严生活至关重要。"
+  },
+  {
+    "id": "https://openalex.org/W7220355479",
+    "doi": "https://doi.org/10.29635/jrcc.202006_(14).0003",
+    "url": "https://doi.org/10.29635/jrcc.202006_(14).0003",
+    "oa_url": "",
+    "is_oa": false,
+    "title": "移民與海外宣教：真耶穌教會近期的全球拓展",
+    "authors": [
+      "Joshua Sian-Chin Iap",
+      "Yen-zen Tsai",
+      "葉先秦",
+      "蔡彥仁"
+    ],
+    "year": 2025,
+    "publication_date": "2025-04-25",
+    "venue": "Journal of Research for Christianity in China (JRCC)",
+    "work_type": "article",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "The dramatic growth of Christianity in the Global South during the postcolonial era of the mid-20th century has fundamentally transformed perceptions of Western dominance and cultural imperialism in missions. These rapidly emerging Southern churches—whether pre-colonial denominations or newly independent congregations—have themselves begun overseas missionary work. Founded in Beijing in 1917, the True Jesus Church utilized overseas immigrant networks for missionary work as early as the 1920s, pioneering “reverse mission” among non-Western churches. Following the establishment of the “International United General Association,” its global expansion intensified, with non-Chinese believers steadily increasing and gradually shedding its original ethnic Chinese orientation. Discussions on religion and transnational mobility have recently become a focus in religious studies. This paper will review and discuss the True Jesus Church's transnational mobility and missionary processes within this framework, comparing its overseas expansion with that of Taiwanese or other Chinese religious groups.",
+    "title_zh_hant": "移民與海外宣教：真耶穌教會近期的全球拓展",
+    "title_zh_hans": "移民与海外宣教：真耶稣教会近期的全球拓展",
+    "summary_en": "This article examines the transnational missionary strategies of the True Jesus Church, highlighting its historical use of immigrant networks to pioneer 'reverse mission' models. It further analyzes the church's transition from an ethnic-Chinese institution to a globalized religious body, situating its development within contemporary scholarship on religion and transnational mobility.",
+    "summary_zh_hant": "本文探討真耶穌教會如何運用移民網絡進行跨國宣教，並分析其從華人導向轉型為全球化宗教團體的過程。作者將該教會的海外擴展置於宗教與跨國流動的學術框架下，並與其他華人宗教團體進行比較研究。",
+    "summary_zh_hans": "本文探讨真耶稣教会如何运用移民网络进行跨国宣教，并分析其从华人导向转型为全球化宗教团体的过程。作者将该教会的海外扩展置于宗教与跨国流动的学术框架下，并与其他华人宗教团体进行比较研究。"
   },
   {
     "id": "https://openalex.org/W4414673112",
@@ -2974,7 +3002,7 @@
     ],
     "year": 2022,
     "publication_date": "2022-12-28",
-    "venue": "ULUMUNA",
+    "venue": "Ulumuna",
     "work_type": "article",
     "regions": [
       "regional"
@@ -3515,34 +3543,6 @@
     "summary_zh_hans": "本论文透过马来西亚砂拉越原住民习俗地（NCR）的土地权益倡议，探讨新媒体与公民社会之间的互动关系。研究运用安东尼奥·葛兰西的理论框架，分析社区组织如何利用数位平台挑战国家霸权，并捍卫原住民的土地权益。"
   },
   {
-    "id": "https://openalex.org/W7220355479",
-    "doi": "",
-    "url": "https://ccspub.cc/jrcc/article/view/179",
-    "oa_url": "",
-    "is_oa": false,
-    "title": "移民與海外宣教：真耶穌教會近期的全球拓展",
-    "authors": [
-      "Joshua Sian-Chin Iap",
-      "Yen-zen Tsai",
-      "葉先秦",
-      "蔡彥仁"
-    ],
-    "year": 2020,
-    "publication_date": "2020-06-01",
-    "venue": "Journal of Research for Christianity in China (JRCC)",
-    "work_type": "article",
-    "regions": [
-      "regional"
-    ],
-    "topics": [],
-    "abstract": "The dramatic growth of Christianity in the Global South during the postcolonial era of the mid-20th century has fundamentally transformed perceptions of Western dominance and cultural imperialism in missions. These rapidly emerging Southern churches—whether pre-colonial denominations or newly independent congregations—have themselves begun overseas missionary work. Founded in Beijing in 1917, the True Jesus Church utilized overseas immigrant networks for missionary work as early as the 1920s, pioneering “reverse mission” among non-Western churches. Following the establishment of the “International United General Association,” its global expansion intensified, with non-Chinese believers steadily increasing and gradually shedding its original ethnic Chinese orientation. Discussions on religion and transnational mobility have recently become a focus in religious studies. This paper will review and discuss the True Jesus Church's transnational mobility and missionary processes within this framework, comparing its overseas expansion with that of Taiwanese or other Chinese religious groups.",
-    "title_zh_hant": "移民與海外宣教：真耶穌教會近期的全球拓展",
-    "title_zh_hans": "移民与海外宣教：真耶稣教会近期的全球拓展",
-    "summary_en": "This article examines the transnational missionary strategies of the True Jesus Church, highlighting its historical use of immigrant networks to pioneer 'reverse mission' models. It further analyzes the church's transition from an ethnic-Chinese institution to a globalized religious body, situating its development within contemporary scholarship on religion and transnational mobility.",
-    "summary_zh_hant": "本文探討真耶穌教會如何運用移民網絡進行跨國宣教，並分析其從華人導向轉型為全球化宗教團體的過程。作者將該教會的海外擴展置於宗教與跨國流動的學術框架下，並與其他華人宗教團體進行比較研究。",
-    "summary_zh_hans": "本文探讨真耶稣教会如何运用移民网络进行跨国宣教，并分析其从华人导向转型为全球化宗教团体的过程。作者将该教会的海外扩展置于宗教与跨国流动的学术框架下，并与其他华人宗教团体进行比较研究。"
-  },
-  {
     "id": "https://openalex.org/W3043325707",
     "doi": "",
     "url": "http://hdl.handle.net/11455/99704",
@@ -3783,7 +3783,7 @@
     "is_oa": true,
     "title": "中晚唐詩歌“學問化”研究 ：從類書與“類”的觀念切入= The “erudite” tendency in Middle and Late Tang poetry (760s-870s CE) : from the perspectives of category-books (Leishu) and the concept of \"category\"",
     "authors": [
-      "Zhitian 王治田 Wang"
+      "王治田"
     ],
     "year": 2020,
     "publication_date": "2020-01-01",
@@ -4231,7 +4231,7 @@
     "url": "https://doi.org/10.32657/10356/73054",
     "oa_url": "https://doi.org/10.32657/10356/73054",
     "is_oa": true,
-    "title": "達志通欲 ： 朝鮮漢語譯官與十七至十九世紀的中朝關係 = Communicating likings and needs : Chinese interpreters of Chosŏn and Sino-Chosŏn relations",
+    "title": "達志通欲 ： 朝鮮漢語譯官與十七至十九世紀的中朝關係",
     "authors": [
       "Lok-yin Law"
     ],
@@ -4407,7 +4407,7 @@
     "url": "https://repository.hkbu.edu.hk/etd_oa/257",
     "oa_url": "",
     "is_oa": false,
-    "title": "《狼圖騰》、《塵埃落定》英譯研究 : 從互文性角度分析兩部以中國少數民族邊地為背景的中文小說英譯 = A study of wolf totem and red poppies : an intertextual analysis of English translations of two Chinese novels set in China's ethnic minority regions",
+    "title": "《狼圖騰》、《塵埃落定》英譯研究 : 從互文性角度分析兩部以中國少數民族邊地為背景的中文小說英譯",
     "authors": [
       "李慧敏"
     ],
