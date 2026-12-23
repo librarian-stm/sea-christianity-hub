@@ -703,9 +703,9 @@
   {
     "id": "https://openalex.org/W3196341330",
     "doi": "https://doi.org/10.82444/warw.33830854",
-    "url": "http://wrap.warwick.ac.uk/157857/1/WRAP_Theses_Rumsby_2020.pdf",
-    "oa_url": "https://wrap.warwick.ac.uk/157857/1/WRAP_Theses_Rumsby_2020.pdf",
-    "is_oa": true,
+    "url": "https://doi.org/10.82444/warw.33830854",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Alternative routes to development? The everyday political economy of Christianisation among a marginalised ethnic minority in Vietnam’s highlands",
     "authors": [
       "Seb Rumsby"
@@ -1093,8 +1093,8 @@
     "id": "https://openalex.org/W7160204380",
     "doi": "https://doi.org/10.55197/qjssh.v7i2.1106",
     "url": "https://doi.org/10.55197/qjssh.v7i2.1106",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://www.qjssh.com/index.php/qjssh/article/download/1106/763",
+    "is_oa": true,
     "title": "ADHERENCE, CHALLENGES AND REVITALIZATION: UNDERSTANDING THE DECLINE OF TRADITIONAL CHINESE RELIGIONS IN MALAYSIA",
     "authors": [
       "Joongku Lee",
@@ -2035,7 +2035,7 @@
     "title": "Pastoral Theology Relevant for Contemporary Indonesia",
     "authors": [
       "Minta Jernih Ndruru",
-      "Deniel Susanto"
+      "Daniel Susanto"
     ],
     "year": 2025,
     "publication_date": "2025-04-30",
@@ -3646,9 +3646,9 @@
   {
     "id": "https://openalex.org/W3008864560",
     "doi": "https://doi.org/10.7488/era/121",
-    "url": "https://doi.org/10.7488/era/121",
-    "oa_url": "",
-    "is_oa": false,
+    "url": "https://hdl.handle.net/1842/36819",
+    "oa_url": "https://hdl.handle.net/1842/36819",
+    "is_oa": true,
     "title": "Order from chaos: agonism and salvation among Khmer Evangelical Christians in Phnom Penh, Cambodia",
     "authors": [
       "Quentin Adam Marshall"
