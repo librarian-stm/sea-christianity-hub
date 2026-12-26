@@ -340,6 +340,31 @@
     "summary_zh_hans": "本文探讨了法国传教士 F.-M. 萨维纳于 1920 年撰写的一份关于巴赛·沃领导的苗族起义之机密报告。通过对该档案的历史分析，文章揭示了殖民统治下的权力运作以及原住民在面对帝国压迫时的抵抗策略。"
   },
   {
+    "id": "https://openalex.org/W7243288930",
+    "doi": "https://doi.org/10.30995/kur.v12i3.1292",
+    "url": "https://sttpb.ac.id/e-journal/index.php/kurios/article/view/1292",
+    "oa_url": "https://sttpb.ac.id/e-journal/index.php/kurios/article/download/1292/615",
+    "is_oa": true,
+    "title": "Beyond the romance of local wisdom: A critique of indigenous essentialism in Indonesian contextual ecotheology",
+    "authors": [
+      "Tonny Andrian Stefanus"
+    ],
+    "year": 2026,
+    "publication_date": "2026-11-30",
+    "venue": "Kurios",
+    "work_type": "article",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "Indonesian contextual ecotheology increasingly turns to local wisdom and adat communities as resources for responding to the ecological crisis. This article argues that much of this turn rests on an essentialist and romantic image of adat as harmonious, static, and naturally conservationist. Combining a critical literature review with a constructive theological method, the study maps three faces of this romanticism (romantic, instrumental, and confirmatory) and analyzes them through Tania Li’s notion of the “tribal slot,” Kathryn Tanner’s postmodern theory of culture, and Indonesian scholarship on Indigenous religion. It then reconstructs five theological loci (creation and fall, incarnation, imago Dei, pneumatology, and eschatology) to move from romantic appreciation toward critical solidarity. The article proposes five criteria for a non-romantic contextual ecotheology: Indigenous communities as theological subjects, adat as historical rather than static, two-way critique, justice before appreciation, and the theologian’s reflexivity. These criteria call the Indonesian church to stand with Indigenous peoples in their struggles over land and life.",
+    "title_zh_hant": "超越地方智慧的浪漫化：對印尼處境化生態神學中原住民本質主義的批判",
+    "title_zh_hans": "超越地方智慧的浪漫化：对印尼处境化生态神学中原住民本质主义的批判",
+    "summary_en": "This article critiques the essentialist and romanticized reliance on indigenous adat traditions within Indonesian contextual ecotheology. It proposes a constructive framework that shifts from idealized appreciation toward critical solidarity, emphasizing justice and the historical agency of indigenous communities.",
+    "summary_zh_hant": "本文批判了印尼處境化生態神學中對原住民傳統（adat）本質主義與浪漫化的依賴。作者提出了一種建設性的神學框架，主張從理想化的欣賞轉向批判性的團結，並強調正義與原住民社群的歷史主體性。",
+    "summary_zh_hans": "本文批判了印尼处境化生态神学中对原住民传统（adat）本质主义与浪漫化的依赖。作者提出了一种建设性的神学框架，主张从理想化的欣赏转向批判性的团结，并强调正义与原住民社群的历史主体性。"
+  },
+  {
     "id": "https://openalex.org/W7240930439",
     "doi": "https://doi.org/10.30648/dun.v11i2.2560",
     "url": "https://doi.org/10.30648/dun.v11i2.2560",
@@ -2694,7 +2719,7 @@
       "Johannes M. Luetz"
     ],
     "year": 2024,
-    "publication_date": "2024-05-01",
+    "publication_date": "2024-05-31",
     "venue": "International Review of Mission",
     "work_type": "article",
     "regions": [
@@ -3748,9 +3773,9 @@
   {
     "id": "https://openalex.org/W3008864560",
     "doi": "https://doi.org/10.7488/era/121",
-    "url": "https://doi.org/10.7488/era/121",
-    "oa_url": "",
-    "is_oa": false,
+    "url": "https://hdl.handle.net/1842/36819",
+    "oa_url": "https://hdl.handle.net/1842/36819",
+    "is_oa": true,
     "title": "Order from chaos: agonism and salvation among Khmer Evangelical Christians in Phnom Penh, Cambodia",
     "authors": [
       "Quentin Adam Marshall"
