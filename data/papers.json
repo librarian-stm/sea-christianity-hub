@@ -390,6 +390,32 @@
     "summary_zh_hans": "本研究透过路加福音4章18-19节的拿撒勒宣言，重新诠释亚洲神学中“解放、认同与对话”的三大支柱。作者主张这些维度应被视为圣灵膏抹下统一的禧年行动，并藉此回应印尼五旬节派在面对殖民性与宗教关系时的独特神学挑战。"
   },
   {
+    "id": "https://openalex.org/W7240041032",
+    "doi": "https://doi.org/10.1016/j.wds.2026.100395",
+    "url": "https://doi.org/10.1016/j.wds.2026.100395",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S2772655X2600128X/pdf",
+    "is_oa": true,
+    "title": "Religious conversion and the restructuring of local power: Authority pluralism, negotiated governance, and sustainable development in Vietnam’s southern central highlands",
+    "authors": [
+      "Lê Thị Hà",
+      "Huynh Ngoc Thu"
+    ],
+    "year": 2026,
+    "publication_date": "2026-11-26",
+    "venue": "World Development Sustainability",
+    "work_type": "article",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "Inclusive local governance, a core aim of Sustainable Development Goal 16, depends on knowing whom communities recognise as legitimate when state, religious and customary institutions overlap. This article examines how local authority has changed among the K’ho, Mnông and Ê-đê of Vietnam’s Southern Central Highlands, where most households have converted to Catholicism or Protestantism and where land use, livelihoods and local administration have also changed. It combines participant observation, 38 in-depth interviews, more than 120 semi-structured conversations and a household survey (N = 300) conducted in 2022. Religious officeholders were most often named as the most respected figures (68.6% of Protestant and 42.2% of Catholic households), yet state officials were most often named as the people usually approached to settle disagreements between families (52.3%). Two in five households that most respected a religious officeholder named state officials for such disagreements. Recognition thus depends on the kind of problem at hand. State officials hold sanction and procedure, religious officeholders hold moral mediation, the management of misfortune and collective mobilisation, and village elders retain a narrower symbolic role. Interviewees report that local authorities ask priests, pastors and deacons to admonish residents before fines are imposed, so that coercion follows moral persuasion. The pattern varies by denomination and ethnic group and reflects changes in land, administration and livelihood as well as conversion. The article proposes a domain-specific, situational account of authority that extends Weber’s typology and identifies practical channels for including ethnic minority communities in local decision-making.",
+    "title_zh_hant": "宗教皈依與地方權力的重構：越南南部中央高地的權威多元主義、協商治理與永續發展",
+    "title_zh_hans": "宗教皈依与地方权力的重构：越南南部中央高地的权威多元主义、协商治理与永续发展",
+    "summary_en": "This article investigates the shifting landscape of local authority among ethnic minorities in Vietnam's Southern Central Highlands following widespread religious conversion. It proposes a domain-specific model of authority, demonstrating how religious leaders and state officials negotiate roles to manage governance and community development.",
+    "summary_zh_hant": "本文探討越南南部中央高地少數民族在經歷大規模宗教皈依後，地方權威結構的轉變。研究提出了一種領域特定的權威模型，分析宗教領袖與國家官員如何透過協商機制，共同處理地方治理與社區發展議題。",
+    "summary_zh_hans": "本文探讨越南南部中央高地少数民族在经历大规模宗教皈依后，地方权威结构的转变。研究提出了一种领域特定的权威模型，分析宗教领袖与国家官员如何通过协商机制，共同处理地方治理与社区发展议题。"
+  },
+  {
     "id": "https://openalex.org/W7236005540",
     "doi": "https://doi.org/10.5281/zenodo.24354084",
     "url": "https://doi.org/10.5281/zenodo.24354084",
@@ -3346,8 +3372,8 @@
     "id": "https://openalex.org/W7137771742",
     "doi": "",
     "url": "http://nhuir.nhu.edu.tw/handle/987654321/29043",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "http://nhuir.nhu.edu.tw/bitstream/987654321/29043/1/110NHU00750004-001.pdf",
+    "is_oa": true,
     "title": "[[alternative]]“MY DANCE JOURNEY”: Body Application, Self-Body Vocabulary Development and Performance Interpretation",
     "authors": [
       "Hsiao-Yuan Lin"
@@ -4054,8 +4080,8 @@
     "id": "https://openalex.org/W7205208684",
     "doi": "",
     "url": "http://nhuir.nhu.edu.tw/handle/987654321/27962",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "http://nhuir.nhu.edu.tw/bitstream/987654321/27962/1/107NHU00672013-003.pdf",
+    "is_oa": true,
     "title": "[[alternative]]The Theory of the Contrast of Numerology Systems in Taiwan--Focusing on the Meaning of Therapeutics",
     "authors": [
       "Shu-Wen Chi"
@@ -4381,8 +4407,8 @@
     "id": "https://openalex.org/W7137386800",
     "doi": "",
     "url": "http://nhuir.nhu.edu.tw/handle/987654321/25569",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "http://nhuir.nhu.edu.tw/bitstream/987654321/25569/1/105NHU00785024-001.pdf",
+    "is_oa": true,
     "title": "[[alternative]]Innovative Strategies for The Public Library--A Case of Puli Library",
     "authors": [
       "蘇麗雯"
