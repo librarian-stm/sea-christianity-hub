@@ -25,6 +25,81 @@
     "summary_zh_hans": "本文透过分析印尼鲁滕教区三次主教代表会议的愿景，探讨宗教在地方社会变迁中所扮演的转型角色。研究采用建构式定性方法，深入剖析教会如何将自身定位为推动社会转型的动力源泉与实践主体。"
   },
   {
+    "id": "https://openalex.org/W7255260253",
+    "doi": "https://doi.org/10.46567/ijt.v14i2.788",
+    "url": "https://doi.org/10.46567/ijt.v14i2.788",
+    "oa_url": "https://indotheologyjournal.org/index.php/home/article/download/788/396",
+    "is_oa": true,
+    "title": "Cruciform Authority: Reimagining Christian Public Vocation in Pancasila’s Plural Society",
+    "authors": [
+      "Peter Y. Hong"
+    ],
+    "year": 2026,
+    "publication_date": "2026-12-30",
+    "venue": "Indonesian Journal of Theology",
+    "work_type": "article",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "Indonesia’s founding ideology, Pancasila, sustains religious pluralism through a constitutional “middle way” that neither privatizes faith nor enforces confessional rule. Yet because Pancasila is intentionally a civic and moral framework rather than a theological one, it cannot itself authorize how any particular religious community understands its public vocation—each tradition must supply that grammar from within its own confession. This article argues that the Cosmic Reconciliation Model (CRM), grounded in the New Testament’s vision of God reconciling all things in Christ (Col 1:19–20) and the eschatological gathering of the nations (Rev 21:24–26), provides this grammar for Indonesian Christianity. Engaging both the Indonesian Protestant tradition of Christian Participation (Simatupang, Sumihe, Darmaputera, Intan) and Muslim intellectual defenses of Pancasila (Madjid, Wahid, Maarif), the article contends that the church’s public authority is grounded not in overcoming its historical vulnerability as a religious minority but in an identification with Christ’s own reconciling suffering. This cruciform authority must become visible in concrete practice: through the healing of Indonesia’s unresolved historical wounds and through faithful presence amid contemporary tests of Pancasila’s pluralist promise. The article thus reframes the Indonesian church’s public vocation as an ambassadorial posture authorized by the cross itself, moving Christian public theology beyond both minority survival and generic civic participation.",
+    "title_zh_hant": "十字架的權柄：重構潘查希拉多元社會中的基督徒公共使命",
+    "title_zh_hans": "十字架的权柄：重构潘查希拉多元社会中的基督徒公共使命",
+    "summary_en": "This article proposes a 'Cosmic Reconciliation Model' to define the public vocation of Indonesian Christianity within the pluralistic framework of Pancasila. It argues that the church's authority is rooted in a cruciform posture of reconciling suffering rather than mere civic participation or minority survival.",
+    "summary_zh_hant": "本文提出「宇宙和解模式」，旨在為印尼基督宗教在潘查希拉的多元框架下界定其公共使命。作者主張教會的權柄並非源於公民參與或少數群體的生存策略，而是植根於基督十字架受苦與和解的本質。",
+    "summary_zh_hans": "本文提出“宇宙和解模式”，旨在为印尼基督宗教在潘查希拉的多元框架下界定其公共使命。作者主张教会的权柄并非源于公民参与或少数群体的生存策略，而是植根于基督十字架受苦与和解的本质。"
+  },
+  {
+    "id": "https://openalex.org/W7255035461",
+    "doi": "https://doi.org/10.5281/zenodo.25751702",
+    "url": "https://doi.org/10.5281/zenodo.25751702",
+    "oa_url": "https://zenodo.org/records/25751703/files/01_A%E6%9B%B8_%E8%AA%B0%E6%B1%BA%E5%AE%9A%E4%BA%BA%E9%A1%9E%E7%9A%84%E8%87%AA%E7%94%B1_%E6%9B%B8%E7%A8%BF_V0.1.pdf",
+    "is_oa": true,
+    "title": "誰決定人類的自由?AI時代的開關、答案、正統與帳單",
+    "authors": [
+      "Lancelot Lu"
+    ],
+    "year": 2026,
+    "publication_date": "2026-12-29",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "work_type": "book",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "憲法寫了自由,不等於一個人拿得到自由。本書分四部、十五章,看自由從國際公約與憲法走到一個人手上,會在哪幾段變少。第一部畫出底圖;第二部談衛星、平台與模型的開關由誰決定;第三部談 AI 的回答少說了什麼,信仰與價值由誰畫線;第四部談課綱、學歷、學校退場、學費、年金與公債,怎樣在一個人還不能投票時,先替這個人排好後來的路。 全書由 AI 角色顏薇在每章首尾提問,終章把六個問題交回給應該說明的機關。本書與 AI 協作完成,法律、宗教與中國大陸法規的內容尚未經專業複核。",
+    "title_zh_hant": "誰決定人類的自由？AI時代的開關、答案、正統與帳單",
+    "title_zh_hans": "谁决定人类的自由？AI时代的开关、答案、正统与账单",
+    "summary_en": "This work examines the erosion of individual autonomy in the age of artificial intelligence, tracing how legal, technological, and educational structures constrain human freedom. Through a collaborative framework with AI, the author critiques the mechanisms of control embedded in digital platforms, religious orthodoxy, and socioeconomic policy.",
+    "summary_zh_hant": "本書探討在人工智慧時代，人類自由如何受到法律、科技平台與教育體制的結構性制約。作者透過與 AI 協作，批判性地分析了數位控制、信仰價值邊界以及社會經濟政策如何預先形塑個人的生命路徑。",
+    "summary_zh_hans": "本书探讨在人工智能时代，人类自由如何受到法律、科技平台与教育体制的结构性制约。作者透过与 AI 协作，批判性地分析了数字控制、信仰价值边界以及社会经济政策如何预先形塑个人的生命路径。"
+  },
+  {
+    "id": "https://openalex.org/W7255037213",
+    "doi": "https://doi.org/10.5281/zenodo.25752106",
+    "url": "https://doi.org/10.5281/zenodo.25752106",
+    "oa_url": "https://zenodo.org/records/25752107/files/02_B%E6%9B%B8_%E6%88%91%E7%9A%84%E4%BA%BA%E7%94%9F%EF%BC%8C%E8%AA%B0%E4%BE%86%E6%B1%BA%E5%AE%9A_%E6%9B%B8%E7%A8%BF_V0.1.pdf",
+    "is_oa": true,
+    "title": "我的人生,誰來決定?AI時代青年的第二條路",
+    "authors": [
+      "Lancelot Lu"
+    ],
+    "year": 2026,
+    "publication_date": "2026-12-29",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "work_type": "book",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "科技決定做得到什麼,制度與條件決定誰拿得到。本書分五部、十七章,依年齡走過學習、證書、第一份工作、收入、轉職、照顧家人、跨國移動、申訴與時間分配,追問青年在每一個關口有沒有第二條路。 書中附有可以自己使用的指南。各章工具與指南未經青年實測;本書與 AI 協作完成。",
+    "title_zh_hant": "我的人生，誰來決定？AI 時代青年的第二條路",
+    "title_zh_hans": "我的人生，谁来决定？AI 时代青年的第二条路",
+    "summary_en": "This work explores the intersection of technological advancement, institutional constraints, and individual agency for contemporary youth navigating the AI era. It provides a structured framework and practical tools to help young people identify alternative life paths across various developmental milestones.",
+    "summary_zh_hant": "本書探討在科技與制度的雙重制約下，當代青年如何於學習、職涯與生活抉擇中尋求自主性。作者透過十七個章節提供實用指南，協助青年在 AI 時代的各個關口探索並開闢多元的人生路徑。",
+    "summary_zh_hans": "本书探讨在科技与制度的双重制约下，当代青年如何于学习、职涯与生活抉择中寻求自主性。作者通过十七章提供实用指南，协助青年在 AI 时代的各个关口探索并开辟多元的人生路径。"
+  },
+  {
     "id": "https://openalex.org/W7253956514",
     "doi": "https://doi.org/10.31743/twp.2026.20.2.04",
     "url": "https://doi.org/10.31743/twp.2026.20.2.04",
@@ -108,8 +183,8 @@
     "id": "https://openalex.org/W7252902341",
     "doi": "https://doi.org/10.69621/jpf.v21i2.305",
     "url": "https://doi.org/10.69621/jpf.v21i2.305",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://adityawacana.id/ojs/index.php/jpf/article/download/305/326",
+    "is_oa": true,
     "title": "Dampak Kolonialisme Portugis Terhadap Penyebaran Katolisisme di Timor dan Transformasi Doktrin Extra Ecclesiam Nulla Salus Pasca Konsili Vatikan II",
     "authors": [
       "Hendrikus Ati Fahik"
@@ -264,8 +339,8 @@
     "id": "https://openalex.org/W7242746303",
     "doi": "",
     "url": "https://jurnalalkhairat.org/ojs/index.php/jkpi/article/view/2282",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://jurnalalkhairat.org/ojs/index.php/jkpi/article/download/2282/1828",
+    "is_oa": true,
     "title": "THE LOCALIZATION AND CONTINUITY OF THE KHALWATIYAH SAMMAN SUFI ORDER IN KALAENA, EAST LUWU, INDONESIA: MIGRATION, SPIRITUAL PRACTICE, AND COMMUNITY ACCEPTANCE",
     "authors": [
       "Ana Nirwana Nasir",
@@ -368,8 +443,8 @@
     "id": "https://openalex.org/W7240930439",
     "doi": "https://doi.org/10.30648/dun.v11i2.2560",
     "url": "https://doi.org/10.30648/dun.v11i2.2560",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://sttintheos.ac.id/e-journal/index.php/dunamis/article/download/2560/638",
+    "is_oa": true,
     "title": "Pelepasan, Pengenalan, dan Pendamaian: Manifesto Nazaret sebagai Tata Bahasa Pneumatologis bagi Pentakostalisme Indonesia",
     "authors": [
       "Florian Simatupang"
@@ -494,8 +569,8 @@
     "id": "https://openalex.org/W7224775802",
     "doi": "https://doi.org/10.30648/dun.v11i1.2134",
     "url": "https://doi.org/10.30648/dun.v11i1.2134",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://sttintheos.ac.id/e-journal/index.php/dunamis/article/download/2134/632",
+    "is_oa": true,
     "title": "Inkulturasi Transformatif dalam Liturgi Kehidupan: Relevansi Gagasan Peter C. Phan dalam Konteks Indonesia",
     "authors": [
       "Yoseph Selvinus Agut",
@@ -1018,8 +1093,8 @@
     "id": "https://openalex.org/W7204052365",
     "doi": "https://doi.org/10.24260/alalbab.v15i1.4068",
     "url": "https://doi.org/10.24260/alalbab.v15i1.4068",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://jurnaliainpontianak.or.id/index.php/alalbab/article/viewFile/4068/1586",
+    "is_oa": true,
     "title": "Cultivating Shalom–Salaam: Christian–Muslim Peacebuilding and Shared Ethical Values in Mindanao",
     "authors": [
       "Jerson Benia Narciso",
@@ -1455,8 +1530,8 @@
     "id": "https://openalex.org/W7167392424",
     "doi": "",
     "url": "https://hdl.handle.net/10125/113507",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://scholarspace.manoa.hawaii.edu/bitstreams/f1bf1ee7-cdab-4208-89c6-0312f824f216/download",
+    "is_oa": true,
     "title": "Conversion and power at the “ends of the earth”: Islam, Christianity, and localization in Southeast Asia’s eastern archipelago, 1450–1620",
     "authors": [
       "Benjamin Locke Moseley"
@@ -2023,8 +2098,8 @@
     "id": "https://openalex.org/W4412713985",
     "doi": "https://doi.org/10.24260/alalbab.v14i1.3668",
     "url": "https://doi.org/10.24260/alalbab.v14i1.3668",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "https://jurnaliainpontianak.or.id/index.php/alalbab/article/download/3668/1510",
+    "is_oa": true,
     "title": "From Guest to Host Religion: The Transformation of Islam In Papua",
     "authors": [
       "Saidin Ernas",
@@ -3372,8 +3447,8 @@
     "id": "https://openalex.org/W7137771742",
     "doi": "",
     "url": "http://nhuir.nhu.edu.tw/handle/987654321/29043",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "http://nhuir.nhu.edu.tw/bitstream/987654321/29043/1/110NHU00750004-001.pdf",
+    "is_oa": true,
     "title": "[[alternative]]“MY DANCE JOURNEY”: Body Application, Self-Body Vocabulary Development and Performance Interpretation",
     "authors": [
       "Hsiao-Yuan Lin"
@@ -4080,8 +4155,8 @@
     "id": "https://openalex.org/W7205208684",
     "doi": "",
     "url": "http://nhuir.nhu.edu.tw/handle/987654321/27962",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "http://nhuir.nhu.edu.tw/bitstream/987654321/27962/1/107NHU00672013-003.pdf",
+    "is_oa": true,
     "title": "[[alternative]]The Theory of the Contrast of Numerology Systems in Taiwan--Focusing on the Meaning of Therapeutics",
     "authors": [
       "Shu-Wen Chi"
@@ -4432,8 +4507,8 @@
     "id": "https://openalex.org/W7137386800",
     "doi": "",
     "url": "http://nhuir.nhu.edu.tw/handle/987654321/25569",
-    "oa_url": "",
-    "is_oa": false,
+    "oa_url": "http://nhuir.nhu.edu.tw/bitstream/987654321/25569/1/105NHU00785024-001.pdf",
+    "is_oa": true,
     "title": "[[alternative]]Innovative Strategies for The Public Library--A Case of Puli Library",
     "authors": [
       "蘇麗雯"
@@ -4452,6 +4527,32 @@
     "summary_en": "This dissertation examines the transformative trajectory of Taiwan's public library reform movement, focusing on the Puli Township Library as a model of successful institutional innovation. Through qualitative analysis and in-depth interviews, the study identifies key success factors including policy support, community engagement, and multi-dimensional operational strategies.",
     "summary_zh_hant": "本研究探討臺灣公共圖書館改造運動的歷程，並以埔里鎮立圖書館為個案，分析其如何透過政策資源與創新營運策略實現轉型。研究結果歸納出政府支持、社區資源整合及多元服務創新等關鍵成功因素，為基層圖書館的永續發展提供實務參考。",
     "summary_zh_hans": "本研究探讨台湾公共图书馆改造运动的历程，并以埔里镇立图书馆为个案，分析其如何通过政策资源与创新运营策略实现转型。研究结果归纳出政府支持、社区资源整合及多元服务创新等关键成功因素，为基层图书馆的可持续发展提供实务参考。"
+  },
+  {
+    "id": "https://openalex.org/W2886950367",
+    "doi": "",
+    "url": "https://hdl.handle.net/10356/88316",
+    "oa_url": "https://dr.ntu.edu.sg/bitstreams/56d099a2-1123-4357-98e2-0dac606c3381/download",
+    "is_oa": true,
+    "title": "冷战电影与”真理运动”：新马的个案 = Cold War films and the \"Campaign of Truth\" : a case study in Singapore and Malaya",
+    "authors": [
+      "許維賢 Hee",
+      "Wai-Siam Hee"
+    ],
+    "year": 2017,
+    "publication_date": "2017-01-01",
+    "venue": "DR-NTU (Nanyang Technological University)",
+    "work_type": "article",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "1950年美國杜魯門（Harry S. Truman）政府在全球全面發動反共的「真理運動」，策劃針對蘇聯、中國以及東南亞國家等等的一系列心理戰計劃和項目。美國國務院屬下的新聞總署秘密特約和贊助紐約聲馬達影片公司（Sound Masters, Inc. of New York）前赴新加坡和馬來亞製作和拍攝數部冷戰電影，其中包括出自好萊塢導演伊遜（B. Reeves Eason）的作品。這些冷戰電影大量聘請新馬本地的華人演員和馬來演員在片中飾演各角，由邵氏兄弟有限公司負責電影的發行和放映。電影市場主要針對東南亞華人和馬來人群體，尤其是那些不太識字的大眾群體。1953年在新馬各地戲院上映的馬來語片《小村烽火》和粵語片《星嘉坡故事》正是冷戰年代「真理運動」的典型產物。本研究從「真理運動」的冷戰語境探討伊遜在新馬製作的反共電影，並結合美國和新加坡國家檔案館的解密檔案，以及冷戰時期英美和新馬報刊的第一手資料，探討這些冷戰電影如何以粵語和馬來語散播「真理運動」的意識形態。",
+    "title_zh_hant": "冷戰電影與「真理運動」：新馬個案研究",
+    "title_zh_hans": "冷战电影与“真理运动”：新马个案研究",
+    "summary_en": "This article examines the role of Cold War-era anti-communist films produced by the U.S. government's 'Campaign of Truth' in Singapore and Malaya. By analyzing declassified archives and contemporary media, the study explores how these films utilized local languages and cultural contexts to disseminate ideological narratives to Southeast Asian audiences.",
+    "summary_zh_hant": "本文探討美國政府在冷戰時期推動的「真理運動」，分析其如何透過委託製作反共電影，在新加坡與馬來亞進行心理戰與意識形態宣傳。研究結合解密檔案與當時的報刊資料，揭示這些電影如何運用在地語言與文化策略，影響東南亞華人與馬來群體的政治認知。",
+    "summary_zh_hans": "本文探讨美国政府在冷战时期推动的“真理运动”，分析其如何透过委托制作反共电影，在新加坡与马来亚进行心理战与意识形态宣传。研究结合解密档案与当时的报刊资料，揭示这些电影如何运用在地语言与文化策略，影响东南亚华人与马来群体的政治认知。"
   },
   {
     "id": "https://openalex.org/W7137521526",
