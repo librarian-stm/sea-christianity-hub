@@ -50,6 +50,32 @@
     "summary_zh_hans": "本文提出“宇宙和解模式”，旨在为印尼基督宗教在潘查希拉的多元框架下界定其公共使命。作者主张教会的权柄并非源于公民参与或少数群体的生存策略，而是植根于基督十字架受苦与和解的本质。"
   },
   {
+    "id": "https://openalex.org/W7255248158",
+    "doi": "https://doi.org/10.6993/mjcs.202612_15(2).0001",
+    "url": "https://ejournal.newera.edu.my/mjcs/article/view/490",
+    "oa_url": "https://ejournal.newera.edu.my/mjcs/article/download/490/465",
+    "is_oa": true,
+    "title": "Christian Missionary Leadership and the Formation of Social Capital in Fuzhou Chinese Communities: The Cases of Sibu and Sitiawan",
+    "authors": [
+      "Wei-Cheng Ling",
+      "Kean-Yew Lee"
+    ],
+    "year": 2026,
+    "publication_date": "2026-12-30",
+    "venue": "Malaysian Journal of Chinese Studies",
+    "work_type": "article",
+    "regions": [
+      "regional"
+    ],
+    "topics": [],
+    "abstract": "Social instability in late Qing China and demand for agricultural labour in British Malaya and Sarawak encouraged many Fuzhou Chinese to migrate to Southeast Asia. In this context, the Methodist Episcopal Church played an important role in organising migration, facilitating settlement, and supporting the formation of Fuzhou Chinese communities. Wong Nai Siong led a group of migrants to Sibu and established “New Fuzhou.” At the same time, Rev. Ling Ching Mi and other missionary leaders helped bring another group to Sitiawan, later known as “Little Fuzhou.” This study examines how Christian missionary leadership contributed to the development of social capital in these two Fuzhou communities. Drawing on historical documents and related records, it examines how missionary leaders organised migration and settlement, connected migrants with land and administrative resources, and supported local institutions and community networks. The sources examined suggest that, despite similar Methodist-assisted beginnings, the two settlements displayed different emphases in their documented institutional development; these emphases should not be read as mutually exclusive forms of social capital. In both communities, church and migrant networks were important during the early settlement period. Over time, however, schools, local leaders, businesspeople, associations, government relations, and economic opportunities also became important parts of community development. The surviving sources document extensive post-war commercial and associational activity in Sibu, while evidence from Sitiawan records not only agriculture and church administration but also shops, education, local associations, and civic initiatives. This research argues that missionary leaders helped organise early migration, connect settlers with administrative resources, and establish institutional channels through which community cooperation could develop. Later development was also shaped by government policy, local resources, economic opportunities, and community leadership.",
+    "title_zh_hant": "基督教宣教領導與福州華人社區社會資本的形成：詩巫與實兆遠的案例研究",
+    "title_zh_hans": "基督教宣教领导与福州华人社区社会资本的形成：诗巫与实兆远的案例研究",
+    "summary_en": "This article investigates the role of Methodist missionary leadership in facilitating the migration and settlement of Fuzhou Chinese communities in Sibu and Sitiawan. It argues that these leaders were instrumental in establishing the initial social capital and institutional frameworks that supported the long-term socio-economic development of these diaspora communities.",
+    "summary_zh_hant": "本文探討衛理公會宣教領袖在推動福州華人移民詩巫與實兆遠過程中的關鍵角色。研究指出，這些宣教領袖透過組織移民與建立制度，為兩地華人社區奠定了早期的社會資本基礎，並影響了其後續的社區發展。",
+    "summary_zh_hans": "本文探讨卫理公会宣教领袖在推动福州华人移民诗巫与实兆远过程中的关键角色。研究指出，这些宣教领袖通过组织移民与建立制度，为两地华人社区奠定了早期的社会资本基础，并影响了其后续的社区发展。"
+  },
+  {
     "id": "https://openalex.org/W7255035461",
     "doi": "https://doi.org/10.5281/zenodo.25751702",
     "url": "https://doi.org/10.5281/zenodo.25751702",
@@ -1093,8 +1119,8 @@
     "id": "https://openalex.org/W7204052365",
     "doi": "https://doi.org/10.24260/alalbab.v15i1.4068",
     "url": "https://doi.org/10.24260/alalbab.v15i1.4068",
-    "oa_url": "https://jurnaliainpontianak.or.id/index.php/alalbab/article/viewFile/4068/1586",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Cultivating Shalom–Salaam: Christian–Muslim Peacebuilding and Shared Ethical Values in Mindanao",
     "authors": [
       "Jerson Benia Narciso",
@@ -2098,8 +2124,8 @@
     "id": "https://openalex.org/W4412713985",
     "doi": "https://doi.org/10.24260/alalbab.v14i1.3668",
     "url": "https://doi.org/10.24260/alalbab.v14i1.3668",
-    "oa_url": "https://jurnaliainpontianak.or.id/index.php/alalbab/article/download/3668/1510",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "From Guest to Host Religion: The Transformation of Islam In Papua",
     "authors": [
       "Saidin Ernas",
@@ -2547,8 +2573,8 @@
     "id": "https://openalex.org/W4407592470",
     "doi": "https://doi.org/10.30983/it.v8i2.8761",
     "url": "https://doi.org/10.30983/it.v8i2.8761",
-    "oa_url": "https://ejournal.uinbukittinggi.ac.id/islamt/article/download/8761/2338",
-    "is_oa": true,
+    "oa_url": "",
+    "is_oa": false,
     "title": "Reconstruction of Theological Narrative: Integration of Local Wisdom into Religious Practices for Social Cohesion in Multicultural Societies of Southeast Asia",
     "authors": [
       "Akhsin Ridho",
@@ -3874,9 +3900,9 @@
   {
     "id": "https://openalex.org/W3008864560",
     "doi": "https://doi.org/10.7488/era/121",
-    "url": "https://hdl.handle.net/1842/36819",
-    "oa_url": "https://hdl.handle.net/1842/36819",
-    "is_oa": true,
+    "url": "https://doi.org/10.7488/era/121",
+    "oa_url": "",
+    "is_oa": false,
     "title": "Order from chaos: agonism and salvation among Khmer Evangelical Christians in Phnom Penh, Cambodia",
     "authors": [
       "Quentin Adam Marshall"
